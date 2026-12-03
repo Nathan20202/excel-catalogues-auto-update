@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
   "catalog": "pokemon-discovery",
-  "cursor": 12,
+  "cursor": 13,
   "checkedThisRun": 0,
   "addedThisRun": 0,
   "failuresThisRun": 0,
-  "areaThisRun": "Rhénanie",
+  "areaThisRun": "Catalogne",
   "scannedAreas": [
     "Auvergne-Rhône-Alpes",
     "Belgique",
+    "Catalogne",
     "Grand Est",
     "Hauts-de-France",
     "Luxembourg",
@@ -20,5 +21,5 @@
     "Suisse romande",
     "Île-de-France"
   ],
-  "updatedAt": "2026-11-25T14:53:14Z"
+  "updatedAt": "2026-12-03T04:14:21Z"
 }
