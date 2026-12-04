@@ -1,9 +1,536 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T15:23:17Z",
+  "updatedAt": "2026-12-04T06:01:09Z",
   "policy": "Films : AlloCiné >= 2,5/5 avec acteur reconnu ; >= 3,5/5 pour de nouveaux interprètes. Séries : seuil IMDb équivalent avec un volume minimal de votes.",
-  "count": 101,
+  "count": 96,
   "records": [
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Changer l'eau des fleurs",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Leïla Bekhti"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
+      "allocineId": "1000018371"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Wildwood la prophétie de la forêt",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Peyton Elizabeth Lee"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=296439.html",
+      "allocineId": "296439"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Chat chapeauté",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Ahmed Sylla"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html",
+      "allocineId": "204864"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Mariage au goût d'orange",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Adèle Exarchopoulos"
+      ],
+      "knownActors": [
+        "Adèle Exarchopoulos"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033622.html",
+      "allocineId": "1000033622"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Everybody Digs Bill Evans",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Anders Danielsen Lie"
+      ],
+      "knownActors": [
+        "Anders Danielsen Lie"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014226.html",
+      "allocineId": "1000014226"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Viendra la révolution",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Pegah Ahangarani"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043825.html",
+      "allocineId": "1000043825"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Barça Zou",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Gaspar Bellegarde"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044048.html",
+      "allocineId": "1000044048"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Hot Spot",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Noomi Rapace"
+      ],
+      "knownActors": [
+        "Noomi Rapace"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016226.html",
+      "allocineId": "1000016226"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Nina Roza",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Galin Stoev"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.html",
+      "allocineId": "1000012486"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Tanger blues",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Julie Fournier"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.html",
+      "allocineId": "1000046828"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Mauvais sang",
+      "releaseDate": "1986-11-26",
+      "actors": [
+        "Denis Lavant"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2344.html",
+      "allocineId": "2344"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Trop chaud ! Le combat des Aînées pour le climat",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051781.html",
+      "allocineId": "1000051781"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "All in Blue",
+      "releaseDate": "2026-12-10",
+      "actors": [
+        "Kameto"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055991.html",
+      "allocineId": "1000055991"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La Faille",
+      "releaseDate": "1975-06-18",
+      "actors": [
+        "Michel Piccoli"
+      ],
+      "knownActors": [
+        "Michel Piccoli"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29599.html",
+      "allocineId": "29599"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le lac des cygnes (Opéra de Paris)",
+      "releaseDate": "2026-12-13",
+      "actors": [
+        "Sae Eun Park"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046257.html",
+      "allocineId": "1000046257"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Boy Meets Girl",
+      "releaseDate": "1984-11-21",
+      "actors": [
+        "Denis Lavant"
+      ],
+      "knownActors": [
+        "Denis Lavant"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=141.html",
+      "allocineId": "141"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Antarctique : Une aventure au cœur de la  banquise",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Benedict Cumberbatch"
+      ],
+      "knownActors": [
+        "Benedict Cumberbatch"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000003266.html",
+      "allocineId": "1000003266"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "I'm Still Kind of a Daydreamer",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Ariel Deng"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025551.html",
+      "allocineId": "1000025551"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Godzilla Minus Zero/Minus Color",
+      "releaseDate": "2026-12-11",
+      "actors": [
+        "Ryûnosuke Kamiki"
+      ],
+      "knownActors": [
+        "Ryûnosuke Kamiki"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056086.html",
+      "allocineId": "1000056086"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Annamalai",
+      "releaseDate": "2026-12-12",
+      "actors": [
+        "Rajinikanth"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146827.html",
+      "allocineId": "146827"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La Voie de la Nature : L'appel de l'hygiénisme",
+      "releaseDate": "2026-12-15",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055253.html",
+      "allocineId": "1000055253"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Mr Bhaarath",
+      "releaseDate": "2026-12-11",
+      "actors": [
+        "Bhaarath Balraj"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050084.html",
+      "allocineId": "1000050084"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Dionysos, le retour",
+      "releaseDate": "2026-12-14",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=297793.html",
+      "allocineId": "297793"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Munna Bhai M.B.B.S.",
+      "releaseDate": "2026-12-11",
+      "actors": [
+        "Sanjay Dutt"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=68389.html",
+      "allocineId": "68389"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Jumanji : Bienvenue dans notre monde",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Dwayne Johnson"
+      ],
+      "knownActors": [
+        "Dwayne Johnson"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.html",
+      "allocineId": "274111"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Avengers: Doomsday",
+      "releaseDate": "2026-12-16",
+      "actors": [
+        "Robert Downey Jr."
+      ],
+      "knownActors": [
+        "Robert Downey Jr."
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html",
+      "allocineId": "269068"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Dune : Troisième partie",
+      "releaseDate": "2026-12-16",
+      "actors": [
+        "Timothée Chalamet"
+      ],
+      "knownActors": [
+        "Timothée Chalamet"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html",
+      "allocineId": "324508"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "You Can See Everything",
+      "releaseDate": "2026-12-30",
+      "actors": [
+        "Nathan Fielder"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html",
+      "allocineId": "1000051707"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La Bola Negra",
+      "releaseDate": "2026-12-16",
+      "actors": [
+        "Guitarricadelafuente"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.html",
+      "allocineId": "1000024810"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "I Play Rocky",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Anthony Ippolito"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000002678.html",
+      "allocineId": "1000002678"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
+      "releaseDate": null,
+      "actors": [
+        "Brad Pitt"
+      ],
+      "knownActors": [
+        "Brad Pitt"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022651.html",
+      "allocineId": "1000022651"
+    },
     {
       "source": "AlloCiné",
       "kind": "film",
@@ -13,46 +540,12 @@
         "Christian Clavier"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 3.2,
+      "pressReviews": 26,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313265.html",
       "allocineId": "313265"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Fatherland",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Hanns Zischler"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031164.html",
-      "allocineId": "1000031164"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Du fioul dans les artères",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Alexis Manenti"
-      ],
-      "knownActors": [
-        "Alexis Manenti"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=302095.html",
-      "allocineId": "302095"
     },
     {
       "source": "AlloCiné",
@@ -63,62 +556,12 @@
         "André Dussollier"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 3.0,
+      "pressReviews": 7,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038378.html",
       "allocineId": "1000038378"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Behemoth!",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Pedro Pascal"
-      ],
-      "knownActors": [
-        "Pedro Pascal"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021740.html",
-      "allocineId": "1000021740"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Un peu avant minuit",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Melvil Poupaud"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031015.html",
-      "allocineId": "1000031015"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Mon fils président",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Mathias Mlekuz"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044336.html",
-      "allocineId": "1000044336"
     },
     {
       "source": "AlloCiné",
@@ -129,42 +572,28 @@
         "David Harbour"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 2.3,
+      "pressReviews": 8,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312651.html",
       "allocineId": "312651"
     },
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Le Lièvre",
+      "title": "Mon fils président",
       "releaseDate": "2026-12-02",
       "actors": [
-        "Dali Benssalah"
+        "Mathias Mlekuz"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014166.html",
-      "allocineId": "1000014166"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Ardèche",
-      "releaseDate": "2026-12-02",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051317.html",
-      "allocineId": "1000051317"
+      "pressScore": 2.8,
+      "pressReviews": 16,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044336.html",
+      "allocineId": "1000044336"
     },
     {
       "source": "AlloCiné",
@@ -189,8 +618,13 @@
       "kind": "film",
       "title": "Ruy Blas (Comédie-Française)",
       "releaseDate": "2026-12-03",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
@@ -201,100 +635,52 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Le Pape en France, au cœur d'un voyage historique",
-      "releaseDate": "2026-12-06",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054484.html",
-      "allocineId": "1000054484"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "27 ans et demi",
+      "title": "Le Lièvre",
       "releaseDate": "2026-12-02",
       "actors": [
-        "Andranic Manet"
+        "Dali Benssalah"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327394.html",
-      "allocineId": "327394"
+      "pressScore": 2.8,
+      "pressReviews": 18,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014166.html",
+      "allocineId": "1000014166"
     },
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Les Horizons disparus",
-      "releaseDate": "2026-12-02",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026311.html",
-      "allocineId": "1000026311"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Les Nuits Fauves",
-      "releaseDate": "1992-10-19",
-      "actors": [
-        "Cyril Collard"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=7312.html",
-      "allocineId": "7312"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Aïsha ne peut plus s’envoler",
+      "title": "Ardèche",
       "releaseDate": "2026-12-02",
       "actors": [
-        "Buliana Simona"
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
       ],
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324538.html",
-      "allocineId": "324538"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Opération tramway",
-      "releaseDate": "2026-12-02",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024935.html",
-      "allocineId": "1000024935"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051317.html",
+      "allocineId": "1000051317"
     },
     {
       "source": "AlloCiné",
       "kind": "film",
       "title": "Queer me",
       "releaseDate": "2026-12-02",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
@@ -305,50 +691,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Confluence",
-      "releaseDate": "2026-12-07",
+      "title": "Eetha",
+      "releaseDate": "2026-12-04",
       "actors": [
-        "Judith Glykos"
+        "Shraddha Kapoor"
       ],
       "knownActors": [],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054539.html",
-      "allocineId": "1000054539"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "100 Litres",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Elina Knihtilä"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012542.html",
-      "allocineId": "1000012542"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Samson et Dalila (Metropolitan Opera)",
-      "releaseDate": "2026-12-05",
-      "actors": [
-        "Aigul Akhmetshina"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043021.html",
-      "allocineId": "1000043021"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047975.html",
+      "allocineId": "1000047975"
     },
     {
       "source": "AlloCiné",
@@ -369,8 +723,56 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Samson et Dalila (Metropolitan Opera)",
+      "releaseDate": "2026-12-05",
+      "actors": [
+        "Aigul Akhmetshina"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043021.html",
+      "allocineId": "1000043021"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Maatrubhumi",
+      "releaseDate": "2026-12-04",
+      "actors": [
+        "Salman Khan"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027191.html",
+      "allocineId": "1000027191"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "100 Litres",
+      "releaseDate": "2026-12-02",
+      "actors": [
+        "Elina Knihtilä"
+      ],
+      "knownActors": [],
+      "pressScore": 2.7,
+      "pressReviews": 3,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012542.html",
+      "allocineId": "1000012542"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Qui sera tué demain ?",
-      "releaseDate": null,
+      "releaseDate": "2026-12-02",
       "actors": [
         "Johnny Dorelli"
       ],
@@ -381,22 +783,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309927.html",
       "allocineId": "309927"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Avant / Après",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Baptiste Leclère"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027075.html",
-      "allocineId": "1000027075"
     },
     {
       "source": "AlloCiné",
@@ -417,20 +803,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "StringLess",
-      "releaseDate": "2026-12-06",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=272596.html",
-      "allocineId": "272596"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Mayan - Chapter 1",
       "releaseDate": "2026-12-03",
       "actors": [
@@ -447,150 +819,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Robert Downey Jr."
-      ],
-      "knownActors": [
-        "Robert Downey Jr."
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html",
-      "allocineId": "269068"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Changer l'eau des fleurs",
-      "releaseDate": "2026-12-09",
-      "actors": [
-        "Leïla Bekhti"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
-      "allocineId": "1000018371"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Dune : Troisième partie",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Timothée Chalamet"
-      ],
-      "knownActors": [
-        "Timothée Chalamet"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html",
-      "allocineId": "324508"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "La Bola Negra",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Guitarricadelafuente"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.html",
-      "allocineId": "1000024810"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Mystik",
-      "releaseDate": "2027-02-17",
-      "actors": [
-        "Raphaël Quenard"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026607.html",
-      "allocineId": "1000026607"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "You Can See Everything",
-      "releaseDate": "2026-12-30",
-      "actors": [
-        "Nathan Fielder"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html",
-      "allocineId": "1000051707"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Wildwood la prophétie de la forêt",
-      "releaseDate": "2026-12-09",
-      "actors": [
-        "Peyton Elizabeth Lee"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=296439.html",
-      "allocineId": "296439"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Billie, à la croisée des mondes",
       "releaseDate": "2026-11-25",
       "actors": [
         "Chloé Jouannet"
       ],
       "knownActors": [],
-      "pressScore": 3.0,
-      "pressReviews": 19,
+      "pressScore": 3.1,
+      "pressReviews": 22,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312529.html",
       "allocineId": "312529"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Forty Love",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Paul Kircher"
-      ],
-      "knownActors": [],
-      "pressScore": 2.3,
-      "pressReviews": 9,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028064.html",
-      "allocineId": "1000028064"
     },
     {
       "source": "AlloCiné",
@@ -611,16 +851,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Le Noël d'Ernest et Célestine",
+      "title": "Forty Love",
       "releaseDate": "2026-11-25",
-      "actors": [],
+      "actors": [
+        "Paul Kircher"
+      ],
       "knownActors": [],
-      "pressScore": 3.4,
-      "pressReviews": 7,
+      "pressScore": 2.2,
+      "pressReviews": 10,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041096.html",
-      "allocineId": "1000041096"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028064.html",
+      "allocineId": "1000028064"
     },
     {
       "source": "AlloCiné",
@@ -643,8 +885,14 @@
       "kind": "film",
       "title": "“Des K-soss” comme vous dites",
       "releaseDate": "2026-11-26",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
@@ -671,16 +919,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Fractures - mémoire et souvenir",
-      "releaseDate": "2026-11-25",
-      "actors": [],
+      "title": "Gunmaaster G9",
+      "releaseDate": "2026-11-27",
+      "actors": [
+        "Genelia Deshmukh"
+      ],
       "knownActors": [],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054743.html",
-      "allocineId": "1000054743"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027246.html",
+      "allocineId": "1000027246"
     },
     {
       "source": "AlloCiné",
@@ -701,6 +951,26 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Fractures - mémoire et souvenir",
+      "releaseDate": "2026-11-25",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054743.html",
+      "allocineId": "1000054743"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Sathyavin Savithri",
       "releaseDate": "2026-11-27",
       "actors": [
@@ -717,18 +987,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Gunmaaster G9",
-      "releaseDate": "2026-11-27",
+      "title": "Lilo & Scratch",
+      "releaseDate": "2026-11-25",
       "actors": [
-        "Genelia Deshmukh"
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
       ],
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027246.html",
-      "allocineId": "1000027246"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048198.html",
+      "allocineId": "1000048198"
     },
     {
       "source": "AlloCiné",
@@ -813,6 +1087,26 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "À la poursuite de l’Affreunard",
+      "releaseDate": "2026-11-18",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046705.html",
+      "allocineId": "1000046705"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "O.M Operation Mole",
       "releaseDate": "2026-11-20",
       "actors": [
@@ -841,20 +1135,6 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028451.html",
       "allocineId": "1000028451"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "À la poursuite de l’Affreunard",
-      "releaseDate": "2026-11-18",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046705.html",
-      "allocineId": "1000046705"
     },
     {
       "source": "AlloCiné",
@@ -893,8 +1173,14 @@
       "kind": "film",
       "title": "La Montagne d'or",
       "releaseDate": "2026-11-18",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
@@ -905,46 +1191,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Dernier coup de chapeau pour Capelito",
-      "releaseDate": "2026-11-18",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": 3.8,
-      "pressReviews": 4,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051654.html",
-      "allocineId": "1000051654"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Arsa",
+      "title": "Deux brins de laine",
       "releaseDate": "2026-11-18",
       "actors": [
-        "Gala Martinucci"
+        "Félicien Fonsino"
       ],
       "knownActors": [],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022255.html",
-      "allocineId": "1000022255"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
-      "releaseDate": "2026-11-21",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054150.html",
-      "allocineId": "1000054150"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056121.html",
+      "allocineId": "1000056121"
     },
     {
       "source": "AlloCiné",
@@ -969,30 +1227,56 @@
       "kind": "film",
       "title": "Meeting The Buddha",
       "releaseDate": "2026-11-18",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": 2.0,
       "pressReviews": 3,
       "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040428.html",
       "allocineId": "1000040428"
     },
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Nowhere",
+      "title": "La passion de la liberté, une histoire populaire de  la Grèce",
+      "releaseDate": "2026-11-20",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052325.html",
+      "allocineId": "1000052325"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Arsa",
       "releaseDate": "2026-11-18",
       "actors": [
-        "Medhi Ait Si Ali"
+        "Gala Martinucci"
       ],
       "knownActors": [],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055601.html",
-      "allocineId": "1000055601"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022255.html",
+      "allocineId": "1000022255"
     },
     {
       "source": "AlloCiné",
@@ -1009,20 +1293,6 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048844.html",
       "allocineId": "1000048844"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "La passion de la liberté, une histoire populaire de  la Grèce",
-      "releaseDate": "2026-11-20",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052325.html",
-      "allocineId": "1000052325"
     },
     {
       "source": "AlloCiné",
@@ -1048,6 +1318,36 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
+      "releaseDate": "2026-11-21",
+      "actors": [],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054150.html",
+      "allocineId": "1000054150"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Nowhere",
+      "releaseDate": "2026-11-18",
+      "actors": [
+        "Medhi Ait Si Ali"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055601.html",
+      "allocineId": "1000055601"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Scrooge",
       "releaseDate": "2026-11-11",
       "actors": [
@@ -1062,22 +1362,6 @@
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034007.html",
       "allocineId": "1000034007"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "George Michael: The Faith Tour",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "George Michael"
-      ],
-      "knownActors": [],
-      "pressScore": 3.3,
-      "pressReviews": 6,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041856.html",
-      "allocineId": "1000041856"
     },
     {
       "source": "AlloCiné",
@@ -1114,16 +1398,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Le Merveilleux hiver de Tom le chat",
+      "title": "George Michael: The Faith Tour",
       "releaseDate": "2026-11-11",
-      "actors": [],
+      "actors": [
+        "George Michael"
+      ],
       "knownActors": [],
       "pressScore": 3.3,
-      "pressReviews": 3,
+      "pressReviews": 6,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032461.html",
-      "allocineId": "1000032461"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041856.html",
+      "allocineId": "1000041856"
     },
     {
       "source": "AlloCiné",
@@ -1144,22 +1430,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Face à face",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Valérie Mairesse"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040446.html",
-      "allocineId": "1000040446"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Pierre ou les ambiguïtés",
       "releaseDate": "2026-11-11",
       "actors": [
@@ -1176,24 +1446,52 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Izolyatsia",
+      "title": "Face à face",
       "releaseDate": "2026-11-11",
-      "actors": [],
+      "actors": [
+        "Valérie Mairesse"
+      ],
       "knownActors": [],
-      "pressScore": 3.4,
-      "pressReviews": 11,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019282.html",
-      "allocineId": "1000019282"
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040446.html",
+      "allocineId": "1000040446"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Faire Santé Commune",
+      "releaseDate": "2026-11-12",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054131.html",
+      "allocineId": "1000054131"
     },
     {
       "source": "AlloCiné",
       "kind": "film",
       "title": "Centenaires",
       "releaseDate": "2026-11-11",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
@@ -1220,30 +1518,38 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Faire Santé Commune",
-      "releaseDate": "2026-11-12",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054131.html",
-      "allocineId": "1000054131"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "League Of Legends Worlds 26 - Finals In Cinema",
       "releaseDate": "2026-11-14",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050340.html",
       "allocineId": "1000050340"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Dog Day Evening",
+      "releaseDate": "2026-11-14",
+      "actors": [
+        "Michael Ning"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045645.html",
+      "allocineId": "1000045645"
     },
     {
       "source": "AlloCiné",
@@ -1266,8 +1572,14 @@
       "kind": "film",
       "title": "Carlo Acutis, un saint pour notre temps",
       "releaseDate": "2026-11-04",
-      "actors": [],
-      "knownActors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
@@ -1290,20 +1602,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026918.html",
       "allocineId": "1000026918"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Ma toute petite école",
-      "releaseDate": "2026-11-04",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": 3.1,
-      "pressReviews": 13,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000005161.html",
-      "allocineId": "1000005161"
     },
     {
       "source": "AlloCiné",
@@ -1336,260 +1634,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051742.html",
       "allocineId": "1000051742"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Peppa fête Noël",
-      "releaseDate": "2026-11-04",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051859.html",
-      "allocineId": "1000051859"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Nos âmes libres",
-      "releaseDate": "2026-11-04",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": 2.9,
-      "pressReviews": 11,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046573.html",
-      "allocineId": "1000046573"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Kwibuka, se souvenir",
-      "releaseDate": "2026-11-04",
-      "actors": [
-        "Sonia Rolland"
-      ],
-      "knownActors": [],
-      "pressScore": 2.8,
-      "pressReviews": 6,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027255.html",
-      "allocineId": "1000027255"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Silences",
-      "releaseDate": "2026-11-04",
-      "actors": [
-        "Moussa Maaskri"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035928.html",
-      "allocineId": "1000035928"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "En apparence",
-      "releaseDate": "2026-11-04",
-      "actors": [
-        "Thierry Boudry"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038090.html",
-      "allocineId": "1000038090"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Rammstein - Live in Mexico City",
-      "releaseDate": "2026-11-06",
-      "actors": [
-        "Till Lindemann"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051942.html",
-      "allocineId": "1000051942"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "L’Himalaya Sans Filtre : Sur Les Routes De Lo",
-      "releaseDate": "2026-11-04",
-      "actors": [
-        "Jean-Pierre Dessens"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051511.html",
-      "allocineId": "1000051511"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Drei Kameradinnen",
-      "releaseDate": "2026-11-05",
-      "actors": [
-        "Manal Raga a Sabit"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=300613.html",
-      "allocineId": "300613"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Zones Troubles",
-      "releaseDate": "2026-11-04",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049510.html",
-      "allocineId": "1000049510"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Stray Kids World Tour <RUN IT> Live viewing",
-      "releaseDate": "2026-11-07",
-      "actors": [
-        "Bang Chan"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053534.html",
-      "allocineId": "1000053534"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Aro Berria",
-      "releaseDate": "2026-11-04",
-      "actors": [
-        "Maite Ronse"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324536.html",
-      "allocineId": "324536"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Lorie Party 2026 au cinéma",
-      "releaseDate": "2026-11-05",
-      "actors": [
-        "plus de 8 millions d’albums vendus",
-        "des tubes devenus incontournables et des chorégraphies gravées dans toutes les mémoires",
-        "Lorie s’est imposée comme une artiste emblématique de la pop française. Le temps d’une soirée unique au cinéma",
-        "(re)vivez sur grand écran la Lorie Party et célébrez l’artiste qui a fait chanter",
-        "danser et grandir toute une génération."
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047396.html",
-      "allocineId": "1000047396"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Moulin",
-      "releaseDate": "2026-10-28",
-      "actors": [
-        "Gilles Lellouche"
-      ],
-      "knownActors": [],
-      "pressScore": 3.3,
-      "pressReviews": 37,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020311.html",
-      "allocineId": "1000020311"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Le Fantôme de l'Opéra",
-      "releaseDate": "2026-10-28",
-      "actors": [
-        "Deva Cassel"
-      ],
-      "knownActors": [],
-      "pressScore": 1.6,
-      "pressReviews": 7,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019622.html",
-      "allocineId": "1000019622"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Papa où t'es ?",
-      "releaseDate": "2026-10-28",
-      "actors": [
-        "Nicolas Trouvé"
-      ],
-      "knownActors": [],
-      "pressScore": 3.2,
-      "pressReviews": 13,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051934.html",
-      "allocineId": "1000051934"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Sanguine",
-      "releaseDate": "2026-10-28",
-      "actors": [
-        "Mara Taquin"
-      ],
-      "knownActors": [],
-      "pressScore": 3.1,
-      "pressReviews": 27,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023600.html",
-      "allocineId": "1000023600"
     }
   ]
 }

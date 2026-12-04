@@ -547,7 +547,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:35Z"
+      "checkedAt": "2026-12-04T05:59:12Z"
     },
     "1000000085": {
       "allocineId": "1000000085",
@@ -4654,7 +4654,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:00Z"
+      "checkedAt": "2026-12-04T06:00:08Z"
     },
     "269068": {
       "allocineId": "269068",
@@ -4677,7 +4677,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:34Z"
+      "checkedAt": "2026-12-04T05:59:27Z"
     },
     "316136": {
       "allocineId": "316136",
@@ -4700,7 +4700,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:48Z"
+      "checkedAt": "2026-12-04T05:59:53Z"
     },
     "1000030383": {
       "allocineId": "1000030383",
@@ -5613,7 +5613,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:47Z"
+      "checkedAt": "2026-12-04T05:59:53Z"
     },
     "1000049002": {
       "allocineId": "1000049002",
@@ -5778,14 +5778,20 @@
       "duration": null,
       "genres": [],
       "director": "Gabriel Campina,",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "L'Ardèche se dévoile dans ses pierres, ses vallées encaissées, ses villages et ses gorges spectaculaires. Sur les routes de ce département montagneux, John et Gabriel partent à la",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:26Z"
+      "checkedAt": "2026-12-04T05:59:36Z"
     },
     "1000033620": {
       "allocineId": "1000033620",
@@ -6170,12 +6176,12 @@
         "Chloé Jouannet"
       ],
       "synopsis": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propu",
-      "pressScore": 3.0,
-      "pressReviews": 19,
+      "pressScore": 3.1,
+      "pressReviews": 22,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:38Z"
+      "checkedAt": "2026-12-04T05:59:44Z"
     },
     "1000041856": {
       "allocineId": "1000041856",
@@ -6196,7 +6202,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:10Z"
     },
     "323550": {
       "allocineId": "323550",
@@ -6219,7 +6225,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:19Z"
     },
     "1000036932": {
       "allocineId": "1000036932",
@@ -6240,7 +6246,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:19Z"
     },
     "1000031925": {
       "allocineId": "1000031925",
@@ -6261,7 +6267,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:20Z"
     },
     "1000026918": {
       "allocineId": "1000026918",
@@ -6282,7 +6288,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:13Z"
+      "checkedAt": "2026-12-04T06:00:21Z"
     },
     "1000014492": {
       "allocineId": "1000014492",
@@ -6303,7 +6309,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:19Z"
     },
     "258080": {
       "allocineId": "258080",
@@ -6326,7 +6332,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:19Z"
     },
     "182758": {
       "allocineId": "182758",
@@ -6347,7 +6353,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:13Z"
+      "checkedAt": "2026-12-04T06:00:21Z"
     },
     "298024": {
       "allocineId": "298024",
@@ -6370,7 +6376,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:19Z"
     },
     "1000040300": {
       "allocineId": "1000040300",
@@ -6382,14 +6388,20 @@
       "duration": null,
       "genres": [],
       "director": "Luca Salmaso",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:21Z"
     },
     "1000005161": {
       "allocineId": "1000005161",
@@ -6401,14 +6413,20 @@
       "duration": null,
       "genres": [],
       "director": "Pascal Plisson",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Nichée à 1 600 mètres d’altitude dans le minuscule hameau de La Gurraz (35 habitants), en Haute Tarentaise, se trouve la plus petite école de France : huit élèves, de la maternelle",
       "pressScore": 3.1,
       "pressReviews": 13,
-      "knownActors": [],
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:13Z"
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T06:00:21Z"
     },
     "272218": {
       "allocineId": "272218",
@@ -6429,7 +6447,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:14Z"
+      "checkedAt": "2026-12-04T06:00:22Z"
     },
     "1000053534": {
       "allocineId": "1000053534",
@@ -6492,7 +6510,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:15Z"
+      "checkedAt": "2026-12-04T06:00:22Z"
     },
     "1000027255": {
       "allocineId": "1000027255",
@@ -6854,7 +6872,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:35Z"
+      "checkedAt": "2026-12-04T05:59:28Z"
     },
     "1000051707": {
       "allocineId": "1000051707",
@@ -6875,7 +6893,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:36Z"
+      "checkedAt": "2026-12-04T05:59:28Z"
     },
     "1000034007": {
       "allocineId": "1000034007",
@@ -6898,7 +6916,7 @@
       ],
       "status": "rejected",
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "1000022995": {
       "allocineId": "1000022995",
@@ -6919,7 +6937,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:48Z"
+      "checkedAt": "2026-12-04T05:59:53Z"
     },
     "323193": {
       "allocineId": "323193",
@@ -6984,7 +7002,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:02Z"
+      "checkedAt": "2026-12-04T06:00:10Z"
     },
     "1000040172": {
       "allocineId": "1000040172",
@@ -7005,7 +7023,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "1000037363": {
       "allocineId": "1000037363",
@@ -7026,7 +7044,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "133392": {
       "allocineId": "133392",
@@ -7049,7 +7067,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:02Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "310503": {
       "allocineId": "310503",
@@ -7070,7 +7088,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "57689": {
       "allocineId": "57689",
@@ -7091,7 +7109,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:03Z"
+      "checkedAt": "2026-12-04T06:00:11Z"
     },
     "278742": {
       "allocineId": "278742",
@@ -7114,7 +7132,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:02Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "1000048020": {
       "allocineId": "1000048020",
@@ -7135,7 +7153,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:02Z"
+      "checkedAt": "2026-12-04T06:00:10Z"
     },
     "1000020289": {
       "allocineId": "1000020289",
@@ -7158,7 +7176,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "328439": {
       "allocineId": "328439",
@@ -7181,7 +7199,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:02Z"
+      "checkedAt": "2026-12-04T06:00:11Z"
     },
     "310509": {
       "allocineId": "310509",
@@ -7202,7 +7220,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:01Z"
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "1000032461": {
       "allocineId": "1000032461",
@@ -7214,14 +7232,20 @@
       "duration": null,
       "genres": [],
       "director": "Joost Van Den Bosch,",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première",
       "pressScore": 3.3,
       "pressReviews": 3,
-      "knownActors": [],
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:03Z"
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T06:00:09Z"
     },
     "1000020962": {
       "allocineId": "1000020962",
@@ -7242,7 +7266,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:03Z"
+      "checkedAt": "2026-12-04T06:00:11Z"
     },
     "1000050340": {
       "allocineId": "1000050340",
@@ -7253,15 +7277,21 @@
       "year": 2026,
       "duration": null,
       "genres": [],
-      "director": "Alexandre Heboyan",
-      "actors": [],
+      "director": "Jean-Pierre Jeunet",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "La finale de League of Legends Worlds est de retour sur grand écran ! Dans cette édition 2026, 19 équipes du monde entier s'affronteront pour le titre de champions du monde, qui sera accordé à l'issue de la grande finale diffusée dans les cinémas.",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:12Z"
+      "checkedAt": "2026-12-04T06:00:19Z"
     },
     "1000040446": {
       "allocineId": "1000040446",
@@ -7282,7 +7312,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:05Z"
+      "checkedAt": "2026-12-04T06:00:14Z"
     },
     "308": {
       "allocineId": "308",
@@ -7324,7 +7354,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:22:04Z"
+      "checkedAt": "2026-12-04T06:00:11Z"
     },
     "58916": {
       "allocineId": "58916",
@@ -7345,7 +7375,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:05Z"
+      "checkedAt": "2026-12-04T06:00:14Z"
     },
     "1000053702": {
       "allocineId": "1000053702",
@@ -7357,14 +7387,20 @@
       "duration": null,
       "genres": [],
       "director": "Guillaume Descave",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "À travers les témoignages de femmes et d’hommes ayant dépassé 100 ans, « Centenaires » raconte un siècle d’histoire à hauteur humaine.De l’enfance dans une société rurale aux mutat",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:06Z"
+      "checkedAt": "2026-12-04T06:00:16Z"
     },
     "1000019282": {
       "allocineId": "1000019282",
@@ -7376,14 +7412,20 @@
       "duration": null,
       "genres": [],
       "director": "Igor Minaev",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Dans les années 1950, l'usine « Isolation » à Donetsk est un centre industriel majeur du Donbass, un des fleurons du communisme. A la chute de l'Union soviétique, Isolation est rec",
       "pressScore": 3.4,
       "pressReviews": 11,
-      "knownActors": [],
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:22:06Z"
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T06:00:13Z"
     },
     "14285": {
       "allocineId": "14285",
@@ -7418,14 +7460,20 @@
       "duration": null,
       "genres": [],
       "director": "Mathilde Syre",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Dans le quartier prioritaire de Vaulx en Velin, les habitants n’ont pas le temps, ou pas les moyens, de se soigner. Pourtant c’est ici qu’une poignée de soignants a décidé, en lien",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:09Z"
+      "checkedAt": "2026-12-04T06:00:15Z"
     },
     "261894": {
       "allocineId": "261894",
@@ -7557,9 +7605,9 @@
       "knownActors": [
         "Adam Driver"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:38Z"
+      "checkedAt": "2026-12-04T05:59:43Z"
     },
     "324536": {
       "allocineId": "324536",
@@ -7601,7 +7649,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:48Z"
+      "checkedAt": "2026-12-04T05:59:54Z"
     },
     "1000017168": {
       "allocineId": "1000017168",
@@ -7622,7 +7670,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:48Z"
+      "checkedAt": "2026-12-04T05:59:54Z"
     },
     "298873": {
       "allocineId": "298873",
@@ -7644,7 +7692,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:48Z"
+      "checkedAt": "2026-12-04T05:59:54Z"
     },
     "1000010370": {
       "allocineId": "1000010370",
@@ -7665,7 +7713,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:49Z"
+      "checkedAt": "2026-12-04T05:59:55Z"
     },
     "1000046705": {
       "allocineId": "1000046705",
@@ -7677,14 +7725,20 @@
       "duration": null,
       "genres": [],
       "director": "Benjamin Botella,",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissan",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:51Z"
+      "checkedAt": "2026-12-04T05:59:55Z"
     },
     "1000052544": {
       "allocineId": "1000052544",
@@ -7705,7 +7759,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:51Z"
+      "checkedAt": "2026-12-04T05:59:58Z"
     },
     "1000028480": {
       "allocineId": "1000028480",
@@ -7726,7 +7780,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:49Z"
+      "checkedAt": "2026-12-04T05:59:55Z"
     },
     "1000054150": {
       "allocineId": "1000054150",
@@ -7745,7 +7799,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:55Z"
+      "checkedAt": "2026-12-04T06:00:07Z"
     },
     "1000051654": {
       "allocineId": "1000051654",
@@ -7757,14 +7811,20 @@
       "duration": null,
       "genres": [],
       "director": "Rodolfo Pastor",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Après plusieurs épisodes au cinéma, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler, dans une ultime série de courts, plusieurs facettes de son personnage e",
       "pressScore": 3.8,
       "pressReviews": 4,
-      "knownActors": [],
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:53Z"
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:56Z"
     },
     "1000028451": {
       "allocineId": "1000028451",
@@ -7785,7 +7845,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:50Z"
+      "checkedAt": "2026-12-04T05:59:57Z"
     },
     "1000040428": {
       "allocineId": "1000040428",
@@ -7797,14 +7857,20 @@
       "duration": null,
       "genres": [],
       "director": "Marta György-Kessler",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Meeting The Buddha est un documentaire sur la vie de Rangjung Rigpé Dorjé (XVIe Karmapa) et de son élève Ole Nydahl devenu lama, ayant perpétué la transmission vivante de la lignée",
       "pressScore": 2.0,
       "pressReviews": 3,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:56Z"
+      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
+      "checkedAt": "2026-12-04T06:00:01Z"
     },
     "1000032333": {
       "allocineId": "1000032333",
@@ -7816,14 +7882,20 @@
       "duration": null,
       "genres": [],
       "director": "Roland Edzard",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "La fièvre de l’or s’est emparée du Nord du Niger. En quête du métal précieux et malgré les risques, une armée de chercheurs d'or a pris d’assaut les sites d’intérêt. Tandis que les",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:52Z"
+      "checkedAt": "2026-12-04T05:59:59Z"
     },
     "57392": {
       "allocineId": "57392",
@@ -7844,7 +7916,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:49Z"
+      "checkedAt": "2026-12-04T05:59:55Z"
     },
     "1000020268": {
       "allocineId": "1000020268",
@@ -7863,9 +7935,9 @@
       "pressScore": 3.6,
       "pressReviews": 5,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:53Z"
+      "checkedAt": "2026-12-04T05:59:57Z"
     },
     "1000021751": {
       "allocineId": "1000021751",
@@ -7886,7 +7958,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:52Z"
+      "checkedAt": "2026-12-04T05:59:59Z"
     },
     "1000055079": {
       "allocineId": "1000055079",
@@ -7912,7 +7984,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:00Z"
+      "checkedAt": "2026-12-04T06:00:06Z"
     },
     "1000054537": {
       "allocineId": "1000054537",
@@ -7955,7 +8027,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:58Z"
+      "checkedAt": "2026-12-04T06:00:04Z"
     },
     "1000022255": {
       "allocineId": "1000022255",
@@ -7976,7 +8048,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:54Z"
+      "checkedAt": "2026-12-04T06:00:02Z"
     },
     "780": {
       "allocineId": "780",
@@ -7999,7 +8071,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:56Z"
+      "checkedAt": "2026-12-04T06:00:00Z"
     },
     "1000052325": {
       "allocineId": "1000052325",
@@ -8011,14 +8083,20 @@
       "duration": null,
       "genres": [],
       "director": "Yannis Youlountas",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "L’histoire de la Grèce est aussi notre histoire. Elle nous parle de nous, partout, au-delà des frontières, par-delà les époques. Quelle est cette autre Grèce, d’hier et d’aujourd’h",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:58Z"
+      "checkedAt": "2026-12-04T06:00:02Z"
     },
     "1000055076": {
       "allocineId": "1000055076",
@@ -8056,12 +8134,12 @@
         "Christian Clavier"
       ],
       "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magiq",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.2,
+      "pressReviews": 26,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:21Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:30Z"
     },
     "300613": {
       "allocineId": "300613",
@@ -8124,9 +8202,9 @@
       "knownActors": [
         "Robert De Niro"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:37Z"
+      "checkedAt": "2026-12-04T05:59:44Z"
     },
     "1000027620": {
       "allocineId": "1000027620",
@@ -8147,9 +8225,9 @@
       "knownActors": [
         "Alba Rohrwacher"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:39Z"
+      "checkedAt": "2026-12-04T05:59:44Z"
     },
     "1000004190": {
       "allocineId": "1000004190",
@@ -8170,7 +8248,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:39Z"
+      "checkedAt": "2026-12-04T05:59:44Z"
     },
     "1000028064": {
       "allocineId": "1000028064",
@@ -8186,12 +8264,12 @@
         "Paul Kircher"
       ],
       "synopsis": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’ar",
-      "pressScore": 2.3,
-      "pressReviews": 9,
+      "pressScore": 2.2,
+      "pressReviews": 10,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:38Z"
+      "checkedAt": "2026-12-04T05:59:45Z"
     },
     "1000041096": {
       "allocineId": "1000041096",
@@ -8203,14 +8281,20 @@
       "duration": null,
       "genres": [],
       "director": "Aurélie Raphaël",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spect",
       "pressScore": 3.4,
       "pressReviews": 7,
-      "knownActors": [],
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:40Z"
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:45Z"
     },
     "57887": {
       "allocineId": "57887",
@@ -8248,9 +8332,9 @@
       "pressScore": 3.7,
       "pressReviews": 22,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:40Z"
+      "checkedAt": "2026-12-04T05:59:45Z"
     },
     "1000052290": {
       "allocineId": "1000052290",
@@ -8271,7 +8355,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:41Z"
+      "checkedAt": "2026-12-04T05:59:46Z"
     },
     "28251": {
       "allocineId": "28251",
@@ -8294,7 +8378,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:41Z"
+      "checkedAt": "2026-12-04T05:59:46Z"
     },
     "1000037949": {
       "allocineId": "1000037949",
@@ -8315,9 +8399,9 @@
       "knownActors": [
         "Jing Wu"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:41Z"
+      "checkedAt": "2026-12-04T05:59:46Z"
     },
     "1000023042": {
       "allocineId": "1000023042",
@@ -8336,9 +8420,9 @@
       "pressScore": 3.8,
       "pressReviews": 5,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:43Z"
+      "checkedAt": "2026-12-04T05:59:46Z"
     },
     "1000044062": {
       "allocineId": "1000044062",
@@ -8355,9 +8439,9 @@
       "pressScore": 4.4,
       "pressReviews": 16,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:42Z"
+      "checkedAt": "2026-12-04T05:59:45Z"
     },
     "1000012306": {
       "allocineId": "1000012306",
@@ -8376,9 +8460,9 @@
       "pressScore": 3.6,
       "pressReviews": 10,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-11-26T15:21:42Z"
+      "checkedAt": "2026-12-04T05:59:46Z"
     },
     "1000042502": {
       "allocineId": "1000042502",
@@ -8458,13 +8542,13 @@
       "actors": [
         "Gilbert Laumord"
       ],
-      "synopsis": "Reynold se meurt d’un cancer de l’estomac. Il doit se résigner à mourir de faim. Son rendez-vous manqué avec la mort le rattrape puisque la faim qu’on lui avait infligée à la priso",
+      "synopsis": "Reynold se meurt d’un cancer de l’estomac. Il utilise le prétexte des derniers repas pour les partager avec sa fille Vanessa qu’il n’a pas vu depuis 20 ans. D’abord hésitante, Vane",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:45Z"
+      "checkedAt": "2026-12-04T05:59:49Z"
     },
     "1000044473": {
       "allocineId": "1000044473",
@@ -8476,14 +8560,20 @@
       "duration": null,
       "genres": [],
       "director": "Bertrand Vinsu,",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Rose, Suha, Sofiane et Matthias sont quatre adolescents confiés à l’ASE. Accompagnés par deux éducateurs, ils écrivent et mettent en musique leurs histoires, leurs colères et leurs",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:44Z"
+      "checkedAt": "2026-12-04T05:59:48Z"
     },
     "1000022517": {
       "allocineId": "1000022517",
@@ -8516,14 +8606,20 @@
       "duration": null,
       "genres": [],
       "director": "Jérôme Lévy,",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Et si la mémoire n’était pas seulement tournée vers le passé ? À travers cinq courts métrages mêlant fiction, animation et documentaire, cette séance propose d’explorer la mémoire et le souvenir. De la perte d’un repère à l’effacement d’un lieu en passant par la séparation et le deuil, chaque film refuse la nostalgie pour devenir les points de départ d’une reconstruction. Le souvenir y devient un refuge protecteur, parfois troublant, toujours révélateur. Un ensemble de récits où le passé vient réinventer le présent.",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:45Z"
+      "checkedAt": "2026-12-04T05:59:51Z"
     },
     "296439": {
       "allocineId": "296439",
@@ -8544,7 +8640,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:37Z"
+      "checkedAt": "2026-12-04T05:59:12Z"
     },
     "1000024810": {
       "allocineId": "1000024810",
@@ -8565,7 +8661,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:35Z"
+      "checkedAt": "2026-12-04T05:59:29Z"
     },
     "1000048062": {
       "allocineId": "1000048062",
@@ -8586,7 +8682,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:49Z"
+      "checkedAt": "2026-12-04T05:59:55Z"
     },
     "1000055601": {
       "allocineId": "1000055601",
@@ -8607,7 +8703,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:57Z"
+      "checkedAt": "2026-12-04T06:00:08Z"
     },
     "1000054488": {
       "allocineId": "1000054488",
@@ -8628,7 +8724,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:07Z"
+      "checkedAt": "2026-12-04T06:00:18Z"
     },
     "1000031164": {
       "allocineId": "1000031164",
@@ -8641,15 +8737,17 @@
       "genres": [],
       "director": "Pawel Pawlikowski",
       "actors": [
-        "Hanns Zischler"
+        "Sandra Hüller"
       ],
-      "synopsis": "En 1949, Thomas Mann (Hanns Zischler), lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika (S",
-      "pressScore": null,
-      "pressReviews": 0,
-      "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:21Z"
+      "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain",
+      "pressScore": 4.1,
+      "pressReviews": 30,
+      "knownActors": [
+        "Sandra Hüller"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:31Z"
     },
     "302095": {
       "allocineId": "302095",
@@ -8665,14 +8763,14 @@
         "Alexis Manenti"
       ],
       "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa so",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.9,
+      "pressReviews": 31,
       "knownActors": [
         "Alexis Manenti"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:22Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:32Z"
     },
     "1000038378": {
       "allocineId": "1000038378",
@@ -8688,12 +8786,12 @@
         "André Dussollier"
       ],
       "synopsis": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.0,
+      "pressReviews": 7,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:22Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:31Z"
     },
     "1000021740": {
       "allocineId": "1000021740",
@@ -8709,14 +8807,14 @@
         "Pedro Pascal"
       ],
       "synopsis": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.2,
+      "pressReviews": 25,
       "knownActors": [
         "Pedro Pascal"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:23Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:30Z"
     },
     "1000031015": {
       "allocineId": "1000031015",
@@ -8732,12 +8830,12 @@
         "Melvil Poupaud"
       ],
       "synopsis": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.6,
+      "pressReviews": 26,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:23Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:32Z"
     },
     "1791": {
       "allocineId": "1791",
@@ -8772,12 +8870,12 @@
         "Mathias Mlekuz"
       ],
       "synopsis": "Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils c",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 2.8,
+      "pressReviews": 16,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:24Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:33Z"
     },
     "312651": {
       "allocineId": "312651",
@@ -8793,12 +8891,12 @@
         "David Harbour"
       ],
       "synopsis": "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois so",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 2.3,
+      "pressReviews": 8,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:25Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:32Z"
     },
     "1000014166": {
       "allocineId": "1000014166",
@@ -8814,12 +8912,12 @@
         "Dali Benssalah"
       ],
       "synopsis": "Lièvre pour un champion de course de fond qui ne cesse de l’humilier, Ian se lance dans une course clandestine où des centaines de participants courent jusqu’à l’épuisement. À la c",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 2.8,
+      "pressReviews": 18,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:25Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:34Z"
     },
     "1000055612": {
       "allocineId": "1000055612",
@@ -8842,7 +8940,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:26Z"
+      "checkedAt": "2026-12-04T05:59:33Z"
     },
     "1000047295": {
       "allocineId": "1000047295",
@@ -8854,14 +8952,19 @@
       "duration": null,
       "genres": [],
       "director": "Dominique Thiel,",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre…",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:27Z"
+      "checkedAt": "2026-12-04T05:59:34Z"
     },
     "1000054484": {
       "allocineId": "1000054484",
@@ -8896,12 +8999,12 @@
         "Andranic Manet"
       ],
       "synopsis": "Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.7,
+      "pressReviews": 13,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:27Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:36Z"
     },
     "1000026311": {
       "allocineId": "1000026311",
@@ -8913,14 +9016,19 @@
       "duration": null,
       "genres": [],
       "director": "Julien Elie",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "Boca Chica, Texas. Ce hameau, enclavé entre le golfe du Mexique et le Rio Grande, vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée s",
-      "pressScore": null,
-      "pressReviews": 0,
-      "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:28Z"
+      "pressScore": 3.9,
+      "pressReviews": 13,
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:35Z"
     },
     "7312": {
       "allocineId": "7312",
@@ -8962,9 +9070,9 @@
       "knownActors": [
         "James Stewart"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-11-26T15:21:29Z"
+      "checkedAt": "2026-12-04T05:59:37Z"
     },
     "324538": {
       "allocineId": "324538",
@@ -8997,14 +9105,20 @@
       "duration": null,
       "genres": [],
       "director": "Mehdi Benallal",
-      "actors": [],
-      "synopsis": "Années 1980 : en Seine-Saint-Denis, c'est le grand retour du tramway !« L'Antenne est à nous », une émission de télévision locale financée par le Département, sonde l'opinion publi",
-      "pressScore": null,
-      "pressReviews": 0,
-      "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:30Z"
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "synopsis": "Années 1990 : en Seine-Saint-Denis, c'est le grand retour du tramway ! « L'Antenne est à nous », une émission de télévision locale financée par le Département, sonde l'opinion publ",
+      "pressScore": 3.4,
+      "pressReviews": 5,
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:38Z"
     },
     "1000023399": {
       "allocineId": "1000023399",
@@ -9016,14 +9130,20 @@
       "duration": null,
       "genres": [],
       "director": "Irene Bailo Carramiñana",
-      "actors": [],
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "synopsis": "En 2015, Irene, tout juste arrivée d’Espagne, débarque au TDB, un squat toulousain occupé par des jeunes queer radicaux, refuge dans un monde hostile. Elle y filme et partage l’eup",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:30Z"
+      "checkedAt": "2026-12-04T05:59:38Z"
     },
     "1000054539": {
       "allocineId": "1000054539",
@@ -9060,12 +9180,12 @@
         "Elina Knihtilä"
       ],
       "synopsis": "Le destin de deux sœurs experte de la fabrication d’une bière ancestrale de Finlande. Leur autre sœur se marie et leur demande de faire 100 litres de bières pour son mariage. Mais",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 2.7,
+      "pressReviews": 3,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:31Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:41Z"
     },
     "1000043021": {
       "allocineId": "1000043021",
@@ -9086,7 +9206,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:31Z"
+      "checkedAt": "2026-12-04T05:59:40Z"
     },
     "1000037745": {
       "allocineId": "1000037745",
@@ -9107,15 +9227,15 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:32Z"
+      "checkedAt": "2026-12-04T05:59:40Z"
     },
     "309927": {
       "allocineId": "309927",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309927.html",
       "title": "Qui sera tué demain ?",
       "originalTitle": "Il mostro",
-      "releaseDate": null,
-      "year": null,
+      "releaseDate": "2026-12-02",
+      "year": 2026,
       "duration": null,
       "genres": [],
       "director": "Luigi Zampa",
@@ -9128,7 +9248,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:32Z"
+      "checkedAt": "2026-12-04T05:59:41Z"
     },
     "1000027075": {
       "allocineId": "1000027075",
@@ -9170,7 +9290,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:33Z"
+      "checkedAt": "2026-12-04T05:59:42Z"
     },
     "272596": {
       "allocineId": "272596",
@@ -9210,7 +9330,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:34Z"
+      "checkedAt": "2026-12-04T05:59:43Z"
     },
     "1000026607": {
       "allocineId": "1000026607",
@@ -9252,7 +9372,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:46Z"
+      "checkedAt": "2026-12-04T05:59:50Z"
     },
     "1000047833": {
       "allocineId": "1000047833",
@@ -9263,7 +9383,7 @@
       "year": 2026,
       "duration": null,
       "genres": [],
-      "director": "Alexandre Heboyan",
+      "director": "Jean-Pierre Jeunet",
       "actors": [
         "Mysskin"
       ],
@@ -9273,7 +9393,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:46Z"
+      "checkedAt": "2026-12-04T05:59:52Z"
     },
     "1000027246": {
       "allocineId": "1000027246",
@@ -9294,14 +9414,738 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:21:47Z"
+      "checkedAt": "2026-12-04T05:59:50Z"
+    },
+    "204864": {
+      "allocineId": "204864",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html",
+      "title": "Le Chat chapeauté",
+      "originalTitle": "The Cat In The Hat",
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Alessandro Carloni,",
+      "actors": [
+        "Ahmed Sylla"
+      ],
+      "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redon",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:13Z"
+    },
+    "1000033622": {
+      "allocineId": "1000033622",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033622.html",
+      "title": "Mariage au goût d'orange",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Christophe Honoré",
+      "actors": [
+        "Adèle Exarchopoulos"
+      ],
+      "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Adèle Exarchopoulos"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:13Z"
+    },
+    "229490": {
+      "allocineId": "229490",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=229490.html",
+      "title": "La La Land",
+      "originalTitle": null,
+      "releaseDate": "2017-01-25",
+      "year": 2017,
+      "duration": null,
+      "genres": [],
+      "director": "Damien Chazelle",
+      "actors": [
+        "Ryan Gosling"
+      ],
+      "synopsis": "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pou",
+      "pressScore": 4.4,
+      "pressReviews": 41,
+      "knownActors": [
+        "Ryan Gosling"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-04T05:59:14Z"
+    },
+    "58525": {
+      "allocineId": "58525",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=58525.html",
+      "title": "Casino Royale",
+      "originalTitle": null,
+      "releaseDate": "2006-11-22",
+      "year": 2006,
+      "duration": null,
+      "genres": [],
+      "director": "Martin Campbell",
+      "actors": [
+        "Daniel Craig"
+      ],
+      "synopsis": "Pour sa première mission, James Bond affronte le tout-puissant banquier privé du terrorisme international, Le Chiffre. Pour achever de le ruiner et démanteler le plus grand réseau",
+      "pressScore": 3.9,
+      "pressReviews": 25,
+      "status": "already-present",
+      "checkedAt": "2026-12-04T05:59:14Z"
+    },
+    "1000014226": {
+      "allocineId": "1000014226",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014226.html",
+      "title": "Everybody Digs Bill Evans",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Grant Gee",
+      "actors": [
+        "Anders Danielsen Lie"
+      ],
+      "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village V",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Anders Danielsen Lie"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:15Z"
+    },
+    "1000043825": {
+      "allocineId": "1000043825",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043825.html",
+      "title": "Viendra la révolution",
+      "originalTitle": "Tamrinhayi Baraye Yek Enghalab",
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Pegah Ahangarani",
+      "actors": [
+        "Pegah Ahangarani"
+      ],
+      "synopsis": "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiale",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:15Z"
+    },
+    "1000044048": {
+      "allocineId": "1000044048",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044048.html",
+      "title": "Barça Zou",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Paul Nouhet",
+      "actors": [
+        "Gaspar Bellegarde"
+      ],
+      "synopsis": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:16Z"
+    },
+    "1000016226": {
+      "allocineId": "1000016226",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016226.html",
+      "title": "Hot Spot",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Agnieszka Smoczyńska",
+      "actors": [
+        "Noomi Rapace"
+      ],
+      "synopsis": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Noomi Rapace"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:17Z"
+    },
+    "1000012486": {
+      "allocineId": "1000012486",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.html",
+      "title": "Nina Roza",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Geneviève Dulude-De Celles",
+      "actors": [
+        "Galin Stoev"
+      ],
+      "synopsis": "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pou",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:17Z"
+    },
+    "1000046828": {
+      "allocineId": "1000046828",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.html",
+      "title": "Tanger blues",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Ali Mesbahi",
+      "actors": [
+        "Julie Fournier"
+      ],
+      "synopsis": "Elsa Delcourt, une avocate en pleine crise, voit son monde s'effondrer. Après une confrontation violente avec son compagnon, elle décide de partir seule à Tanger. Déterminée à écha",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:17Z"
+    },
+    "2344": {
+      "allocineId": "2344",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2344.html",
+      "title": "Mauvais sang",
+      "originalTitle": null,
+      "releaseDate": "1986-11-26",
+      "year": 1986,
+      "duration": null,
+      "genres": [],
+      "director": "Leos Carax",
+      "actors": [
+        "Denis Lavant"
+      ],
+      "synopsis": "Paris, 1986. Sous l’accablante chaleur dégagée par la comète de Halley, un virus sévit, tuant les amants qui font l’amour sans s’aimer. Alors qu’une multinationale cultive le germe",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:18Z"
+    },
+    "1000051781": {
+      "allocineId": "1000051781",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051781.html",
+      "title": "Trop chaud ! Le combat des Aînées pour le climat",
+      "originalTitle": "Trop chaud – KlimaSeniorinnen vs. Switzerland",
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Benjamin Weiss",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "synopsis": "Malgré la menace grandissante du dérèglement climatique et les avertissements répétés sur ce qui nous attend, nos sociétés peinent encore à répondre à l’un des plus grands défis de",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:18Z"
+    },
+    "1000055991": {
+      "allocineId": "1000055991",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055991.html",
+      "title": "All in Blue",
+      "originalTitle": null,
+      "releaseDate": "2026-12-10",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "David Amouzegh",
+      "actors": [
+        "Kameto"
+      ],
+      "synopsis": "Kamel rêve de gagner les Worlds de League of Legends. Ne pouvant y parvenir comme joueur, il crée la Karmine Corp, une équipe devenue un phénomène majeur de l’esport européen. Entr",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:19Z"
+    },
+    "195032": {
+      "allocineId": "195032",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=195032.html",
+      "title": "Holy Motors",
+      "originalTitle": null,
+      "releaseDate": "2012-07-04",
+      "year": 2012,
+      "duration": null,
+      "genres": [],
+      "director": "Leos Carax",
+      "actors": [
+        "Denis Lavant"
+      ],
+      "synopsis": "De l'aube à la nuit, quelques heures dans l'existence de Monsieur Oscar, un être qui voyage de vie en vie. Tour à tour grand patron, meurtrier, mendiante, créature monstrueuse, pèr",
+      "pressScore": 4.3,
+      "pressReviews": 30,
+      "knownActors": [],
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-04T05:59:19Z"
+    },
+    "29599": {
+      "allocineId": "29599",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29599.html",
+      "title": "La Faille",
+      "originalTitle": null,
+      "releaseDate": "1975-06-18",
+      "year": 1975,
+      "duration": null,
+      "genres": [],
+      "director": "Peter Fleischmann",
+      "actors": [
+        "Michel Piccoli"
+      ],
+      "synopsis": "Dans un pays imaginaire, un homme est arrêté pour une raison qu'il ignore. Deux inspecteurs d'une police spéciale l'escortent en voiture pour mieux l'interroger à la \"Centrale\"",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Michel Piccoli"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:20Z"
+    },
+    "1000046257": {
+      "allocineId": "1000046257",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046257.html",
+      "title": "Le lac des cygnes (Opéra de Paris)",
+      "originalTitle": null,
+      "releaseDate": "2026-12-13",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Isabelle Julien",
+      "actors": [
+        "Sae Eun Park"
+      ],
+      "synopsis": "Le prince Siegfried est sommé par ses parents de choisir une épouse, mais au bord d'un lac il rencontre une mystérieuse femme-cygne, Odette, ensorcelée par le sorcier Rothbart. Seul un serment sincère peut la sauver. Captivé, il lui jure un amour éternel, jusqu'à sa rencontre avec Odile, le cygne noir...",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:20Z"
+    },
+    "141": {
+      "allocineId": "141",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=141.html",
+      "title": "Boy Meets Girl",
+      "originalTitle": null,
+      "releaseDate": "1984-11-21",
+      "year": 1984,
+      "duration": null,
+      "genres": [],
+      "director": "Leos Carax",
+      "actors": [
+        "Denis Lavant"
+      ],
+      "synopsis": "Aspirant à un grand avenir d’écrivain, Alex passe ses nuits à espionner de jeunes couples afin de s’en inspirer. Lors de l’une de ces expéditions nocturnes, il fait la rencontre de",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Denis Lavant"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:22Z"
+    },
+    "1000003266": {
+      "allocineId": "1000003266",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000003266.html",
+      "title": "Antarctique : Une aventure au cœur de la  banquise",
+      "originalTitle": "Antarctica",
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Fredi Devas",
+      "actors": [
+        "Benedict Cumberbatch"
+      ],
+      "synopsis": "Au bout du monde s'ouvre un royaume de glace d'une beauté irréelle. Sous les eaux gelées, des étoiles de mer géantes tapissent les fonds. Sur les rivages, des éléphants de mer s'af",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Benedict Cumberbatch"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:22Z"
+    },
+    "1000025551": {
+      "allocineId": "1000025551",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025551.html",
+      "title": "I'm Still Kind of a Daydreamer",
+      "originalTitle": null,
+      "releaseDate": "2026-12-09",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Eva Chen",
+      "actors": [
+        "Ariel Deng"
+      ],
+      "synopsis": "Lily, jeune romancière en devenir, procrastine à l'approche de l'obtention de son diplôme. À mesure que les frontières entre les rêves de Lily, sa réalité et le roman qu'elle écrit",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:23Z"
+    },
+    "1000056086": {
+      "allocineId": "1000056086",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056086.html",
+      "title": "Godzilla Minus Zero/Minus Color",
+      "originalTitle": null,
+      "releaseDate": "2026-12-11",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Takashi Yamazaki",
+      "actors": [
+        "Ryûnosuke Kamiki"
+      ],
+      "synopsis": "GODZILLA MINUS ZERO/MINUS COLOR bénéficie d'une remasterisation experte en noir et blanc, réalisée à l'aide de techniques orthochromatiques et supervisée image par image par Takash",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Ryûnosuke Kamiki"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:23Z"
+    },
+    "146827": {
+      "allocineId": "146827",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146827.html",
+      "title": "Annamalai",
+      "originalTitle": null,
+      "releaseDate": "2026-12-12",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Suresh Krishna",
+      "actors": [
+        "Rajinikanth"
+      ],
+      "synopsis": "Annamalai, un humble laitier issu d’un milieu modeste, devient un homme d’affaires prospère grâce à son travail et à sa détermination. Son amitié avec Ashok, son ami d’enfance issu",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:24Z"
+    },
+    "1000055253": {
+      "allocineId": "1000055253",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055253.html",
+      "title": "La Voie de la Nature : L'appel de l'hygiénisme",
+      "originalTitle": null,
+      "releaseDate": "2026-12-15",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Fabien Moine",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "synopsis": "L'hygiénisme est la discipline mère de la naturopathie. alors que celle-ci est aujourd'hui de plus en plus connue et médiatisée, cette diffusion a fait oublier ses racines. ce docu",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:24Z"
+    },
+    "1000050084": {
+      "allocineId": "1000050084",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050084.html",
+      "title": "Mr Bhaarath",
+      "originalTitle": null,
+      "releaseDate": "2026-12-11",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Niranjan",
+      "actors": [
+        "Bhaarath Balraj"
+      ],
+      "synopsis": "Un jeune homme innocent, qui voit le monde avec un regard enfantin et spontané, bouleverse involontairement les projets de mariage de son frère aîné, fondés sur une ancienne tradit",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:26Z"
+    },
+    "297793": {
+      "allocineId": "297793",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=297793.html",
+      "title": "Dionysos, le retour",
+      "originalTitle": "Dionysos, i epistrofi",
+      "releaseDate": "2026-12-14",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Spiros Tsiftis",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "synopsis": "Le théâtre et l’art de jouer selon Theodoros Terzopoulos.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Matthias Schoenaerts"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:26Z"
+    },
+    "68389": {
+      "allocineId": "68389",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=68389.html",
+      "title": "Munna Bhai M.B.B.S.",
+      "originalTitle": null,
+      "releaseDate": "2026-12-11",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Rajkumar Hirani",
+      "actors": [
+        "Sanjay Dutt"
+      ],
+      "synopsis": "Munna Bhai, un gangster de Mumbai, fait croire à ses parents qu’il est médecin afin de réaliser le rêve de son père. Lorsque son mensonge est découvert, son père, profondément déçu",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:27Z"
+    },
+    "274111": {
+      "allocineId": "274111",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.html",
+      "title": "Jumanji : Bienvenue dans notre monde",
+      "originalTitle": "Jumanji: Open World",
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Jake Kasdan",
+      "actors": [
+        "Dwayne Johnson"
+      ],
+      "synopsis": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le m",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Dwayne Johnson"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:27Z"
+    },
+    "1000002678": {
+      "allocineId": "1000002678",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000002678.html",
+      "title": "I Play Rocky",
+      "originalTitle": null,
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Peter Farrelly",
+      "actors": [
+        "Anthony Ippolito"
+      ],
+      "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:29Z"
+    },
+    "1000022651": {
+      "allocineId": "1000022651",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022651.html",
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
+      "originalTitle": "The Further Mis-Adventures Of Cliff Booth",
+      "releaseDate": null,
+      "year": null,
+      "duration": null,
+      "genres": [],
+      "director": "David Fincher",
+      "actors": [
+        "Brad Pitt"
+      ],
+      "synopsis": "Le cascadeur Cliff Booth enchaîne petits boulots et services à haut risque à Los Angeles en 1977.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Brad Pitt"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:30Z"
+    },
+    "1000047975": {
+      "allocineId": "1000047975",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047975.html",
+      "title": "Eetha",
+      "originalTitle": null,
+      "releaseDate": "2026-12-04",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Laxman Utekar",
+      "actors": [
+        "Shraddha Kapoor"
+      ],
+      "synopsis": "D'origine modeste, Vithabai Narayangaonkar a bravé les conventions pour devenir la reine du tamasha. Le destin d'une femme hors du commun, devenue une légende de la scène marathi.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:39Z"
+    },
+    "1000027191": {
+      "allocineId": "1000027191",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027191.html",
+      "title": "Maatrubhumi",
+      "originalTitle": null,
+      "releaseDate": "2026-12-04",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Apoorva Lakhia",
+      "actors": [
+        "Salman Khan"
+      ],
+      "synopsis": "Vallée de Galwan, 15 juin 2020. Face à 1 200 soldats chinois, 200 soldats indiens refusent de reculer. L'histoire vraie d'un affrontement héroïque au cœur de l'Himalaya.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:40Z"
+    },
+    "1000048198": {
+      "allocineId": "1000048198",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048198.html",
+      "title": "Lilo & Scratch",
+      "originalTitle": null,
+      "releaseDate": "2026-11-25",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Jean-Pierre Jeunet",
+      "actors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "synopsis": "La bonne surprise avant la projection de Billie. Un dessin animé traditionnel plutôt sympathique et assez drôle.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T05:59:52Z"
+    },
+    "1000056121": {
+      "allocineId": "1000056121",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056121.html",
+      "title": "Deux brins de laine",
+      "originalTitle": null,
+      "releaseDate": "2026-11-18",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Quentin Clausin",
+      "actors": [
+        "Félicien Fonsino"
+      ],
+      "synopsis": "Avocat malgré lui, Théo rêve de photographie. Sa rencontre avec Rosette, une tante bohème vivant sur un voilier, bouleverse sa vie. Habile manipulatrice, elle l'entraîne dans un re",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T06:00:00Z"
+    },
+    "1000045645": {
+      "allocineId": "1000045645",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045645.html",
+      "title": "Dog Day Evening",
+      "originalTitle": "Jat go Bou Mun dik Daan Sang",
+      "releaseDate": "2026-11-14",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Tin Shu Mak",
+      "actors": [
+        "Michael Ning"
+      ],
+      "synopsis": "L’histoire se déroule dans le centre de service clientèle d’une chaine de télévision fictive, \"Happy TV\". Un abonné surnommé Tak, exaspère par ses tentatives répétées et infructueu",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-04T06:00:19Z"
     }
   },
-  "updatedAt": "2026-11-26T15:22:31Z",
-  "checkedThisRun": 132,
-  "addedThisRun": 10,
+  "updatedAt": "2026-12-04T06:00:22Z",
+  "checkedThisRun": 128,
+  "addedThisRun": 14,
   "pendingThisRun": 71,
-  "rejectedThisRun": 30,
+  "rejectedThisRun": 25,
   "failuresThisRun": 0,
   "criteria": {
     "knownActorPressMinimum": 2.5,
