@@ -1,9 +1,321 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T14:26:52Z",
+  "updatedAt": "2026-12-04T13:58:08Z",
   "catalog": "promo",
   "count": 250,
   "records": [
+    {
+      "source": "Wikidata",
+      "qid": "Q587992",
+      "title": "comparateur de prix",
+      "description": "type de service web",
+      "status": "pending",
+      "reason": "Site officiel ou catégorie suffisamment précise indisponible."
+    },
+    {
+      "source": "Wikidata",
+      "qid": "Q2990357",
+      "title": "Comparateur de prix alimentaire",
+      "description": "",
+      "status": "pending",
+      "reason": "Site officiel ou catégorie suffisamment précise indisponible."
+    },
+    {
+      "source": "Wikidata",
+      "qid": "Q2990366",
+      "title": "Comparateur de prix de carburant",
+      "description": "site web",
+      "status": "pending",
+      "reason": "Site officiel ou catégorie suffisamment précise indisponible."
+    },
+    {
+      "id": "PROMO-001",
+      "url": "https://www.dealabs.com/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "244346bfc480822a68dc648f5ba41ad4647030e0276054580456d277e742e21f",
+      "newHash": "bf6e198e0b64bd93562b867468e9e9aa160ba77c9fff9934e2cf0c9bb027d108",
+      "title": "Dealabs - La communauté de bons plans n°1 en France"
+    },
+    {
+      "id": "PROMO-002",
+      "url": "https://fr.igraal.com/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "46c19593de550582abd008d954eea52c759a962888af3ba97ce4585c310aaa49",
+      "newHash": "ca43a174b4b16879b34d893320a5ab4caa2ba1d18f4c77835ada5735f14d1f5b",
+      "title": "iGraal : N°1 du Cashback en France & Codes Promo Validés"
+    },
+    {
+      "id": "PROMO-003",
+      "url": "https://www.ebuyclub.com/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "d42007ff071c49d4d617639704e38f4de4e352ad5b139f76cd3c4e325b3a88d1",
+      "newHash": "366c33300fc384aa26b9a26fc06c80f696260978ea88da0e9a26d91255b60082",
+      "title": "Code Promo, CashBack et réductions : économisez avec eBuyClub"
+    },
+    {
+      "id": "PROMO-004",
+      "url": "https://home.joko.com/fr",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "0db16e04caa5d03d271b6141104d57065665aff96f4faeb6bddaf1dda403dada",
+      "newHash": "b106b13966d5b41c39d9c13e5d3fc9183567d6311c27b3238200211b45274a68",
+      "title": "Joko I Gagnez du temps et de l’argent"
+    },
+    {
+      "id": "PROMO-006",
+      "url": "https://www.widilo.fr/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "5783f134253eabd9dba2870bdf330a7f84f9915458c6f451b4c3f781252284b9",
+      "newHash": "afc59c6e098b099ff5c0ae16fe63fc448ff965beb7d76b08a87fb0ad086f895b",
+      "title": "Widilo 🇫🇷 Les meilleurs taux de Cashback et codes promo"
+    },
+    {
+      "id": "PROMO-007",
+      "url": "https://www.ma-reduc.com/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "cfdfc1f876719a9d37ededa908d8e6ed43a26bfe05ed0ab21f827ed9e90a69cb",
+      "newHash": "fba4e322c06e1866aaf28d865c7850c236cbc0bcbbd8abc8f80a5289149f1a33",
+      "title": "Ma Reduc : codes promo et réductions 100% vérifiés"
+    },
+    {
+      "id": "PROMO-008",
+      "url": "https://www.best-cashback.com/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "b9d0d2341c15e1fbe2f1eac3389d4ab3a695f92a5cf65fe0ea466170cc530627",
+      "newHash": "2061effc9b1133f917d1170359d5b15247e5b2947b95c12c6c62ee4eef4c53eb",
+      "title": "Best Cashback - Les Meilleurs Sites et Applis de Cashback"
+    },
+    {
+      "id": "PROMO-009",
+      "url": "https://wanteeed.com/fr/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "6b92ce04df3fc2454dc56fe3677bdbb196d6cb00ef30296870bdce69043ad50b",
+      "newHash": "106d9ade58f897c9e5fe50808cc9ec31c316a6c7ad2db86d0f3b1e2d2afccd92",
+      "title": "Codes Promo Automatiques & Valides llll➤ Wanteeed.com"
+    },
+    {
+      "id": "PROMO-010",
+      "url": "https://www.myunidays.com/FR/fr-FR",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "dcd426617e303bf9414e078b9b4cb272a37b7e51ce127b0934f590e5df0adfe2",
+      "newHash": "066dbb75b176e713cf205781cfe6994725892a74388d2e4703880cf92db854cb",
+      "title": "Réductions étudiantes | Codes promos gratuits en exclusivité | UNiDAYS"
+    },
+    {
+      "id": "PROMO-011",
+      "url": "https://www.studentbeans.com/fr",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "81255636560d9ceb2f151a8f331cd3e87fa5bdf0a30157196f1b91f0230bb0a4",
+      "newHash": "ac0fbca22e42c330bbd91ef6c47b216394c0977420a9c85bddd0f2fcd33f35eb",
+      "title": "Réductions gratuites pour étudiants au Royaume-Uni | Codes 2026 valides"
+    },
+    {
+      "id": "PROMO-012",
+      "url": "https://www.savoo.fr/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "1b0198a221e8773c9813871ea5fbb596fe6ec91e9bd8da66051b1577e46f470a",
+      "newHash": "2db5df673f9d62ce1adb680d614b576d005032e929a43c2d20f6ad673481339d",
+      "title": ""
+    },
+    {
+      "id": "PROMO-013",
+      "url": "https://www.reduc.fr/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "3ff4d5426d90163beb432b1676bfb3509bb6951954a4030ec68b04e1c708e735",
+      "newHash": "c2be3601aa8b00cbfbe886634a9e51d695a0d449206c69eb6eeeed6d969509c7",
+      "title": "Consultez toutes nos boutiques et remises : Reduc.fr"
+    },
+    {
+      "id": "PROMO-014",
+      "url": "https://www.radins.com/code-promo/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "4f9aa83e77536e50b6000a14aa6b6600e74117ab0612ed1253dd13a742ffe58f",
+      "newHash": "14e00773c026aaaf8b46cae2750d69903f73549cd0c552d21abd7e78a738327e",
+      "title": "Codes promo et bons plans valides en 2026 | Radins"
+    },
+    {
+      "id": "PROMO-015",
+      "url": "https://www.joinhoney.com/",
+      "detectedAt": "2026-12-04T13:57:55Z",
+      "oldHash": "883171851334354165193fa941238a9af9e220ca97ebe6fd9b7a8bb84ceca1c7",
+      "newHash": "3217b7bf4664efd780f708f0baec9c316fbd4e4258e0d3981251ccfba16d5f0b",
+      "title": "Automatic Coupons, Promo Codes, and Deals | Honey"
+    },
+    {
+      "id": "PROMO-018",
+      "url": "https://www.shopmium.com/fr",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "c4256b638259526db520917f7fdd6b6f283865452dcb5997dd26cd01f73191bd",
+      "newHash": "fe098470775896c7db7c596958034aba10566363af94de14a7039829b9de4992",
+      "title": "Shopmium | Économies & Cashback en Supermarché | Application Remboursement Courses"
+    },
+    {
+      "id": "PROMO-019",
+      "url": "https://www.couponnetwork.fr/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "46245c948f64118d79bb6a8e5ae34d82ef5f02df86f52e2bfb184bbe1869ae2f",
+      "newHash": "41902bf3f43c41e7f97378994f9082d5dcbcde1dea120dacd8304147c46a23c1",
+      "title": "Bons de Réduction, Cashback et Remboursements | Coupon Network"
+    },
+    {
+      "id": "PROMO-020",
+      "url": "https://meilleurscashback.com/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "2b20d1f717c6640dff1a39cb2d06bf26e522fe52794a94b79f06aae438635d67",
+      "newHash": "0b22c645c9004dedbe5859be42c8cb4c6113a8f50e7b02c3e879d6c56a461478",
+      "title": "MeilleursCashback - Comparez les taux de cashback de plus de 8000 marchands."
+    },
+    {
+      "id": "EXT-003",
+      "url": "https://fr.igraal.com/extension",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "8ede585e6d06b3b7531c57006fd899bf0e550d2428dbf4a2c9332aedfe63b39b",
+      "newHash": "9f10ef7bdfc57ca8c251ac19d9f64593d1b0135a13f87cc8013bef0626aa3059",
+      "title": "Extension iGraal : Cashback & Codes Promo Automatiques"
+    },
+    {
+      "id": "EXT-011",
+      "url": "https://explore.microsoft.com/en-us/edge/features/shopping",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "081d27eaaba50343bd948eab4b50c7400dbc13a1ec00b812c016511c5caed980",
+      "newHash": "af9f9b858dcaf2089d77fd63c794b8fe530afaf37469f1383ac2837c0b970d9d",
+      "title": "Shopping in Microsoft Edge | Price Tracking & Comparison"
+    },
+    {
+      "id": "COMP-002",
+      "url": "https://shopping.google.com/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "916f37a209e9f2823354990a1f2c2faff6b387b091ab43c555ecf637c7e94c22",
+      "newHash": "82d69b274b9871e18e182fb2da8a4564e0fa59c5d684446ed1d7c6b8bd85bbd9",
+      "title": "Update your browser to continue"
+    },
+    {
+      "id": "COMP-003",
+      "url": "https://ledenicheur.fr/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "4db0f94a9ca74b6309a98674f7012d9af3bc2bdbd50235b9acc96d32e0eb2977",
+      "newHash": "cf185a2a9298c86d2adba93b0bc611d6b09adb2d639f1f602d73bb0167b1b145",
+      "title": "leDénicheur - Comparer les prix pour optimiser vos achats !"
+    },
+    {
+      "id": "COMP-005",
+      "url": "https://geizhals.eu/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "adf20dab41cc3b7dd27dba56febc71de1f807e82450c15d0d798737b6c7feccb",
+      "newHash": "e201f03e14bc9fed2965bec92f144becc53765255c788a9c59e39caf8114ace2",
+      "title": "Geizhals Preisvergleich EU"
+    },
+    {
+      "id": "COMP-006",
+      "url": "https://www.shopmania.fr/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "8f23734cc040474b5c9ac87405b2bfe0d37b52bab04873251e969c88c33136c7",
+      "newHash": "0261b0bc29ca6953531c9510c713d58dc96fcd643cecfad88a0ca1a1c1aa5ceb",
+      "title": "ShopMania - Trouvez les meilleurs prix, comparez les produits et les offres, lisez les avis"
+    },
+    {
+      "id": "COMP-008",
+      "url": "https://www.i-comparateur.com/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "615e52281c5a6bbfbeb0924df61e47bff902845bd6feceb6c189747e273610c2",
+      "newHash": "8d97d5fdf3e8f6c36dc41f8a730c0d44cc8b514bbce5e1f116089b0556d4edb8",
+      "title": "i-Comparateur de prix"
+    },
+    {
+      "id": "COMP-009",
+      "url": "https://www.pricerunner.com/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "0b9e3e2db2a7636b269616c2a1c400d0134ce1667d8feb0ddee04ccbbcd56336",
+      "newHash": "9c35a8c8a61348504120109c2a4592956268847bdc524eee796a7b6d4b355a03",
+      "title": ""
+    },
+    {
+      "id": "COMP-010",
+      "url": "https://pricespy.co.uk/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "5004e858ba24e862f8a4cca1dbb12f0186d6389a4a36c8de3da088e7d0e9ec35",
+      "newHash": "ff76c42933ffe95b061d9dfcdcc71ed10b9b8b5a3815aa6c61cb7f407f442d73",
+      "title": "Price Comparison | Find the best deals at PriceSpy UK"
+    },
+    {
+      "id": "SPEC-005",
+      "url": "https://www.chasse-aux-livres.fr/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "2c963d030e9d34c1a89d5e54f2e69ada365319924f14166be5a06634e900ba4a",
+      "newHash": "80178c92cceb12de9552e4f36a9a5383f8548ab173af54b38cd940522a9c8a8d",
+      "title": "Proxy ou VPN détecté"
+    },
+    {
+      "id": "SPEC-006",
+      "url": "https://www.lyst.com/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "e6a2182ac14dbffb8245dd608382a00d8a5963b52066959c1a6068891a4a2753",
+      "newHash": "abec46d04c06fc1faa6dcc13d765313ef3bc015406802980ec50c810a2d8de51",
+      "title": "Your World of Fashion | Lyst"
+    },
+    {
+      "id": "SPEC-007",
+      "url": "https://runrepeat.com/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "f9762914d2631467ea363b5799d113ca038aec23755689f16f4128026e50ba21",
+      "newHash": "e377ac00d2bf6b4bd5dce61fed170ec68b29189d844ffe8375aed3ec32487511",
+      "title": "1,000+ shoes reviewed and cut in half | RunRepeat"
+    },
+    {
+      "id": "SPEC-008",
+      "url": "https://www.quelpneu.com/",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "96a6a85a562ae0e6dc5c075f685ab339c14ec5d7ee78dce5e3feeea2b53df59c",
+      "newHash": "2094906be4c2ff43e346fe783f08c51eea56952483540bf6a1cc289ef3e9b70a",
+      "title": "Comparateur de prix de pneus | Pneus au meilleur prix | Quelpneu.com"
+    },
+    {
+      "id": "SPEC-009",
+      "url": "https://www.pricecharting.com/",
+      "detectedAt": "2026-12-04T13:57:56Z",
+      "oldHash": "ba63cfb5c7697c0242b5e30884e13c14d67a580f96065a8546f0995651e0c843",
+      "newHash": "0515f39593a08aefecad9b8c140f8854e5c8d3057770538916ea5d5005776948",
+      "title": "PriceCharting | Price Guides for Games, Cards & Comics"
+    },
+    {
+      "id": "SPEC-012",
+      "url": "https://boardgameprices.eu/",
+      "detectedAt": "2026-12-04T13:57:58Z",
+      "oldHash": "2b44f1b006fb19c5aa67763c59cdf096bd850036b82d9499a797c3952ece8801",
+      "newHash": "12d8a62f8bb743492bc9f0bbcffd025f914fda14201bc136f53dc0913e127fd5",
+      "title": "Find the best deals on board games - BoardGamePrices.co.uk"
+    },
+    {
+      "id": "SPEC-018",
+      "url": "https://www.hoteudeals.com/",
+      "detectedAt": "2026-12-04T13:57:58Z",
+      "oldHash": "98c41af9fe7dc8a227bda739c8c05236d456197c8f43103423b59fe31ed2ab9a",
+      "newHash": "67a4d87da33328b5e21f014adbb5f4b28a90cb1f0445db6da54e056105b79b9b",
+      "title": "HotEUDeals: Compare Prices Across Europe"
+    },
+    {
+      "id": "PROMO-SRC-6DDDB9BFB193",
+      "url": "https://support.google.com/merchants/answer/13889434?hl=fr",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "8df16a03f7c6406a284fd958c582180803213a38721c22effeef0c2614fda8b8",
+      "newHash": "45a4c39b97341198b66b755129238378b03230bb598f3cd57f0da6edafadf16a",
+      "title": "Fiches gratuites pour les produits - Aide Google Merchant Center"
+    },
+    {
+      "id": "PROMO-SRC-024EACE9CCFB",
+      "url": "https://www.dealabs.com/codes-promo",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "ee05ce94f503f9a5063deebfb6f9233d9c71f4c26fcf3666e6a903986d33de0e",
+      "newHash": "6514e6f0049f7a85224630004d3c4f6166f31eaf8d0e9952367769f14de82944",
+      "title": "Codes promo et réductions valides en décembre 2026 - Dealabs"
+    },
+    {
+      "id": "PROMO-SRC-1D424B8716BD",
+      "url": "https://support.microsoft.com/en-us/edge/microsoft-edge-shopping-update-coupons-feature-is-retired",
+      "detectedAt": "2026-12-04T13:57:57Z",
+      "oldHash": "771145deffc6df76e4cdc3c4a1e42f0bca70c72740939c196a1f004a4d0816e7",
+      "newHash": "d6fe314e3ff05ba611992f0b0699ba8e13bcb96e1491118e637732cb44c58a69",
+      "title": "Microsoft Edge help & learning | Microsoft Support"
+    },
     {
       "id": "PROMO-001",
       "url": "https://www.dealabs.com/",
@@ -1691,318 +2003,6 @@
       "oldHash": "64f1a4faafc2951f066bc6c970b568b66ce9ce94d8208f47dc4d1bed8a3e399b",
       "newHash": "dd1287d6dc093017f7d5edd4b552ebee6f37ef80a902cc4a1a4bf5144a872449",
       "title": "i-Comparateur de prix"
-    },
-    {
-      "id": "COMP-009",
-      "url": "https://www.pricerunner.com/",
-      "detectedAt": "2026-10-23T09:37:41Z",
-      "oldHash": "b112ff0c50d5cb8f3c90b11a27fa1cf097b73796aa0d62574001354bcc9a79a1",
-      "newHash": "d3d16ee7823b9ff25fe9bb67f69dd984a33911cc507f9695490c5710bdc5d3da",
-      "title": ""
-    },
-    {
-      "id": "COMP-010",
-      "url": "https://pricespy.co.uk/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "35c529840e2409d84d6fadddcab126c7bce2581a762fc346ebb1297b58809e25",
-      "newHash": "b42014b1880a462a7667157bb2f72b63b2b287afee1040ad02bf3bcefde6346d",
-      "title": "Price Comparison | Find the best deals at PriceSpy UK"
-    },
-    {
-      "id": "SPEC-005",
-      "url": "https://www.chasse-aux-livres.fr/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "462156e7f77132f861a4b64a6de38de3128ebdd7a24fdbe819949c52943652a7",
-      "newHash": "eb73d74f17b3562e1a5b66bd4688e6c62525b78c120bef78432d40a5f894b699",
-      "title": "Proxy ou VPN détecté"
-    },
-    {
-      "id": "SPEC-006",
-      "url": "https://www.lyst.com/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "34e8e97c82af26fb7ca419e11e25fc80c3df06cf79eef5686bc043f06ba79817",
-      "newHash": "6ba74a2512276f02411ec4235323d6be01fcd085c06c1e8b8b940fb8ed43ee19",
-      "title": "Your World of Fashion | Lyst"
-    },
-    {
-      "id": "SPEC-007",
-      "url": "https://runrepeat.com/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "106c3c400f15611b9274cd2249e9a20746a9c07fe0c8f65411b706e3dc8355b3",
-      "newHash": "5933ab1a55618621316ba735d41eda3ef03a0f7f62fb39a1d0a66d54ec684b50",
-      "title": "1,000+ shoes reviewed and cut in half | RunRepeat"
-    },
-    {
-      "id": "SPEC-008",
-      "url": "https://www.quelpneu.com/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "3a26a601cadc20c1721a553f8c2a3e9c9d3f35960449d216ecdc3db54be3c898",
-      "newHash": "cc6bf261646bf747759fc4ee99f3bbde061b49bfcb63c94eb2b462fdbc840126",
-      "title": "Comparateur de prix de pneus | Pneus au meilleur prix | Quelpneu.com"
-    },
-    {
-      "id": "SPEC-009",
-      "url": "https://www.pricecharting.com/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "5de0e203669faa9cc5a934d4318b7b4fc7889b871a68970a5736f192bc6586f3",
-      "newHash": "6d0f2cce6c8abcdc9036c7590b3d7a744494dd7127dc34b64d1b5841990d4297",
-      "title": "PriceCharting | Price Guides for Games, Cards & Comics"
-    },
-    {
-      "id": "SPEC-012",
-      "url": "https://boardgameprices.eu/",
-      "detectedAt": "2026-10-23T09:37:43Z",
-      "oldHash": "c7e04fd79b8979b61335f3aaa1888b579c7a86204bb0e379eecd56e11daf4447",
-      "newHash": "3477511ba9f3898e6e726b8fc8c8dd2f15eaf19e955c60d8b032f085ca871f18",
-      "title": "Find the best deals on board games - BoardGamePrices.co.uk"
-    },
-    {
-      "id": "SPEC-016",
-      "url": "https://www.sneakerjagers.com/en",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "9df8f193ad440e7d58cb2b58b4bd69f3978473d3551aad736ddd56e074f3f692",
-      "newHash": "082e9322c2b3e0545f10a2da18896e5f401b58eb77bd1467f0e76a245b2decb4",
-      "title": "Sneakerjagers | Sneaker releases, deals and news"
-    },
-    {
-      "id": "SPEC-018",
-      "url": "https://www.hoteudeals.com/",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "8a252d20dc6713e6db5c77f3cb16741099ec0932ae2e542560e7346af8edc8d9",
-      "newHash": "580832d61419df3491c229c3a44bf2fc0bf1ba520aea39c106cb76a00a99c922",
-      "title": "HotEUDeals: Compare Prices Across Europe"
-    },
-    {
-      "id": "PROMO-SRC-6DDDB9BFB193",
-      "url": "https://support.google.com/merchants/answer/13889434?hl=fr",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "97778903f592389b63ff47c58b151b791a15d2db85b276cdcc82c48e9c356784",
-      "newHash": "682d5b8c1c6ddc30a936a04687dc59865846652ff86c2fdff14ad8f128b585b9",
-      "title": "Fiches gratuites pour les produits - Aide Google Merchant Center"
-    },
-    {
-      "id": "PROMO-SRC-024EACE9CCFB",
-      "url": "https://www.dealabs.com/codes-promo",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "48209f23f59bd89792ab91aa913597fe07a02e02a506e1b53f1d37e4012f1045",
-      "newHash": "3b0a6e6cb19a05e57febfced69227c7adb883f68b64bcbb64d871d23d5bdfdd3",
-      "title": "Codes promo et réductions valides en octobre 2026 - Dealabs"
-    },
-    {
-      "id": "PROMO-SRC-1D424B8716BD",
-      "url": "https://support.microsoft.com/en-us/edge/microsoft-edge-shopping-update-coupons-feature-is-retired",
-      "detectedAt": "2026-10-23T09:37:42Z",
-      "oldHash": "f58140da79c86566bf62d420a89e1b7f58540392359a0a6df8be658246d1450d",
-      "newHash": "a6b33184df7fea1a93e48e465b389d0e46beca1014dc749ac83efe87f46dfc06",
-      "title": "Microsoft Edge help & learning | Microsoft Support"
-    },
-    {
-      "id": "PROMO-001",
-      "url": "https://www.dealabs.com/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "2dbbe4fd48de6dabcbf4939f28df892148bc4ec81f7c523f87512cdd654f0f8b",
-      "newHash": "c2c8067b288605dc0985214bd99c7678553b22e6fa9690fbb86334771cacd9ec",
-      "title": "Dealabs - La communauté de bons plans n°1 en France"
-    },
-    {
-      "id": "PROMO-002",
-      "url": "https://fr.igraal.com/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "56df49afd087215905bec2865e662d364b8af2e624539a2bdbbf22d54c8e6967",
-      "newHash": "6459e68de957facad5e560cd1f31dc35d23fd4e7220deffb4538da4cbc1acbb1",
-      "title": "iGraal : N°1 du Cashback en France & Codes Promo Validés"
-    },
-    {
-      "id": "PROMO-003",
-      "url": "https://www.ebuyclub.com/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "06deb33dec9a9b8aba24424a766351909009037b1f476289931c12cb9086fe2b",
-      "newHash": "5b0e6b13a4f93b27bb88a1ea5d799c7e9bef3908cd24ef6eb37d0c9c4ab7c793",
-      "title": "Code Promo, CashBack et réductions : économisez avec eBuyClub"
-    },
-    {
-      "id": "PROMO-004",
-      "url": "https://home.joko.com/fr",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "64c8fa6023c403f16ef50e099660fae200494673ca12a1dc90f76562122a735b",
-      "newHash": "2888ab56934c8e94a8b1053805cb9c5f920960b73eae673d8dc9b21d2473bc2b",
-      "title": "Joko I Gagnez du temps et de l’argent"
-    },
-    {
-      "id": "PROMO-006",
-      "url": "https://www.widilo.fr/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "e32d79e518575f896771df0e2a1c9015728e726da7c8ec9f60ad656eef4253cf",
-      "newHash": "999c726763aa8414ae3c8e30b2cc4c67ea346351007f679ad5748475a1beef75",
-      "title": "Widilo 🇫🇷 Les meilleurs taux de Cashback et codes promo"
-    },
-    {
-      "id": "PROMO-007",
-      "url": "https://www.ma-reduc.com/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "d6df827b65634a0c65073c9448c500e6925dba2b624a11c62fe95445f328c7f5",
-      "newHash": "e9ec93c97b11e7aa1e75fec1d4f8e54517e175bd503a36994d3766f3cb857cdf",
-      "title": "Ma Reduc : codes promo et réductions 100% vérifiés"
-    },
-    {
-      "id": "PROMO-008",
-      "url": "https://www.best-cashback.com/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "264e522d3781d0b6a009391d9c3504eaa37e91087703357cc21be7359f103a81",
-      "newHash": "3136ad7904ce1a38fae02648d51af8840dd98731ecb7e315f58cc5989aa3b882",
-      "title": "Best Cashback - Les Meilleurs Sites et Applis de Cashback"
-    },
-    {
-      "id": "PROMO-009",
-      "url": "https://wanteeed.com/fr/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "57d17c0ac1036dabf4af8120f002d04e84009542db7af61659c73d4e3bd78e74",
-      "newHash": "d823aae5f3f88d90777cfff2b8bf6cd552db797601387341c7c6a1d6ce8bf38b",
-      "title": "Codes Promo Automatiques & Valides llll➤ Wanteeed.com"
-    },
-    {
-      "id": "PROMO-010",
-      "url": "https://www.myunidays.com/FR/fr-FR",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "be36520dc199c901bf3bc38e90706db33e2bb39cd8cfb2b39109174995201e33",
-      "newHash": "5c6e0b26d580f1f3865daf66ecf1c30b69ef8889f2151e18cca7b900fea1184c",
-      "title": "Réductions étudiantes | Codes promos gratuits en exclusivité | UNiDAYS"
-    },
-    {
-      "id": "PROMO-011",
-      "url": "https://www.studentbeans.com/fr",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "8869ccd6a1ba1df3134f449628c2edaa898dc4fe310508719a5745ca3c62fe3b",
-      "newHash": "e4ae9b0697b62b61b9ebdefc6ba90427eb8c3ac0657a18caa38dc37df6d74cc6",
-      "title": "Réductions gratuites pour étudiants au Royaume-Uni | Codes 2026 valides"
-    },
-    {
-      "id": "PROMO-012",
-      "url": "https://www.savoo.fr/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "22efe5508782982768cb6fab76fd1c7525ed3953dc7461c1489ca02df32900ce",
-      "newHash": "413e446615d13f8e6c94a1f7cd5e378b8c31fc62c247b9adf77ed5740bda8ba0",
-      "title": "Savoo.fr: Codes promo, réductions et bons plans"
-    },
-    {
-      "id": "PROMO-013",
-      "url": "https://www.reduc.fr/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "6222408173d9da5b099ca7e3dc6de3ceda1abd74ddb195e2fd9f08a68f6b0157",
-      "newHash": "8993b0fed87fc7982ae58d31b71d95c4cecd31ffbd7670f8ead6024a4508c88a",
-      "title": "Consultez toutes nos boutiques et remises : Reduc.fr"
-    },
-    {
-      "id": "PROMO-014",
-      "url": "https://www.radins.com/code-promo/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "acbfc317830eef76ebb543c407c0d0a0f7806c1079dbf7843cdb1429078c1447",
-      "newHash": "16b0d68181ed39c400def26b18eaa3569df4365823f3fa656603a4c3dfbf8c93",
-      "title": "Codes promo et bons plans valides en 2026 | Radins"
-    },
-    {
-      "id": "PROMO-015",
-      "url": "https://www.joinhoney.com/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "338fb5fb1cb483ca1cac03643bd7beacfa53cf54397626743cd41facc657d91b",
-      "newHash": "6ee543977872038c9103ff7a4200acaee8c9ed2b6d2d17e97b9764d7e1a0d2cd",
-      "title": "Automatic Coupons, Promo Codes, and Deals | Honey"
-    },
-    {
-      "id": "PROMO-018",
-      "url": "https://www.shopmium.com/fr",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "81d6a239e80dc4ca2e1ab6470e66ad78e0060a52d017d33a40912414a0f36352",
-      "newHash": "bb6a5b498541307e2b2f995adde1a15807d481dfbe471a396d3c05abc170d042",
-      "title": "Shopmium | L'appli qui rembourse vos courses"
-    },
-    {
-      "id": "PROMO-019",
-      "url": "https://www.couponnetwork.fr/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "3d85163c63e9641d64843f3bfa7c51439a80600c46e1b4415d04c71c9285190c",
-      "newHash": "6b32e27c88a521566b25d7ca0cf429cc094668347f5b91696f4aa6ed5d346d8d",
-      "title": "Bons de Réduction, Cashback et Remboursements | Coupon Network"
-    },
-    {
-      "id": "EXT-003",
-      "url": "https://fr.igraal.com/extension",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "3ec28f0826869b4eb261abe72f28f735f42e60bcc12dd19d09fae532b088c941",
-      "newHash": "b137145caf51b169ef42bb92f221212b8e76b5a469db4192bd5e09582c0d4ec5",
-      "title": "Extension iGraal : Cashback & Codes Promo Automatiques"
-    },
-    {
-      "id": "EXT-010",
-      "url": "https://keepa.com/",
-      "detectedAt": "2026-10-16T09:20:41Z",
-      "oldHash": "ea9d043ea246ddecfa80436dd2efa42d7fe84dca2df46e0673438df59cb7618d",
-      "newHash": "647b4c66a3edee4716fec5ab80cc530b1328bf1faf25c6ef7c674e2edb577f54",
-      "title": "Keepa - Amazon Price Tracker"
-    },
-    {
-      "id": "EXT-011",
-      "url": "https://explore.microsoft.com/en-us/edge/features/shopping",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "77876eb4cd5b1510b8693cc8c64281fd8c0921a1bc5261ff70c92fce6c7d50bd",
-      "newHash": "8e177c129cc4b9194c3735c94b4b885e45a383593c5b3f16221f696bdcd79af8",
-      "title": "Shopping in Microsoft Edge | Price Tracking & Comparison"
-    },
-    {
-      "id": "COMP-002",
-      "url": "https://shopping.google.com/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "255e86514ad9d5c32167e618c67d10a88d65e287d9b95b08009e7055de0af7ab",
-      "newHash": "9cecc3e22ae9966afdf5382aa3ff6f4804851fb97cc26e4715126c62a336cf88",
-      "title": "Update your browser to continue"
-    },
-    {
-      "id": "COMP-003",
-      "url": "https://ledenicheur.fr/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "9ad219d247d2bc1a5d522a40899b1b38ffb68dda79955a4c738df5ba59ec4560",
-      "newHash": "e22757a422621a2def05fc940760abf98fb0e7c6c5011fe08a253021b7a1e7cd",
-      "title": "leDénicheur - Comparer les prix pour optimiser vos achats !"
-    },
-    {
-      "id": "COMP-005",
-      "url": "https://geizhals.eu/",
-      "detectedAt": "2026-10-16T09:20:43Z",
-      "oldHash": "98acb5525e2b9ebe76dd9eb17c37d900809e8e3109676eab01960e3e301016dd",
-      "newHash": "f20f31066730045bb793b63d133cb1123914c7bf84f43a17a35cdce25b84ed12",
-      "title": "Geizhals Preisvergleich EU"
-    },
-    {
-      "id": "COMP-006",
-      "url": "https://www.shopmania.fr/",
-      "detectedAt": "2026-10-16T09:20:43Z",
-      "oldHash": "b9eec8a3f316bf9c9a898cd7a4ada28cbf3c638b7c575263b78627b25f928994",
-      "newHash": "7666f65dbafd80a32ef77923c1359306195935a85533792633c51b998c75682b",
-      "title": "ShopMania - Trouvez les meilleurs prix, comparez les produits et les offres, lisez les avis"
-    },
-    {
-      "id": "COMP-008",
-      "url": "https://www.i-comparateur.com/",
-      "detectedAt": "2026-10-16T09:20:43Z",
-      "oldHash": "4e8975bf031aef54359b1d97800f9c2a0917dbc0f7d283b3c66690266c6dc0cf",
-      "newHash": "64f1a4faafc2951f066bc6c970b568b66ce9ce94d8208f47dc4d1bed8a3e399b",
-      "title": "i-Comparateur de prix"
-    },
-    {
-      "id": "COMP-009",
-      "url": "https://www.pricerunner.com/",
-      "detectedAt": "2026-10-16T09:20:42Z",
-      "oldHash": "6e14879d312b0da0563dc16665afb7d4adadd527d249ecbdfe8b08c36675143c",
-      "newHash": "b112ff0c50d5cb8f3c90b11a27fa1cf097b73796aa0d62574001354bcc9a79a1",
-      "title": ""
-    },
-    {
-      "id": "COMP-010",
-      "url": "https://pricespy.co.uk/",
-      "detectedAt": "2026-10-16T09:20:43Z",
-      "oldHash": "b099427bb5b5390455c957d6ac01e1f9c79d0c4a8f41b93f027ef3b6f638fadd",
-      "newHash": "35c529840e2409d84d6fadddcab126c7bce2581a762fc346ebb1297b58809e25",
-      "title": "Price Comparison | Find the best deals at PriceSpy UK"
     }
   ]
 }
