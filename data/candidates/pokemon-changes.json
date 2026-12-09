@@ -1,9 +1,729 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T04:14:46Z",
+  "updatedAt": "2026-12-09T18:21:31Z",
   "catalog": "pokemon",
   "count": 250,
   "records": [
+    {
+      "id": "PKM-0032",
+      "url": "https://huntersquest.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "781cdf66fc0447c6631c2f76601eedb58e0b9c64f6e94f8899b972fe0b8629a7",
+      "newHash": "3fc5bf297bd335c10f2ccb8d5ec3f2ce978a1f33e11ded4e6a67ffe0e0be2ec5",
+      "title": "Cartes Pokémon, Disney, One Piece et Produits Dérivés – Hunters Quest"
+    },
+    {
+      "id": "PKM-0033",
+      "url": "https://pika-boutique.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "a6a6af0ed38f87a88ff283592712474c8a178f3bb0cb045b58ee26fec278f026",
+      "newHash": "21b8cb863eb7fb39d96ccb68283f3d0dc34d5cddadaa79e7c9b8221c4277eee0",
+      "title": "Pika-Boutique | Boutique de cartes Pokémon"
+    },
+    {
+      "id": "PKM-0034",
+      "url": "https://www.tradinggeek.fr/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "dfe448aa23158c0c6caeaedc6c04e3176a7ac7a172fa33c3524db72c96396017",
+      "newHash": "d20f179b5edddc758fc5e64ebdc71f71d6c6efbe540a8431b545082e9583731e",
+      "title": "ACCUEIL -"
+    },
+    {
+      "id": "PKM-0035",
+      "url": "https://www.irahimcorp.fr/",
+      "detectedAt": "2026-12-09T18:21:22Z",
+      "oldHash": "de524d4c9c021edcd16b7b50ccbaa717644b864c8c40ce1012af6073a14cab82",
+      "newHash": "f1e1a92185a317a771cb22cfe7d8091edc0070430ebc28fd8a6b8e0f2899c794",
+      "title": ""
+    },
+    {
+      "id": "PKM-0036",
+      "url": "https://gmshop.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "a9e7b27fa56160c88821422c879591c564565605cb1a6aa2cc9822ef4bf1f3c9",
+      "newHash": "414c8e32961fc6bba6f8a0330f2bd8fd33ac7d8a466d8e983d4434cc933e7434",
+      "title": "GM Shop by Gamemasters – Boutique TCG Pokémon & Riftbound"
+    },
+    {
+      "id": "PKM-0037",
+      "url": "https://mymesis.fr/",
+      "detectedAt": "2026-12-09T18:21:20Z",
+      "oldHash": "c1e4183ff91bb01a9674d9714ec90ae5186bdc7e645bd4f5032d72bda59c2092",
+      "newHash": "65c650f5833a9f2611be21c81e6da9c3df64d8d5e0330e99e3139b38e063d036",
+      "title": "Mymesis – L'art de collectionner"
+    },
+    {
+      "id": "PKM-0039",
+      "url": "https://hitmstreet.fr/",
+      "detectedAt": "2026-12-09T18:21:20Z",
+      "oldHash": "83fed8751fa0417a5a56e5968680b8c6ab2f19cc2d4605cfa97f0bc3e30c3068",
+      "newHash": "4fbe9478afc4c9f1dccee1e986726e6458ba535a47b919372bb5d175c6bd2cb0",
+      "title": "Hit'M Street – Hit'm Street"
+    },
+    {
+      "id": "PKM-0040",
+      "url": "https://pokestock.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "844665e063c8473287618e04e65a859bf98319c97cad72b93b2377006b28143a",
+      "newHash": "3ad28c9bb112fe0510139f9d7142f55636411bfb142a5923719dbbc3e353d65e",
+      "title": "PokeStock, votre boutique spécialisée en Pokémon"
+    },
+    {
+      "id": "PKM-0042",
+      "url": "https://golden-poke.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "e3b938e6bbbc51172892c470b64fe4f17e23f03b7bfed8016bc3ee5efc2a1b82",
+      "newHash": "55c234e1893b4ec40c9994d7bd22605b7a79f9cc83337d6605f085ac714a3cc6",
+      "title": "Boutique Pokémon – Boosters, Coffrets et ETB | Golden Poké"
+    },
+    {
+      "id": "PKM-0044",
+      "url": "https://ark-games.fr/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "9900213c4fed79cc7f0d0c25b4078c6ece44fc465cfab3e671c5fe35b99484a6",
+      "newHash": "10ae0408e2c39922cba05a80fea62533efd4290feb44b34d062e638b1d38a46d",
+      "title": "ARK GAMES STUDIO - ARK games studio"
+    },
+    {
+      "id": "PKM-0046",
+      "url": "https://lmdx.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "1077dbfab7506a2f3ce5068970ab9ca15625d1b5330713d30ea0fedc94dfe91f",
+      "newHash": "401fe605636b0e6fcab462862d18b33c9aa11fb06e85e72ad7eaa4e024c006a3",
+      "title": "Le Monde de Xu (LMDX) — Boutique Pokémon TCG & jeux à Saulx-les-Chartreux (91)"
+    },
+    {
+      "id": "PKM-0047",
+      "url": "https://buycards.fr/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "9b723a326a636304c14031fc67aba4394413265e21bd60c59d04d5ee9bb07ad3",
+      "newHash": "3bd2d2907b47f15de8b40feefcfe1b6d601037148fa20db6dd1c42deeea8a0d4",
+      "title": "Buy Cards: Cartes à Collectionner Et Accessoires De Protection Pour Tout TCG"
+    },
+    {
+      "id": "PKM-0049",
+      "url": "https://lepolymorphe-cambrai.fr/",
+      "detectedAt": "2026-12-09T18:21:21Z",
+      "oldHash": "8d4267f47180b8262419e8de25221510f01f089df5351e74bcea6a89edbcc08f",
+      "newHash": "2f69092da001e9837514d4c10684f843f409ba3e56ae3ae06d6716557640e81e",
+      "title": "Le Polymorphe Cambrai - Bar à jeux - fléchettes et boutique de jeux"
+    },
+    {
+      "id": "PKM-0050",
+      "url": "https://www.konobacards.fr/",
+      "detectedAt": "2026-12-09T18:21:22Z",
+      "oldHash": "eb04258fe48ad9246042006b06c5bfc720f852eaa9c51fffc0c468a80f154f5c",
+      "newHash": "f4fe0db887c4c258442662f489f7fbad94882f93792a194a7c8e1ba9395398bd",
+      "title": "KONOBA CARDS – Spécialiste des cartes à jouer à Rouen"
+    },
+    {
+      "id": "PKM-0053",
+      "url": "https://www.pokelite.fr/",
+      "detectedAt": "2026-12-09T18:21:22Z",
+      "oldHash": "ac6c6128086932ab63cdfda9975bb5b7b54e07ac80113e980be2a7e55f87d93c",
+      "newHash": "6fa60929da71297c7cd41d8e07d5d382574c97f405cc945a4d531c2efdc6f353",
+      "title": "Pokelite — Boutique en ligne TCG Pokémon, Lorcana & One Piece"
+    },
+    {
+      "id": "PKM-0054",
+      "url": "https://love2collect.fr/",
+      "detectedAt": "2026-12-09T18:21:22Z",
+      "oldHash": "aebdfa5e2522b7924c2fcc4205e27dc38af2da25b34138160974e664af870748",
+      "newHash": "dabb30abe8db4139bb80c9ca3b906d17802f9af9145e140317e7dc2517ee9684",
+      "title": "Love2Collect | Boutique Cartes & Pochettes à thème"
+    },
+    {
+      "id": "PKM-0056",
+      "url": "https://espritpopshop.fr/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "d201d3944ac6940b020244dbe920a7120370228b905f415dcaa49600a0cfd467",
+      "newHash": "76fbb516388658ad5536c5ff8ca37b253c137199a1a1bcc120aca6de8c320397",
+      "title": "Boutique Pop Culture à Pau | Esprit Pop Shop"
+    },
+    {
+      "id": "PKM-0057",
+      "url": "https://jmcards.fr/",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "7c338cca420baf9fabcdb1e9b40b6e3ff02c601c96b3c32e63937e44326ff067",
+      "newHash": "ae3656001495843c58c018c62d309a971c78426763b3a3663abdf8915f86bc5e",
+      "title": "Boutique Pokémon & cartes TCG à collectionner | JM Cards"
+    },
+    {
+      "id": "PKM-0058",
+      "url": "https://pikadi-collect.fr/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "f531282573965d975127d80c14a5365205c7aa1edb340438352dfdcb48618910",
+      "newHash": "a145e07d0bde0bf95947be553ed562c528597aa99505b5c3edfa55477d143a84",
+      "title": "Pikadi Collect"
+    },
+    {
+      "id": "PKM-0059",
+      "url": "https://shop-in-touraine.fr/taxons/marchand/kmi-house",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "e64c084c4848bf1acd4c2baaf6c7256e706aca879b9828d3537b417d9b2aacc1",
+      "newHash": "3cf58adcb7af3fb5c411966fef65c015527dc996aa939d112de3445889303e10",
+      "title": "Kmi House - Shop in Touraine"
+    },
+    {
+      "id": "PKM-0060",
+      "url": "https://mangasuki.fr/",
+      "detectedAt": "2026-12-09T18:21:22Z",
+      "oldHash": "9fbc3120f71625f55ecd8f313a3296b04473519fb549691813cfb407eab6e4bb",
+      "newHash": "757d06f51ebcb9c4c28558ca374a59390e53267e0fcee936f887c465f5ed35b3",
+      "title": "MangaSuki"
+    },
+    {
+      "id": "PKM-0063",
+      "url": "https://www.vegastore.fr/",
+      "detectedAt": "2026-12-09T18:21:22Z",
+      "oldHash": "45f84ddde11bd5691332dd2ecce65087738d5cb638b78fea6134d8c6377888f3",
+      "newHash": "f371303e3e126dfccf8c8b714ac9b92fc67c09486a58288082ad245f1def7744",
+      "title": "VegaStore - Boutique Carte Pokémon et Figurines"
+    },
+    {
+      "id": "PKM-0064",
+      "url": "https://www.dracaugames.com/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "5ed9fe64cd16073d8490edb520727acc990934b8bc9aeefe33700dae9245e9c5",
+      "newHash": "5834b6c8e4cf0eaa78bb57b93de92f8d3ecd80b47b0ad2ba35ca21d9dd5af1ef",
+      "title": "Boutique de cartes à jouer & collectionner – DracauGames"
+    },
+    {
+      "id": "PKM-0065",
+      "url": "https://feedmy.fr/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "472a864949be4b9ad4fc260cc8e0d78d7395df95addf43d3b979a3132e9c529a",
+      "newHash": "d77f583f6130afc7880b0db1820acae30c5d1b41cdac61c921a52728b7542161",
+      "title": "FeedMy | Spécialiste Beyblade X, Cartes Pokémon, Naruto Kayou & Jouets"
+    },
+    {
+      "id": "PKM-0066",
+      "url": "https://www.parkage.com/",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "6ff62da41fe091adc25a713c96dfb73ae99412bb249fc790f5cc6d34b5dba6e1",
+      "newHash": "b316fd05d643189a47301535f743ca1b93cf45f442473c895896ceb604aacb17",
+      "title": "Jeux de société, jeux de cartes One Piece, Yu-Gi-Oh!, Pokémon, Riftbound, Naruto, MTG et bien d'autres - Parkage.com"
+    },
+    {
+      "id": "PKM-0067",
+      "url": "https://www.play-in.com/fr/gamme/3/pokemon",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "82ff0bf6802dde7ef9472cc132c14e97e8421a32cc68a37d286ae7a18c1b6c40",
+      "newHash": "5cd68e344e0df8180bbf348922c4c1209ff1683ff620f0d4de96c645c351c5ed",
+      "title": "Acheter vos cartes à collectionner Pokemon | Playin"
+    },
+    {
+      "id": "PKM-0068",
+      "url": "https://www.ultrajeux.com/jeu-4-pokemon.html",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "d1b01fd3eb81c413736a294e5342f4ba4bc3ca442226ac689cfb73c2044d5afe",
+      "newHash": "3dd2748359700ca058d6078cf6901c1eb60db8158bd421bbdf7ba6fd735b6b70",
+      "title": "Pokmon - UltraJeux"
+    },
+    {
+      "id": "PKM-0069",
+      "url": "https://www.philibertnet.com/fr/212-pokemon",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "d5121cbe6f17b256417f34639dea9f9c20941ef2ac89ab0adba522d5cc12e393",
+      "newHash": "fc629a9b5e5243be62f06156b30a51f1eae3293c3311e1448e51e62e1fc3c533",
+      "title": ""
+    },
+    {
+      "id": "PKM-0070",
+      "url": "https://www.ludifolie.com/59-cartes-pokemon",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "4865dc6ee5fc8dcc369db9a74fbe0194519901c5538157742f2ba86646925428",
+      "newHash": "b8448acd6c9c40ad5369f3bad546352d8f02e68df1fe61609df65eaf1c734d9b",
+      "title": ""
+    },
+    {
+      "id": "PKM-0071",
+      "url": "https://lecoindesbarons.com/",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "76acc1ec5d5ed0b3789fcf00fab1fa35f6b42a198fd5ab2a1ebbd25be86626e4",
+      "newHash": "fe953783f0b2b4a5195e033f6fe910183d755564d79b169b282f0bdab362e064",
+      "title": "Spécialiste TCG : Yu-Gi-Oh!, Pokémon & Co. - Le Coin Des Barons"
+    },
+    {
+      "id": "PKM-0073",
+      "url": "https://www.kingdultes.com/collections/tcg-pokemon",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "0c1f3c360b76a6859a87536e3d858e0c4e1bb43c98e93bdd5603d721e297d532",
+      "newHash": "91884b54fa5760f6196c10f25f5a3a185bc6f0e3020fa9fd871b5451e18f5a98",
+      "title": "Cartes Pokémon, boosters, coffrets et displays | KingDultes"
+    },
+    {
+      "id": "PKM-0074",
+      "url": "https://investcollect.com/",
+      "detectedAt": "2026-12-09T18:21:23Z",
+      "oldHash": "af9bd2e8cf7e249b34bdf1806e935e486a575cd8c693957bb43b92ebfa484062",
+      "newHash": "d629d9c2930227cb714209f37632bfb2271721dd10f97daaa57bc6be34789f18",
+      "title": "Invest Collect"
+    },
+    {
+      "id": "PKM-0076",
+      "url": "https://www.letempledujeu.fr/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "5295292829461969cca2574a3bed07574639cbeae6e192aadbc0dba78f242ff6",
+      "newHash": "991d91e090ff087ead98ccafc38627c9b8dce67cbb8f1ba336b69f89afd111b8",
+      "title": "LETEMPLEDUJEU.FR - jeux de société, figurines, JdR, ..."
+    },
+    {
+      "id": "PKM-0077",
+      "url": "https://www.atmos-arena.com/",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "bf026d3a3de5959b3500d02635ed7d8b036e2192209f432536c70184cca51590",
+      "newHash": "797e13b1effff0617882c2e3c7addf2a71b4fd44fcc31cea0c40eef90688792d",
+      "title": "Atmos Arena – Venez jouer chez nous"
+    },
+    {
+      "id": "PKM-0078",
+      "url": "https://baroncollections.fr/",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "bc0c0c062117613d1c705a333c33590f135d992dbe45fbead6f038258a510899",
+      "newHash": "64a93db225545ddcd73eca666c8a2dc1394077a9a68b44ad4d8e9d43b7349c8c",
+      "title": "BaronCollections"
+    },
+    {
+      "id": "PKM-0080",
+      "url": "https://sortileges.fr/shop/category/cartes-pokemon-417",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "c63a9586302c25adc87e1623344bfaf9895b1fe22b8cd5a4c38951f4a1b74c98",
+      "newHash": "c926ac54cb2d259d8ed25cb8e7529388454ec6f9de5a721546109d938970773e",
+      "title": "Cartes Pokémon — boosters, decks & coffrets | Sortilèges"
+    },
+    {
+      "id": "PKM-0081",
+      "url": "https://www.trollune.fr/rayon/pokemon/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "468502d43d3c372eb3b69ae906d7ee044816edc3b1ca4dce62a5addc7b43dd1c",
+      "newHash": "c6fa6e02a6f3803a1d6cd58b008b439e3f8520eca33b611470d31b738fb6774e",
+      "title": "Pokémon - Trollune"
+    },
+    {
+      "id": "PKM-0082",
+      "url": "https://cardsgeneration.fr/en/collections/pokemon-francais",
+      "detectedAt": "2026-12-09T18:21:24Z",
+      "oldHash": "7e6de2befacab5df776c4e863e2533c41ec5e3271081ff1003ab46cd24a3f218",
+      "newHash": "672d5dc4cd9de1f3a059c070c93e53b5ebc8b0a57b761472af3e2be1c3a708dc",
+      "title": "Pokémon French - CardsGeneration – Japanese Trading Card Shop – CardsGeneration – Boutique de cartes à collectionner japonaises"
+    },
+    {
+      "id": "PKM-0083",
+      "url": "https://jollycards.fr/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "7e366d7b56854326fff0480899d84e9fb83785d27269665c28a23aad6f4cbfc3",
+      "newHash": "60dcd378d38a428a1df743cd72500844deb258ba83e111de1addd79b98f31e6e",
+      "title": "Boutique Pokémon, One Piece et Naruto : Cartes, Coffrets.. – JollyCards"
+    },
+    {
+      "id": "PKM-0084",
+      "url": "https://pokebinome.fr/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "eb9bc3422fe6558474c806a6e8e50fe102251886b8665a62c98e0c6fcc4cd886",
+      "newHash": "d6a9d56f86915844194f7d11f17a2f01463a4a358aadcbec38b4d4af5296034e",
+      "title": "Pokebinome"
+    },
+    {
+      "id": "PKM-0085",
+      "url": "https://domainedescartes.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "45f38b24c43db75db871367bbe24d94b810e9db0306c38cf7db8f4c63b834fea",
+      "newHash": "3edf9f8607bb4264569ee6f314da34a12424fbc81300e93c813d2fd67cd49152",
+      "title": "Accueil | Domaine Des Cartes"
+    },
+    {
+      "id": "PKM-0086",
+      "url": "https://www.maitresdesarenes.com/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "60bee9f25207cabe34d9b4bd7ac517dbe85c47cbe4cd1b3c163845aa268f7895",
+      "newHash": "e52e864bdb474b8828dd88a0f4b89fea15fb92b5f9a7c3bf5e2465da984ec764",
+      "title": "Maîtres d’Arènes® – Boutique Pokémon, Cartes TCG & Produits Scellés Suisse"
+    },
+    {
+      "id": "PKM-0087",
+      "url": "https://cardlabtcg.com/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "cc32a02a7bcf05da29e5519f05eddce03f801377ef24bd43bf46a649ea917770",
+      "newHash": "6a330190d4b9bb1c740d9e1d4f417ceca6e0150a565018d6687183b0396769aa",
+      "title": "CardLab™"
+    },
+    {
+      "id": "PKM-0088",
+      "url": "https://hobbyhouse.fr/",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "7f1f99892517e06da7c2683ed82911546a2bb2db957feed23dab704b62fd9ab4",
+      "newHash": "1b886eb5e2c81246d624c385c7f66832afc0a90632af1dd11d61a7781186df13",
+      "title": "Hobby House"
+    },
+    {
+      "id": "PKM-0089",
+      "url": "https://gradedcardcenter.com/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "4aa464eaa045ab7dec8ebf098b00a121ee250299b4257c8ab54c8c8506af0d76",
+      "newHash": "50e01bccc20d35d7b551ed0387e47acbe9e5903d5721a7c70efd0c459370b6a7",
+      "title": "GCC – Marketplace, Vault & Gradation de cartes"
+    },
+    {
+      "id": "PKM-0092",
+      "url": "https://www.micromania.fr/c/cartespokemon",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "804e7d058dfceccb923e6f01a2a51ec755ce9261ea98629ab40d0f5c11f56154",
+      "newHash": "440cd9976df1a9d55f0193dd18e949418710054dc7e7fdacada9e70485243bd9",
+      "title": ""
+    },
+    {
+      "id": "PKM-0093",
+      "url": "https://www.joueclub.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "39503c6501715df672c40e2b95f70c9218ec23fc3c7f11f0fcc8f2ddfe984e5d",
+      "newHash": "6fec570c70cb9236b69538487be56d67395f0f1923ab0656be7f2289caf9420b",
+      "title": "JouéClub | Spécialiste des jeux et jouets pour les enfants et adultes"
+    },
+    {
+      "id": "PKM-0095",
+      "url": "https://www.lagranderecre.fr/cartes-a-collectionner/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "95b1160dc4ebae97e6100d5e7d543fb73249febcff93a96ffa56b77d8e099c51",
+      "newHash": "487a004aec34b5ac6bca99b917120cb07bc4d4dffa74351827448b93b8cf73b2",
+      "title": "Vérification de votre navigateur - La Grande Récré"
+    },
+    {
+      "id": "PKM-0096",
+      "url": "https://www.smythstoys.com/fr/fr-fr/jouets/jeux-de-societe-et-puzzles/cartes-a-collectionner/cartes-pokemon/c/SM1301061101",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "fbd8433b07b54299dff4767f665851bc6fbca5895adec2cdf3740486af954cd3",
+      "newHash": "49495f40594acaf88c4025549a766e669c8a7a1a2f59b2e66109428434c989ff",
+      "title": "Pardon Our Interruption"
+    },
+    {
+      "id": "PKM-0098",
+      "url": "https://www.auchan.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "c08be46f7547a4b052601771743b6696c479287a265fa2c37140a627a9f413f2",
+      "newHash": "50c2566035cb6e37386da23293aeaf76a8a9b27715b2abeeea5eeca66fc84857",
+      "title": "Auchan. Promos, infos drives et magasins, courses en ligne livrées à domicile."
+    },
+    {
+      "id": "PKM-0099",
+      "url": "https://www.e.leclerc/cat/cartes-pokemon",
+      "detectedAt": "2026-12-09T18:21:25Z",
+      "oldHash": "73cd6335c619c54bb3aed19d776814c57d49f2ebd1afdadc763c238393c22158",
+      "newHash": "ccba56ab2aeb0b60ba18b3c42053551d362dcf5bcec3a52cb4946ccebccf20f5",
+      "title": "Cartes Pokémon au meilleur prix | E.leclerc"
+    },
+    {
+      "id": "PKM-0101",
+      "url": "https://www.monoprix.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "0408ba3ac3f728028e0b1745cd09c5f5d02f9f234d59cce7b08017de367b1382",
+      "newHash": "b3328eade4fee7f2735fec27ceb80c025cb90c312ef39d6e9677861fc2b72d7d",
+      "title": "Accueil | Monoprix.fr : Courses et Shopping en ligne et toutes les infos de votre supermarché"
+    },
+    {
+      "id": "PKM-0106",
+      "url": "https://www.vinted.fr/catalog?search_text=cartes%20pokemon%20fr",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "633698967ebbda2074e92ec584fbdf56e909a67813868df48e22a5c88b7b41f7",
+      "newHash": "6a9f527f99919a2f80e8386d69266b22ba32b642d3f1e02533968d13d957c83d",
+      "title": "Articles | Vinted"
+    },
+    {
+      "id": "PKM-0108",
+      "url": "https://kinkai.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "2871f6ed842841cc98c7e92a98fdcbef3be8dc20f2067f0486237dac2bee3826",
+      "newHash": "265c56f7d9e287b7975586775576355c6b9768eb7255a89f5af73bc60a6b8546",
+      "title": "Kinkai - Cartes Pokémon gradées, Master Packs et pop culture"
+    },
+    {
+      "id": "PKM-0109",
+      "url": "https://voggt.com/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "46dca7064d820a8ddcc9ce541f55e9c5b98da90de49d46ac37430300a18f0191",
+      "newHash": "d30b8e9d5cc89793fd05854abc70d5546ada85d6b85bb15d65d6ab00736baa1d",
+      "title": "Voggt - Passions playground"
+    },
+    {
+      "id": "PKM-0110",
+      "url": "https://www.whatnot.com/fr-FR",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "2a1151c9d252298913baf9d932cfeba4d4e66937847b52066ceb0c4f739b26c4",
+      "newHash": "fcbd6dc946b81346acf61c301e473c0168e8fdb694742590430d514089bf1426",
+      "title": "Whatnot : Acheter, vendre et tisser des liens"
+    },
+    {
+      "id": "PKM-0112",
+      "url": "https://ledenicheur.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "f8faf0b2ff6086e3f1fab17cf4d9da2780b7bc3029495f6151a6aaa9754babb8",
+      "newHash": "92466d340b80327f38a56605144c5259482e7b916910bfbf1b8c4623d42e084d",
+      "title": "leDénicheur - Comparer les prix pour optimiser vos achats !"
+    },
+    {
+      "id": "PKM-0113",
+      "url": "https://www.pokeindex.fr/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "7c7fd93bc89858d2e7b0ad1e30aa6ee32887dcc727091f7ef15b06606444270b",
+      "newHash": "50984e531ccb26003db3e830e483a5df497cf86964e99df0aa1f07ea8814d6d5",
+      "title": "Pokéindex : prix du scellé Pokémon et bonnes affaires du jour"
+    },
+    {
+      "id": "PKM-0115",
+      "url": "https://universtcg.fr/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "cbf5774753e32f5e745938356df640f368f0c1672108bc904b42cafeb87f2233",
+      "newHash": "9fbd0f4564ce9c6762c1a1d454780641bcf62abd9e9a1d646a0dc5b81c52f79f",
+      "title": "Actualité, guides et analyses sur les cartes Pokémon & TCG"
+    },
+    {
+      "id": "PKM-0117",
+      "url": "https://keytwo.be/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "35587d1741327e28798a1c09cc649a9a1a2f2d576d2bbb73d1e426fa6453974c",
+      "newHash": "d4af47a35cfb942e4db471c72605bcfdd6d0cfbdb2c0bcee5b4d696fdd21c192",
+      "title": "Boutique Pokémon Belgique & France : cartes, ETB | Keytwo"
+    },
+    {
+      "id": "PKM-0118",
+      "url": "https://outpostbrussels.be/",
+      "detectedAt": "2026-12-09T18:21:26Z",
+      "oldHash": "ab6c3ade6d3c7f24d7960a8592188b434182818cb3d9fcc3c35e63e7188e26e1",
+      "newHash": "0d606b5eca5c4448f62b614d9524e9bbf04de64c30b5804c0f0d1e007873fd3c",
+      "title": "Pokemon, Magic the Gathering, One Piece, Lorcana, PC LAN à Bruxelles – OutpostBrussels"
+    },
+    {
+      "id": "PKM-0119",
+      "url": "https://www.leptitpoucet.be/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "36001dcd89e8c6ec3a4443b1f18fe83f469ea183d083fe16276ac56ab0c70251",
+      "newHash": "c357da6f99721f82c03d4434dc47ede4f95dd8f355176399cba23f8a93d5a009",
+      "title": "Le P'tit Poucet - Magasin de jouets et boutique en ligne"
+    },
+    {
+      "id": "PKM-0122",
+      "url": "https://strategygames.be/",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "3802a69f0b16d2b0017881554f7c1da02d7c931f81ccabd762127e09d56cbf23",
+      "newHash": "d9646c3dfab1021f6d95bff43a34e7f1b673850b272c521d0fd957c63baca376",
+      "title": "Accueil - Strategy Games"
+    },
+    {
+      "id": "PKM-0123",
+      "url": "https://vinticards.be/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "bf483c7aaabbeeaf4c0b012d9eb9fc182849b42a23273b0a9b9d1c0af0ee028b",
+      "newHash": "bad9a91475b75ba36ea6c272e8348f2608e627b4ab2f95be6e7017c4bf2bc6e8",
+      "title": "Pokémon kaarten kopen – Ruim assortiment en snel geleverd"
+    },
+    {
+      "id": "PKM-0124",
+      "url": "https://www.gamegear.be/fr/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "6cb3980605581e6b6dfafd91923a259b05210e013652f32af593a86f666c3d4e",
+      "newHash": "dc15172214cfa1397629871a49f88406e628647d81ae76dcc1c2b59bad4d55bd",
+      "title": "GameGear | Improve your game!"
+    },
+    {
+      "id": "PKM-0125",
+      "url": "https://www.ichiban-store.be/",
+      "detectedAt": "2026-12-09T18:21:27Z",
+      "oldHash": "8ba0ab0090b124d78d878c6e61a33bd844237a657697352e87b107a73d404a05",
+      "newHash": "b3e444974a1deb8e70513f60294cb9bb64b8f16133917f40f67e50d77ac564c1",
+      "title": "Ichiban Belgium - Figurines, Maquettes & Goodies Manga"
+    },
+    {
+      "id": "PKM-0127",
+      "url": "https://susume.be/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "4aa93cb7ac8ff5bac1ae4f3a558d91096369dc2babd3c8f5232161725856b3e3",
+      "newHash": "fd8c1455f12b838c7746925faf7c153acf8319394ab98c3e5c9ee4f61fd02ee0",
+      "title": "Susume | Boutique Manga & Anime"
+    },
+    {
+      "id": "PKM-0128",
+      "url": "https://bruxelles.ludotrotter.be/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "32a6eb65bcdeb184700c7c86ca97ad41a3acec226b9b8df4800ac7342abb7527",
+      "newHash": "63d37a18333ffedc28bea0ea841900cf0ea090aa4a739aac0f7eab05e6a812be",
+      "title": "Accueil - Ludotrotter Bruxelles - ( Dédale )"
+    },
+    {
+      "id": "PKM-0130",
+      "url": "https://playmogames.be/",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "1f1232f2f51758b07a3d6d7cb1c19678a37eddc86332c84550d37051ee754508",
+      "newHash": "d8b7214c5cdd539bd2a6a2dfcad29a0649b4ec5698c518465aee5b17f3ed72ca",
+      "title": "Playmogames : réseau de boutiques spécialisées dans la vente, l'acha.."
+    },
+    {
+      "id": "PKM-0131",
+      "url": "https://www.lamaisondesakura.be/",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "d2de62d986e3127f27935a9edeb7d3124f725598c299f6d50dae32f9397b88bc",
+      "newHash": "792b9080991f5c74466ded2265ad3e01f3e81e5c58a7b058d7067b9aba039283",
+      "title": "La Maison de Sakura - La Maison de Sakura"
+    },
+    {
+      "id": "PKM-0132",
+      "url": "https://www.multimediashop.be/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "6d4eb6c6887e342991b0d5238727daca1996dc44519681d1ba3b96cfe7e6a73a",
+      "newHash": "efdcd81bb245dfa4a67b4b9483848c070c2a777d6311d371f447b8db8b15a96f",
+      "title": "Multimedia Shop | Magasin de Jeux-Vidéo & Cyber Café - Accueil"
+    },
+    {
+      "id": "PKM-0133",
+      "url": "https://casedepart.be/fr/cataloguegrille-famille%3Dpokemon%26id%3Dsq3adt122s",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "cdb86476860a3dfe468ff0b4661c91f57906c41a90495a757ca7f53d53b736fc",
+      "newHash": "b15c43168857b7bb2a0c8b0f296239b4a21041718c5e065d09370c732f32ee78",
+      "title": "Case Départ | JEUX DE CARTES / POKEMON"
+    },
+    {
+      "id": "PKM-0134",
+      "url": "https://www.eclipsetcg.be/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "7328f4be90a753a7ada5cc95522664dc8f78b3d37e5b7eb584a828fc6f880db6",
+      "newHash": "4be42c0deceb67f282bc605ecbe65baf9883ec1799d5215c85324bb97068948b",
+      "title": "Eclipse TCG – Pokémon, Magic, Lorcana & Rare Trading Cards"
+    },
+    {
+      "id": "PKM-0135",
+      "url": "https://www.mavapokemon.com/fr/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "1dcb9cf31b7def6b5e83e7b42f19e0dc338ed2b77d8ba350c8e1c03d189924ac",
+      "newHash": "caf5bd8688a7ad0e917df09b0a5f3fd4d9cb6a0d4c5798aef6ca22f137b56935",
+      "title": "MAVAPOKÉMON — Boutique Pokémon à Bruxelles, cartes & produits officiels"
+    },
+    {
+      "id": "PKM-0138",
+      "url": "https://tcgwinkel.be/fr",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "cf8181611f93bd497ee67ec8b16f5ec63c965b7f07072137a7114bd765f01060",
+      "newHash": "4e1bc3b4ea3112ed13ae6c43487b9ea43ff2f13ea9e12b9a8649a47afc72bd53",
+      "title": "Votre boutique en ligne de jeux de cartes à collectionner – TCG Winkel"
+    },
+    {
+      "id": "PKM-0139",
+      "url": "https://www.sajou.be/cartes-pokemon/",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "1c415f9783c2423382ceb0569d901c949e4b0d6032fb497448129710cc77d430",
+      "newHash": "d298b04c193633de91a511670ea26c8e09efdb43f46338f3b145de7d8386eefa",
+      "title": "Cartes Pokemon - Magasin Sajou à Bruxelles (Jette)"
+    },
+    {
+      "id": "PKM-0140",
+      "url": "https://belgiumpokecenter.com/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "a3ffa024cdcd8518d0cc6c6988959714c8989f7a9d90a9f4ea81eda8a3b65a8f",
+      "newHash": "b220f738ce4c71367d35b7f79b5f21446954289ecc0693bb917f27e373e113b6",
+      "title": "Boutique Pokémon Officielle – Belgium Poke Center"
+    },
+    {
+      "id": "PKM-0141",
+      "url": "https://www.tcgpokalex.com/",
+      "detectedAt": "2026-12-09T18:21:28Z",
+      "oldHash": "a42ba17af3439fe3f7ecfb9e076a40a8c400285d553ebff3a757b25c67ae2cc6",
+      "newHash": "d6da688ba2c1dee06894ab9488034d883ac719719e802388a3bdd694b437f207",
+      "title": "TCG PokAlex cartes, display, etb, Pokemon, Lorcana, Magic, Yu-Gi-Oh!"
+    },
+    {
+      "id": "PKM-0149",
+      "url": "https://www.2ememain.be/q/cartes+pokemon/",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "6c842e07285a46c331865816c57df8404694161ca82f74a7b13dc890ae34be97",
+      "newHash": "bf9aaae95b66e31b09f4e4b9ba2fb377e955169a8b845d8efb3ac58f5e8e83b2",
+      "title": "Cartes Pokémon à Collectionner | 2ememain"
+    },
+    {
+      "id": "PKM-0152",
+      "url": "https://www.vinted.be/catalog?search_text=cartes%20pokemon%20fr",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "52c7f20b4cce309eefbd522d52a84e10cbe9f472283e490efe4cb76532bc0f1f",
+      "newHash": "0532f8b0152bcec468d731c1c9875fffada7f4d143b8c4081c2683975c55697d",
+      "title": "Articles | Vinted"
+    },
+    {
+      "id": "PKM-0154",
+      "url": "https://pikastore.ch/",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "ed4eae4abb47ef450f7a1107104621917e06fa2112ab25022638cf12238170c4",
+      "newHash": "cd51e27fc333b90079853d6e652db993075fb49d535caf8d4039c752a0da5fe3",
+      "title": "Pika Store | Boutique Pokémon Suisse"
+    },
+    {
+      "id": "PKM-0155",
+      "url": "https://poke-swiss.ch/",
+      "detectedAt": "2026-12-09T18:21:29Z",
+      "oldHash": "4d8674728154425adb35be44656a94452e53b5d505600421df095912c341751c",
+      "newHash": "94229e61d6935b3014bdb92ee93caca0e32935f871a4c1dd98b5fae075ef32db",
+      "title": "Poke Swiss"
+    },
+    {
+      "id": "PKM-0156",
+      "url": "https://geek-online.ch/",
+      "detectedAt": "2026-12-09T18:21:31Z",
+      "oldHash": "bf759a238cfffbe73103da5f77a1bf40289465e3e450d9869c4d820e093a8e2a",
+      "newHash": "38ba564d984d8d2c13a51b8f43a86202e165419c936744a6c4fbc91db468ff90",
+      "title": "Ton shop spécialisé en trading cards et retro gaming en Suisse romande | Geek Online CH"
+    },
+    {
+      "id": "PKM-0157",
+      "url": "https://theuncommonshop.ch/fr/",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "f7bea3ef2ab4a4a661acfba03763a0e7dcd4137bd6ca51f24afd6cf8c504e1c5",
+      "newHash": "231ed841fa26a921086888d1c8daa80cf69181a29de03b10306ec24b6e0b069d",
+      "title": "N° 1 des boutiques de jeux de cartes à collectionner en Suisse | The Uncommon Shop"
+    },
+    {
+      "id": "PKM-0160",
+      "url": "https://laschocards.ch/fr",
+      "detectedAt": "2026-12-09T18:21:31Z",
+      "oldHash": "cb23f720b00a4b3bb8208817e9bf58054339e9d9a7ff35b53b6247ca4a218f5b",
+      "newHash": "f40b29432c4d610f1b5b627ecd342423a02677a7f68e67223e97bd80cf55c818",
+      "title": "Acheter des cartes Pokémon en Suisse | Boosters, Displays & ETB"
+    },
+    {
+      "id": "PKM-0161",
+      "url": "https://www.games-sanctuary.ch/fr/jeux-cartes/jeux-collection/jeux-cartes-pokemon.html",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "3b9bd571b67569fa78af5831bdb95db0cb84480c37c1612a335eee3a1a33a057",
+      "newHash": "57ae6d0f59aab3d7b41f3138489fd1b88baea2a62e0c722090a878c608ee8306",
+      "title": "Just a moment..."
+    },
+    {
+      "id": "PKM-0162",
+      "url": "https://edujeu.ch/",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "7b635aca27648a7001cb68a7f058de5545c22a1ee6de23da1aaaf739fd7dba10",
+      "newHash": "ecebf5856bb111e504746c4fbbe54fcda6ff7031a805c78810e30b3e6cfe6a27",
+      "title": "Pokémon, Lorcana, Magic & jeux de société en Suisse - edujeu.ch"
+    },
+    {
+      "id": "PKM-0164",
+      "url": "https://sparkleaf.ch/fr",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "82b0e5147cf385176cfd0d7141876b4ddeb0f23fd759ff99e5528c197dbc4df5",
+      "newHash": "dab083c4427a21b59e0e16b1d3ef0b00354162ab730b3c6e2b8b8a920677481d",
+      "title": "SparkLeaf TCG - Boutique de cartes Pokemon Suisse"
+    },
+    {
+      "id": "PKM-0167",
+      "url": "https://www.cardlounge.ch/",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "6aabb4a8b6cade82150438295866da46392a164947a9dc1bf7c0cf06b9061c49",
+      "newHash": "8529afe4ccff0060849c725aeb12e07382e775154560957feeaf4ac0b138f855",
+      "title": "CardLounge"
+    },
+    {
+      "id": "PKM-0168",
+      "url": "https://frozenmisoxtcg.ch/",
+      "detectedAt": "2026-12-09T18:21:30Z",
+      "oldHash": "17be7df1520ebe76464968d21ce64eba2990220aff64326c14696351b763827c",
+      "newHash": "f98d7867b4cf8fd8cf923dcf9f1a590f9951c70b6c3bf4a3cd0ab75708a18285",
+      "title": "Swiss Trading Card Shop | Pokémon & One Piece Boxes | Frozen Misox"
+    },
     {
       "id": "PKM-0131",
       "url": "https://www.lamaisondesakura.be/",
@@ -1283,726 +2003,6 @@
       "oldHash": "33922eb1f4a67437ec12ea35edae994717da6a239b329ac550332c79e95aeaba",
       "newHash": "7e6de2befacab5df776c4e863e2533c41ec5e3271081ff1003ab46cd24a3f218",
       "title": "Pokémon French - CardsGeneration – Japanese Trading Card Shop – CardsGeneration – Boutique de cartes à collectionner japonaises"
-    },
-    {
-      "id": "PKM-0083",
-      "url": "https://jollycards.fr/",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "c99475d7bc09958260b8d7084c5e2af00ade14392e887a9fe2f152936043c214",
-      "newHash": "7e366d7b56854326fff0480899d84e9fb83785d27269665c28a23aad6f4cbfc3",
-      "title": "Boutique Pokémon, One Piece et Naruto : Cartes, Coffrets.. – JollyCards"
-    },
-    {
-      "id": "PKM-0084",
-      "url": "https://pokebinome.fr/",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "c0baf5d6e56eb9a3e684c174942c1737b240b1dbb7f1da3ecef478d47e6a88fb",
-      "newHash": "eb9bc3422fe6558474c806a6e8e50fe102251886b8665a62c98e0c6fcc4cd886",
-      "title": "Pokebinome"
-    },
-    {
-      "id": "PKM-0085",
-      "url": "https://domainedescartes.fr/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "fcee667ed51e9007969f13359e479607661592abc9d465ac51e651417b8d7833",
-      "newHash": "45f38b24c43db75db871367bbe24d94b810e9db0306c38cf7db8f4c63b834fea",
-      "title": "Accueil | Domaine Des Cartes"
-    },
-    {
-      "id": "PKM-0086",
-      "url": "https://www.maitresdesarenes.com/",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "02583c64d9a96297a672eaffdac6b08f8ae21bb18514926a55f4abce6d6013c2",
-      "newHash": "60bee9f25207cabe34d9b4bd7ac517dbe85c47cbe4cd1b3c163845aa268f7895",
-      "title": "Maîtres d’Arènes® – Boutique Pokémon, Cartes TCG & Produits Scellés Suisse"
-    },
-    {
-      "id": "PKM-0087",
-      "url": "https://cardlabtcg.com/",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "737907e12a6e356f408719afd07a94e061ad855e788776df7349457dbd08bd4a",
-      "newHash": "cc32a02a7bcf05da29e5519f05eddce03f801377ef24bd43bf46a649ea917770",
-      "title": "CardLab™"
-    },
-    {
-      "id": "PKM-0088",
-      "url": "https://hobbyhouse.fr/",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "9b5e20496d0710103dd06beb2fa1e12b9afe191c4066961d8ea153fd918ca698",
-      "newHash": "7f1f99892517e06da7c2683ed82911546a2bb2db957feed23dab704b62fd9ab4",
-      "title": "Hobby House"
-    },
-    {
-      "id": "PKM-0089",
-      "url": "https://gradedcardcenter.com/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "8a0e3cdd9fefc72eba92f609b0146ab0509a0a9c077e82a49ce5cec6cb1f199a",
-      "newHash": "4aa464eaa045ab7dec8ebf098b00a121ee250299b4257c8ab54c8c8506af0d76",
-      "title": "Cartes gradées, enchères et objets de collection | GCC"
-    },
-    {
-      "id": "PKM-0092",
-      "url": "https://www.micromania.fr/c/cartespokemon",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
-      "newHash": "804e7d058dfceccb923e6f01a2a51ec755ce9261ea98629ab40d0f5c11f56154",
-      "title": ""
-    },
-    {
-      "id": "PKM-0093",
-      "url": "https://www.joueclub.fr/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "c3d4cb3d3b8f4cb2ee03fcb030b17f202bf8f3e682f12e320232dceeabf5cc32",
-      "newHash": "39503c6501715df672c40e2b95f70c9218ec23fc3c7f11f0fcc8f2ddfe984e5d",
-      "title": "JouéClub | Spécialiste des jeux et jouets pour les enfants et adultes"
-    },
-    {
-      "id": "PKM-0095",
-      "url": "https://www.lagranderecre.fr/cartes-a-collectionner/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "c3d4cb3d3b8f4cb2ee03fcb030b17f202bf8f3e682f12e320232dceeabf5cc32",
-      "newHash": "95b1160dc4ebae97e6100d5e7d543fb73249febcff93a96ffa56b77d8e099c51",
-      "title": "Cartes à collectionner Pokémon, One Piece, Lorcana | La Grande Récré"
-    },
-    {
-      "id": "PKM-0096",
-      "url": "https://www.smythstoys.com/fr/fr-fr/jouets/jeux-de-societe-et-puzzles/cartes-a-collectionner/cartes-pokemon/c/SM1301061101",
-      "detectedAt": "2026-11-25T14:53:21Z",
-      "oldHash": "8a158b09ddebbf9799cd7d2df134315b035bc66bc11a03165a5aeca8787ce0a6",
-      "newHash": "fbd8433b07b54299dff4767f665851bc6fbca5895adec2cdf3740486af954cd3",
-      "title": "Pardon Our Interruption"
-    },
-    {
-      "id": "PKM-0098",
-      "url": "https://www.auchan.fr/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "12c96ba9c06ebd2cc7ccbf8aedab81910c3bb4dcae8c69e7346fefac3c0dfa4c",
-      "newHash": "c08be46f7547a4b052601771743b6696c479287a265fa2c37140a627a9f413f2",
-      "title": "Auchan. Promos, infos drives et magasins, courses en ligne livrées à domicile."
-    },
-    {
-      "id": "PKM-0099",
-      "url": "https://www.e.leclerc/cat/cartes-pokemon",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "500575b1d4498c20d9a9fafa9ed5288c3e3b37dd42ba7e8e3073ecd2fbd848ac",
-      "newHash": "73cd6335c619c54bb3aed19d776814c57d49f2ebd1afdadc763c238393c22158",
-      "title": "Cartes Pokémon au meilleur prix | E.leclerc"
-    },
-    {
-      "id": "PKM-0101",
-      "url": "https://www.monoprix.fr/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "3301c4d2a274569cc3216230a9b4fa152aa4e048ac9b393bcee90ff5f3ac51c4",
-      "newHash": "0408ba3ac3f728028e0b1745cd09c5f5d02f9f234d59cce7b08017de367b1382",
-      "title": "Accueil | Monoprix.fr : Courses et Shopping en ligne et toutes les infos de votre supermarché"
-    },
-    {
-      "id": "PKM-0106",
-      "url": "https://www.vinted.fr/catalog?search_text=cartes%20pokemon%20fr",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "d321270d72fe4fb65eb934d06566fd34f9a8449ec426e84e4152aaa69b8a91b6",
-      "newHash": "633698967ebbda2074e92ec584fbdf56e909a67813868df48e22a5c88b7b41f7",
-      "title": "Articles | Vinted"
-    },
-    {
-      "id": "PKM-0108",
-      "url": "https://kinkai.fr/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "7e4d62bb44f784e54a1e409c3ab74c990c853c2cda3a7923efe115ac340f91c4",
-      "newHash": "2871f6ed842841cc98c7e92a98fdcbef3be8dc20f2067f0486237dac2bee3826",
-      "title": "Kinkai - Cartes Pokémon gradées, Master Packs et pop culture"
-    },
-    {
-      "id": "PKM-0109",
-      "url": "https://voggt.com/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "453e6aa1a182e6aa5da12d085cf03b978e7e96522d49a429563931a0eba5e881",
-      "newHash": "46dca7064d820a8ddcc9ce541f55e9c5b98da90de49d46ac37430300a18f0191",
-      "title": "Voggt - Passions playground"
-    },
-    {
-      "id": "PKM-0110",
-      "url": "https://www.whatnot.com/fr-FR",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "4af7cb572b74b17883063af9946441eb0cee5479024f3c251424000cc93b8494",
-      "newHash": "2a1151c9d252298913baf9d932cfeba4d4e66937847b52066ceb0c4f739b26c4",
-      "title": "Whatnot : Acheter, vendre et tisser des liens"
-    },
-    {
-      "id": "PKM-0112",
-      "url": "https://ledenicheur.fr/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "65e8be604e1640663595d43a70e4caf7b2353c8e6f3d0d1b649c19f7b72a34d1",
-      "newHash": "f8faf0b2ff6086e3f1fab17cf4d9da2780b7bc3029495f6151a6aaa9754babb8",
-      "title": "leDénicheur - Comparer les prix pour optimiser vos achats !"
-    },
-    {
-      "id": "PKM-0113",
-      "url": "https://www.pokeindex.fr/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "581f371439cb663192ec426d9cd0d13d3b5201929308d1878eee2d143111ef06",
-      "newHash": "7c7fd93bc89858d2e7b0ad1e30aa6ee32887dcc727091f7ef15b06606444270b",
-      "title": "Pokéindex : prix du scellé Pokémon et bonnes affaires du jour"
-    },
-    {
-      "id": "PKM-0115",
-      "url": "https://universtcg.fr/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "acc686e83eb57bcbd6199fc581512ad50a4eb513a442dbcd44d830f9ab1afa89",
-      "newHash": "cbf5774753e32f5e745938356df640f368f0c1672108bc904b42cafeb87f2233",
-      "title": "Actualité, guides et analyses sur les cartes Pokémon & TCG"
-    },
-    {
-      "id": "PKM-0117",
-      "url": "https://keytwo.be/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "73a2dbab90897cd702a97e67c572732f675581b2e3a13ae094d65f33ba37ed7a",
-      "newHash": "35587d1741327e28798a1c09cc649a9a1a2f2d576d2bbb73d1e426fa6453974c",
-      "title": "Boutique Pokémon en ligne France et Belgique | Keytwo"
-    },
-    {
-      "id": "PKM-0118",
-      "url": "https://outpostbrussels.be/",
-      "detectedAt": "2026-11-25T14:53:22Z",
-      "oldHash": "acd275670a8c949131845b1b2b242a1b78267421d0432ac7ff708acb5f3fca30",
-      "newHash": "ab6c3ade6d3c7f24d7960a8592188b434182818cb3d9fcc3c35e63e7188e26e1",
-      "title": "Pokemon, Magic the Gathering, One Piece, Lorcana, PC LAN à Bruxelles – OutpostBrussels"
-    },
-    {
-      "id": "PKM-0119",
-      "url": "https://www.leptitpoucet.be/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "8f691cd9a6fcbcb2fa7b64a6c3645714f622a70ef61848e00dbc76867ad5a481",
-      "newHash": "36001dcd89e8c6ec3a4443b1f18fe83f469ea183d083fe16276ac56ab0c70251",
-      "title": "Le P'tit Poucet - Magasin de jouets et boutique en ligne"
-    },
-    {
-      "id": "PKM-0122",
-      "url": "https://strategygames.be/",
-      "detectedAt": "2026-11-25T14:53:25Z",
-      "oldHash": "14be30c19adf96fcbe877a0b4a801b41470f001a83797c1196e58bfe2944764e",
-      "newHash": "3802a69f0b16d2b0017881554f7c1da02d7c931f81ccabd762127e09d56cbf23",
-      "title": "Accueil - Strategy Games"
-    },
-    {
-      "id": "PKM-0124",
-      "url": "https://www.gamegear.be/fr/",
-      "detectedAt": "2026-11-25T14:53:24Z",
-      "oldHash": "24de8f3a9e7c214834daeb6c935f3bef95cdd8658634ae17159946209864a739",
-      "newHash": "6cb3980605581e6b6dfafd91923a259b05210e013652f32af593a86f666c3d4e",
-      "title": "GameGear | Improve your game!"
-    },
-    {
-      "id": "PKM-0125",
-      "url": "https://www.ichiban-store.be/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "c84d3f7b11cf5cdccdb6d5acdd70e74e2a148c99c0b90c1b048a5866f034c645",
-      "newHash": "8ba0ab0090b124d78d878c6e61a33bd844237a657697352e87b107a73d404a05",
-      "title": "Ichiban Belgium - Figurines, Maquettes & Goodies Manga"
-    },
-    {
-      "id": "PKM-0126",
-      "url": "https://smartoys.be/",
-      "detectedAt": "2026-11-25T14:53:25Z",
-      "oldHash": "3fe33a59beaa752e9701f1742fa21fe41f1d86d9a1439da70d755a37db6114d3",
-      "newHash": "23c455a8ee99fba33a6df78978e3de62dbe24c94866538795f0c6d573292dbf3",
-      "title": ""
-    },
-    {
-      "id": "PKM-0127",
-      "url": "https://susume.be/",
-      "detectedAt": "2026-11-25T14:53:24Z",
-      "oldHash": "c2096af7b5fc75e0e788ed1aa73250332055ed96e8b6e03c2f1ba671b1ac74c4",
-      "newHash": "4aa93cb7ac8ff5bac1ae4f3a558d91096369dc2babd3c8f5232161725856b3e3",
-      "title": "Susume | Boutique Manga & Anime"
-    },
-    {
-      "id": "PKM-0128",
-      "url": "https://bruxelles.ludotrotter.be/",
-      "detectedAt": "2026-11-25T14:53:23Z",
-      "oldHash": "e4f3f82894c69c17b0d4d1d3c138953e8d6a9fa0859ff01c78adeddb2c374ed4",
-      "newHash": "32a6eb65bcdeb184700c7c86ca97ad41a3acec226b9b8df4800ac7342abb7527",
-      "title": "Accueil - Ludotrotter Bruxelles - ( Dédale )"
-    },
-    {
-      "id": "PKM-0130",
-      "url": "https://playmogames.be/",
-      "detectedAt": "2026-11-25T14:53:26Z",
-      "oldHash": "d8ee07a64a219065375968d31424b9d9d1467d1685864f71d5196be8f3f844e7",
-      "newHash": "1f1232f2f51758b07a3d6d7cb1c19678a37eddc86332c84550d37051ee754508",
-      "title": "Playmogames : réseau de boutiques spécialisées dans la vente, l'acha.."
-    },
-    {
-      "id": "PKM-0092",
-      "url": "https://www.micromania.fr/c/cartespokemon",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "8072c05b9ac45bc294c5a675d0370e5ead9559cea9fce65b192a15b4a28f5711",
-      "newHash": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
-      "title": ""
-    },
-    {
-      "id": "PKM-0096",
-      "url": "https://www.smythstoys.com/fr/fr-fr/jouets/jeux-de-societe-et-puzzles/cartes-a-collectionner/cartes-pokemon/c/SM1301061101",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "073a1fe6162c228750bb3d766b739526d3a631c18038373f5d56f513034bdc6d",
-      "newHash": "8a158b09ddebbf9799cd7d2df134315b035bc66bc11a03165a5aeca8787ce0a6",
-      "title": "Pardon Our Interruption"
-    },
-    {
-      "id": "PKM-0098",
-      "url": "https://www.auchan.fr/",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "66ed03de2ed176f73754e15f522fe299b56a7e8cf164413818ee302b1ef4f7c2",
-      "newHash": "12c96ba9c06ebd2cc7ccbf8aedab81910c3bb4dcae8c69e7346fefac3c0dfa4c",
-      "title": "Auchan. Promos, infos drives et magasins, courses en ligne livrées à domicile."
-    },
-    {
-      "id": "PKM-0099",
-      "url": "https://www.e.leclerc/cat/cartes-pokemon",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "0c49f7054549c14e12c50a97d2bdc00cdd2466bbfd70412a65d4e8ba75a521f8",
-      "newHash": "500575b1d4498c20d9a9fafa9ed5288c3e3b37dd42ba7e8e3073ecd2fbd848ac",
-      "title": "Cartes Pokémon au meilleur prix | E.leclerc"
-    },
-    {
-      "id": "PKM-0101",
-      "url": "https://www.monoprix.fr/",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "6014a2e8a85ba00fdab9682b12b263c5bdda9982e09f4364f556317e180185f2",
-      "newHash": "3301c4d2a274569cc3216230a9b4fa152aa4e048ac9b393bcee90ff5f3ac51c4",
-      "title": "Accueil | Monoprix.fr : Courses et Shopping en ligne et toutes les infos de votre supermarché"
-    },
-    {
-      "id": "PKM-0104",
-      "url": "https://fr.shopping.rakuten.com/s/carte+pokemon",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "88bcbdf1d91695174830affbcdd565298f6b82325c9eae585e8b6971cac13b66",
-      "newHash": "2fcd37b85b5fe1d28c4e38aef24ce2df05fb408322964f581651f55c944d29f5",
-      "title": "Merci pour cette aventure — Fin d'activité de la marketplace Rakuten France"
-    },
-    {
-      "id": "PKM-0106",
-      "url": "https://www.vinted.fr/catalog?search_text=cartes%20pokemon%20fr",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "b1647d0fa93cd54e170a36ca76bd1de6c9e35b6276ab8e2ba413821025e554d7",
-      "newHash": "d321270d72fe4fb65eb934d06566fd34f9a8449ec426e84e4152aaa69b8a91b6",
-      "title": "Articles | Vinted"
-    },
-    {
-      "id": "PKM-0108",
-      "url": "https://kinkai.fr/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "56ec8bceaa4c5cef4b24246bb8ea5bb8ac057b0f0ccd45690692d9db52acf045",
-      "newHash": "7e4d62bb44f784e54a1e409c3ab74c990c853c2cda3a7923efe115ac340f91c4",
-      "title": "Kinkai - Cartes Pokémon gradées, Master Packs et pop culture"
-    },
-    {
-      "id": "PKM-0109",
-      "url": "https://voggt.com/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "176817d90e790598f34adc4f61273fa04444dbadf36af27308add69a9d176f0b",
-      "newHash": "453e6aa1a182e6aa5da12d085cf03b978e7e96522d49a429563931a0eba5e881",
-      "title": "Voggt - Passions playground"
-    },
-    {
-      "id": "PKM-0110",
-      "url": "https://www.whatnot.com/fr-FR",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "dc804ffc48bf51e934851e7ceb4eaed16d1e55a34b48074b44371c223f086470",
-      "newHash": "4af7cb572b74b17883063af9946441eb0cee5479024f3c251424000cc93b8494",
-      "title": "Whatnot : Acheter, vendre et tisser des liens"
-    },
-    {
-      "id": "PKM-0112",
-      "url": "https://ledenicheur.fr/",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "df8456529a4fd03df0605ab4539aab8d80adaa54bd2cbb8c738fe1346a4b4833",
-      "newHash": "65e8be604e1640663595d43a70e4caf7b2353c8e6f3d0d1b649c19f7b72a34d1",
-      "title": "leDénicheur - Comparer les prix pour optimiser vos achats !"
-    },
-    {
-      "id": "PKM-0113",
-      "url": "https://www.pokeindex.fr/",
-      "detectedAt": "2026-11-18T13:23:14Z",
-      "oldHash": "2b67fb3456d6ef034718a0ab656c39777eb3edb7e1877d78c27119a1c2166aaa",
-      "newHash": "581f371439cb663192ec426d9cd0d13d3b5201929308d1878eee2d143111ef06",
-      "title": "Pokéindex : prix du scellé Pokémon et bonnes affaires du jour"
-    },
-    {
-      "id": "PKM-0115",
-      "url": "https://universtcg.fr/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "5b626c5c12842d4ac991109d87956ecb20ed4882d86b474f8b3675c7d643977e",
-      "newHash": "acc686e83eb57bcbd6199fc581512ad50a4eb513a442dbcd44d830f9ab1afa89",
-      "title": "Actualité, guides et analyses sur les cartes Pokémon & TCG"
-    },
-    {
-      "id": "PKM-0117",
-      "url": "https://keytwo.be/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "0938bae7dd87c23ae55f53fbd09f79a3d8c66effe2b14b8c4e2a3d336d154e78",
-      "newHash": "73a2dbab90897cd702a97e67c572732f675581b2e3a13ae094d65f33ba37ed7a",
-      "title": "Boutique Pokémon en Belgique : cartes, display, ETB | Keytwo"
-    },
-    {
-      "id": "PKM-0118",
-      "url": "https://outpostbrussels.be/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "02c64441b30e4a29de47c848b04dd7157d07d16eaa77f8f51b6f41c5af0a008f",
-      "newHash": "acd275670a8c949131845b1b2b242a1b78267421d0432ac7ff708acb5f3fca30",
-      "title": "Pokemon, Magic the Gathering, One Piece, Lorcana, PC LAN à Bruxelles – OutpostBrussels"
-    },
-    {
-      "id": "PKM-0119",
-      "url": "https://www.leptitpoucet.be/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "756f4b34dfd627f06a5de9e058a1d4b1c68314740d9e6b3ef5bb8b465f0e03d2",
-      "newHash": "8f691cd9a6fcbcb2fa7b64a6c3645714f622a70ef61848e00dbc76867ad5a481",
-      "title": "Le P'tit Poucet - Magasin de jouets et boutique en ligne"
-    },
-    {
-      "id": "PKM-0122",
-      "url": "https://strategygames.be/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "0f878da4f97b81e47a5466084aea6fd58c25477598a8c8973ab91a93acb39c7a",
-      "newHash": "14be30c19adf96fcbe877a0b4a801b41470f001a83797c1196e58bfe2944764e",
-      "title": "Accueil - Strategy Games"
-    },
-    {
-      "id": "PKM-0124",
-      "url": "https://www.gamegear.be/fr/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "25ec9b43d9d81079829d0d4c64098e1cfa79a3b9f65711c2b8f1ecd19e6c6854",
-      "newHash": "24de8f3a9e7c214834daeb6c935f3bef95cdd8658634ae17159946209864a739",
-      "title": "GameGear | Improve your game!"
-    },
-    {
-      "id": "PKM-0125",
-      "url": "https://www.ichiban-store.be/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "61c147307ef1233be7870307a81e3726716cffa609b993a1c1640b1c93aca6bf",
-      "newHash": "c84d3f7b11cf5cdccdb6d5acdd70e74e2a148c99c0b90c1b048a5866f034c645",
-      "title": "Ichiban Belgium - Figurines, Maquettes & Goodies Manga"
-    },
-    {
-      "id": "PKM-0126",
-      "url": "https://smartoys.be/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "0af6d646c4cd8439143d0e7c48998b6832ac88e9c3ac5b883549f527f9fb0fb6",
-      "newHash": "3fe33a59beaa752e9701f1742fa21fe41f1d86d9a1439da70d755a37db6114d3",
-      "title": "Smartoys Jeux-vidéo - Spécialiste jeux vidéo, TCG & merchandising en Belgique"
-    },
-    {
-      "id": "PKM-0127",
-      "url": "https://susume.be/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "1a14b837a87263e18399aa32c7ae98514d9b047729c552df2c7e1b6c40e93ac9",
-      "newHash": "c2096af7b5fc75e0e788ed1aa73250332055ed96e8b6e03c2f1ba671b1ac74c4",
-      "title": "Susume | Boutique Manga & Anime"
-    },
-    {
-      "id": "PKM-0128",
-      "url": "https://bruxelles.ludotrotter.be/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "6fc277b998650f1f8ea0467439f16acb2c90531f90322bce59c506e42a035309",
-      "newHash": "e4f3f82894c69c17b0d4d1d3c138953e8d6a9fa0859ff01c78adeddb2c374ed4",
-      "title": "Accueil - Ludotrotter Bruxelles - ( Dédale )"
-    },
-    {
-      "id": "PKM-0130",
-      "url": "https://playmogames.be/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "a947fe6a900b224df1cbfd5f65c65d12dd88563ca886e858fc2eb9ecd7d5ab55",
-      "newHash": "d8ee07a64a219065375968d31424b9d9d1467d1685864f71d5196be8f3f844e7",
-      "title": "Playmogames : réseau de boutiques spécialisées dans la vente, l'acha.."
-    },
-    {
-      "id": "PKM-0131",
-      "url": "https://www.lamaisondesakura.be/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "70da47fa788e3cbce742ac99ce8f831447b7c6b6bd9cb8630cf520e2f077df20",
-      "newHash": "f5aa20386d676448d9c640c31a7630c443b6a7af24caeae45548d153f869cfea",
-      "title": "La Maison de Sakura - La Maison de Sakura"
-    },
-    {
-      "id": "PKM-0132",
-      "url": "https://www.multimediashop.be/",
-      "detectedAt": "2026-11-18T13:23:15Z",
-      "oldHash": "30d8441ddcb45128636dd8a3f90e1e9a2e1e0c0006f946d99fae6f595e75f14a",
-      "newHash": "ff861308c9b491852a308448616be583271b2fbc08d3d510974db2857ed78be7",
-      "title": "Multimedia Shop | Magasin de Jeux-Vidéo & Cyber Café - Accueil"
-    },
-    {
-      "id": "PKM-0133",
-      "url": "https://casedepart.be/fr/cataloguegrille-famille%3Dpokemon%26id%3Dsq3adt122s",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "3f26e5e2ebf95832fefcd4bdd2cf50b912ca1b8410c80b1bac7e3c09dd31a0b0",
-      "newHash": "e09727544c165a4231e57fe252610f98f756381fd2ff05ff4917a7767d5a1121",
-      "title": "Case Départ | JEUX DE CARTES / POKEMON"
-    },
-    {
-      "id": "PKM-0134",
-      "url": "https://www.eclipsetcg.be/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "458354d43a0c7884e80fdeed311f9e71ac16f4a7fde22679ae047a81c65e7723",
-      "newHash": "b9e1d86273ea2ab2b8f353a4e7309c58e3e7ba096d2b215063a192b4d4f5cd36",
-      "title": "Eclipse TCG – Pokémon, Magic, Lorcana & Rare Trading Cards"
-    },
-    {
-      "id": "PKM-0135",
-      "url": "https://www.mavapokemon.com/fr/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "a1a3b48157714d2fe4b057b91caf2025977a21cb81444134421343061bb11848",
-      "newHash": "dd44b442fa5a30d175e0e06415cdd84c4319a07048aa724168b0c04eca9c1459",
-      "title": "MAVAPOKÉMON — Boutique Pokémon à Bruxelles, cartes & produits officiels"
-    },
-    {
-      "id": "PKM-0138",
-      "url": "https://tcgwinkel.be/fr",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "ae4956e4b0af321a58d03f19f7fe916ca5bac67f6caf55eb73276d1348f67b39",
-      "newHash": "c2300d5910c3c58159fbc584654e71290228df6f921e152d9765eefd9c8e1ec4",
-      "title": "Votre boutique en ligne de jeux de cartes à collectionner – TCG Winkel"
-    },
-    {
-      "id": "PKM-0139",
-      "url": "https://www.sajou.be/cartes-pokemon/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "2416c4c21bb2c568c0c51227f39dc0aecd6314130ecf88bb950816de09037966",
-      "newHash": "bfbd9459da827d6427996fd4863d636a3c0ead1df50d51799f10be16bc716952",
-      "title": "Cartes Pokemon - Magasin Sajou à Bruxelles (Jette)"
-    },
-    {
-      "id": "PKM-0140",
-      "url": "https://belgiumpokecenter.com/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "f76f80782ab48c1291c8dfb1bd9809e6ea047a2cc65ea01ae1bf7bf9b7dc45d8",
-      "newHash": "2f323b77d605847dff06fb962016e0059ed11ae4ded2a0d56204916cd3c6aaa3",
-      "title": "Boutique Pokémon Officielle – Belgium Poke Center"
-    },
-    {
-      "id": "PKM-0141",
-      "url": "https://www.tcgpokalex.com/",
-      "detectedAt": "2026-11-18T13:23:16Z",
-      "oldHash": "f840e65f65becab8032542ab186ce60d9fc67a7899727ee4f6e4b37152d13dbe",
-      "newHash": "02f30cb7b8f5e6ad3410f69fe97bb6c0411c23105b23d463bd9e3cea2c84a946",
-      "title": "TCG PokAlex cartes, display, etb, Pokemon, Lorcana, Magic, Yu-Gi-Oh!"
-    },
-    {
-      "id": "PKM-0147",
-      "url": "https://www.foxetcompagnie.com/fr/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "96222b45ed6561e9d74b0c65728bebcfcd886c8362b01cb659050cf9e632753b",
-      "newHash": "6bfd22b5779614de88c44aa3a39196826da15423f01f74714ff5a9872264613c",
-      "title": "FOX & Cie , des jouets pour la vie !"
-    },
-    {
-      "id": "PKM-0149",
-      "url": "https://www.2ememain.be/q/cartes+pokemon/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "65c1c1f93ae488feffcec020a54f23d3b1abc51c1a07506a2b39da332483076a",
-      "newHash": "fb5f84e12cd8623b9aed0eaedc2deb6624fff5aa4d8a72e199943bc9a71664b8",
-      "title": "Cartes Pokémon à Collectionner | 2ememain"
-    },
-    {
-      "id": "PKM-0150",
-      "url": "https://www.amazon.com.be/s?k=cartes+pokemon+francais",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "5cf6b4cd3434db7722dd763e805809a21af0c6606d99023c38d629431b6e62a9",
-      "newHash": "aa3af845d8b431a3a9a7c5e52d8c8d6479a1f96e71cd7553b3c66efa6af56083",
-      "title": "Amazon.com.be : cartes pokemon francais"
-    },
-    {
-      "id": "PKM-0152",
-      "url": "https://www.vinted.be/catalog?search_text=cartes%20pokemon%20fr",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "a8806c26dad01ab18ae08b03b69599088f79d7613f544381a271e882dd0aeb60",
-      "newHash": "ca5c98e32e354b9c3f437c1dfec234455915169abfc2d7880bb9f02b32ae7748",
-      "title": "Articles | Vinted"
-    },
-    {
-      "id": "PKM-0154",
-      "url": "https://pikastore.ch/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "1be50c2a95d75606b64107cf031ecfa958ca936a7cdb2a08236000299db98ccb",
-      "newHash": "9336e9994cf14c782415974ef524451688340bff33228582c588bb29ff469e49",
-      "title": "Pika Store | Boutique Pokémon Suisse"
-    },
-    {
-      "id": "PKM-0155",
-      "url": "https://poke-swiss.ch/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "2ecc697720a55e0f585a6f450e1896f817236519b4d658a163086abd9389657f",
-      "newHash": "68d14a889d9033f614849bfb151b809b15ef222ebbdbdbdddee7c816b58dc1a8",
-      "title": "Poke Swiss"
-    },
-    {
-      "id": "PKM-0156",
-      "url": "https://geek-online.ch/",
-      "detectedAt": "2026-11-18T13:23:21Z",
-      "oldHash": "ebe45ecd618b93a0533a2f11a3175e8b77a22b524f1e1ddfdc4a9bd1dc15b128",
-      "newHash": "07df2fd4d0a22774bf2ee7ddd965a7b1cbb17272d8f25417303be4f96e7e934d",
-      "title": "Ton shop spécialisé en trading cards et retro gaming en Suisse romande | Geek Online CH"
-    },
-    {
-      "id": "PKM-0157",
-      "url": "https://theuncommonshop.ch/fr/",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "fc174145d207b1d53b5bacfa60ee155caefea3c75612a6947d809f81e70503ef",
-      "newHash": "249edb0e22bc7e9242d85598e6eea45bea9fcd5d603bbfc9b7112d7905c0b04a",
-      "title": "#1 TCG Shop de Suisse | The Uncommon Shop"
-    },
-    {
-      "id": "PKM-0160",
-      "url": "https://laschocards.ch/fr",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "d07b59aaf5a8a8950651a787e7389296669e1b6ad07151a5423d6b318780a114",
-      "newHash": "a22740ecdba5ce4c0d8d7c3a8760fcaccfe9246c22a5124ad6733434bfecc2aa",
-      "title": "Acheter des cartes Pokémon en Suisse | Boosters, Displays & ETB"
-    },
-    {
-      "id": "PKM-0161",
-      "url": "https://www.games-sanctuary.ch/fr/jeux-cartes/jeux-collection/jeux-cartes-pokemon.html",
-      "detectedAt": "2026-11-18T13:23:17Z",
-      "oldHash": "a5e52efe7fb04284841cc881caeb78b3f4da40343f2297fa1a45edaacbf293bf",
-      "newHash": "bc5e6578316f8545d0a86f269f51441bb8362bcde2365ef34d359af74cc3c045",
-      "title": "Just a moment..."
-    },
-    {
-      "id": "PKM-0162",
-      "url": "https://edujeu.ch/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "bde6ceca353852f5674004d71d5834341f553129690d63da1d3e256c70b7bb01",
-      "newHash": "af7337d00e12745ef6bf5ab78b5802246cbcf05e76797fa5699d8fc7c78f6c8e",
-      "title": "Pokémon, Lorcana, Magic & jeux de société en Suisse - edujeu.ch"
-    },
-    {
-      "id": "PKM-0163",
-      "url": "https://www.raritem.ch/",
-      "detectedAt": "2026-11-18T13:23:24Z",
-      "oldHash": "de3c51cb1e56af74314d10049d9939888589cedfd023c15f7b6975a5917894bb",
-      "newHash": "9fdaefc2a22f84f7aeabce204c2048aefa8c4672360d470aa9dd329bf80b4c8b",
-      "title": ""
-    },
-    {
-      "id": "PKM-0164",
-      "url": "https://sparkleaf.ch/fr",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "14ba503af1f290e5146ef9aa37e4983c1fa366a0382f6a133e89da913f825a19",
-      "newHash": "1166fb112c4690ab882d5774d74d0810edf1e37c8674e2bcbbc86f29eeda355d",
-      "title": "SparkLeaf TCG - Boutique de cartes Pokemon Suisse"
-    },
-    {
-      "id": "PKM-0165",
-      "url": "https://ginko-cards.ch/",
-      "detectedAt": "2026-11-18T13:23:20Z",
-      "oldHash": "b2ccb93d6def9ce50e22031bcb7fb3d873691a931cbe25744888aa3310d6e08b",
-      "newHash": "54a0985529c9a0a8991c0b4c6a5a43d457c58d0d62fb6db4b0d5081ffe9fad3c",
-      "title": "Site de Vente Pokémon et Magic. Cartes, Boosters, figurines et Peluches"
-    },
-    {
-      "id": "PKM-0167",
-      "url": "https://www.cardlounge.ch/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "daa5e11835b39911f8a00ee0f6b1f8560a559a921d6449bdaf69c8469ca42d23",
-      "newHash": "e5c17488308baeae00db5f9acedd2b5e6d888ccaf179c46499604619c19c0b48",
-      "title": "CardLounge"
-    },
-    {
-      "id": "PKM-0168",
-      "url": "https://frozenmisoxtcg.ch/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "45f66c6c90a8b09a222d48b9fa929588a6127e1a6372ecea634df6f0f2aa11f6",
-      "newHash": "190d8f35f06b1f9277d6ec4f7c17e0b637894bf1aa91daa57ea6976a59d2eebb",
-      "title": "Swiss Trading Card Shop | Pokémon & One Piece Boxes | Frozen Misox"
-    },
-    {
-      "id": "PKM-0173",
-      "url": "https://zadoys.ch/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "30be9287627afd8ed75420020d357f364db73213ac259630ff24b57d5722bac8",
-      "newHash": "16f2f5806204b2320b611115cba066553b1d7d524460ec1045003e5e1a8571b7",
-      "title": "Zadoys.ch - Der grösste Pokemonstore in der Schweiz."
-    },
-    {
-      "id": "PKM-0174",
-      "url": "https://cardtreasure.ch/",
-      "detectedAt": "2026-11-18T13:23:18Z",
-      "oldHash": "3c6bcae822ddd48de9e8e9e4d2262a52a81105b4bcf744d5fbc7b2be3a1802d9",
-      "newHash": "5cbe0707cf73dbedc36f8cb06861e8ec852f760ac75b7634e17cf2803d49bc8f",
-      "title": "Pokémon, One Piece, MTG & More – Cardtreasure.ch"
-    },
-    {
-      "id": "PKM-0175",
-      "url": "https://themanashop.ch/fr/205-pokemon",
-      "detectedAt": "2026-11-18T13:23:19Z",
-      "oldHash": "8c828e5ebe2f99078d4b10079ea98b8c1689bcaa24d4692a10f6fc8b9228da79",
-      "newHash": "8e92bd89a8658f61994f3c421d3b68cf44463176263af4887b885f2587147eab",
-      "title": "Pokémon - The Mana Shop"
-    },
-    {
-      "id": "PKM-0176",
-      "url": "https://japhunter.ch/fr",
-      "detectedAt": "2026-11-18T13:23:19Z",
-      "oldHash": "58dcad72263fd6845bb2c87cb65262deb5e3b7bc967891bc091b9075828436f8",
-      "newHash": "adb14d1fe9dd4d71d36486ddde11521fb5c5a0f33364cd83407adb7d0a7be514",
-      "title": "Boutique Pokémon & One Piece TCG japonais en Suisse | Japhunter – JapHunter"
-    },
-    {
-      "id": "PKM-0178",
-      "url": "https://www.mightygames.ch/fr/brand/230-the-pokemon-company",
-      "detectedAt": "2026-11-18T13:23:19Z",
-      "oldHash": "3c4061363860309a5f376ced88400591166a988978902404eb65878a8879ed3b",
-      "newHash": "cd58788eef3372bcecd3c3b1afda549df89a82001ff5f15579da4adb7c0e696b",
-      "title": ""
-    },
-    {
-      "id": "PKM-0181",
-      "url": "https://www.manor.ch/fr/shop/jouets/jeux-de-societe/jeux-de-cartes/b/pokemon/games_puzzle_kartenspiele",
-      "detectedAt": "2026-11-18T13:23:20Z",
-      "oldHash": "d255786450b6e5db6bc29cede2d5cc7a236508c0966557ebadc27ce8ca665bdb",
-      "newHash": "d88983c414390ab42e4083fd8afee79db54f9a0be600081031b4659ee775e4d7",
-      "title": "Jeux de cartes Pokémon | acheter en ligne - Manor"
-    },
-    {
-      "id": "PKM-0184",
-      "url": "https://www.galaxus.ch/fr/s5/producttype/cartes-a-collectionner-971",
-      "detectedAt": "2026-11-18T13:23:20Z",
-      "oldHash": "e182a9dd3c49358b86e14c9b7c5f5b8a157de91d9230156c33c511428983c5c0",
-      "newHash": "fca6683c3cc6ffd93bcae2afe0df1f54e8cfe7e4ac7a56382ccd65126837937d",
-      "title": "Cartes à collectionner - acheter sur Galaxus"
-    },
-    {
-      "id": "PKM-0185",
-      "url": "https://www.wog.ch/fr/index.cfm/overview/platform/Trading-Cards",
-      "detectedAt": "2026-11-18T13:23:20Z",
-      "oldHash": "7a6bf0c2ce896c6becf769f507576f7ac1c9bc4887380abc9c5b6dab33d8ad9d",
-      "newHash": "74c5bca407e35071a025b01461e74ac4c303620c049c20d394c027a0944f34da",
-      "title": "Trading Cards: Boutique TCG • World of Games"
-    },
-    {
-      "id": "PKM-0190",
-      "url": "https://luxcards.lu/",
-      "detectedAt": "2026-11-18T13:23:19Z",
-      "oldHash": "20165a2de5e52447a02033eb829dc0748d772aae70163d8efe6338089121fed6",
-      "newHash": "08e3c5ecb04a865cb2436e7aeee6ad93bbb26631a939d01452339dcc5c132947",
-      "title": "Boutique Pokémon TCG au Luxembourg | LuxCards"
-    },
-    {
-      "id": "PKM-0191",
-      "url": "https://pokedream.fr/",
-      "detectedAt": "2026-11-18T13:23:19Z",
-      "oldHash": "757dde4989b0b778eb26d69e506c88b7304f001584f84968d7d4c3cb655969ca",
-      "newHash": "c2ec0d52ed62707a773e89fc2dd21855f50e7843bfef371215edbef56be1b5b9",
-      "title": "Pokédream"
-    },
-    {
-      "id": "PKM-0192",
-      "url": "https://jbftoysandtrains.com/product-category/pokemon/",
-      "detectedAt": "2026-11-18T13:23:20Z",
-      "oldHash": "59f154adaf1855e1b3e7ef02d38564535f4242043e5d2a952ad9fc12d8d6f176",
-      "newHash": "1d15f58d27fd6970dc33f3a857c5447079223a151da554b8060e9c3a1646a559",
-      "title": "Pokémon – JBF Toys & Trains"
     }
   ]
 }
