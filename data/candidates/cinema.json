@@ -1,9 +1,468 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T20:57:25Z",
+  "updatedAt": "2026-12-17T11:44:39Z",
   "policy": "Films : AlloCiné >= 2,5/5 avec acteur reconnu ; >= 3,5/5 pour de nouveaux interprètes. Séries : seuil IMDb équivalent avec un volume minimal de votes.",
-  "count": 95,
+  "count": 96,
   "records": [
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "I Play Rocky",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Anthony Ippolito"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000002678.html",
+      "allocineId": "1000002678"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Jumanji : Bienvenue dans notre monde",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Dwayne Johnson"
+      ],
+      "knownActors": [
+        "Dwayne Johnson"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.html",
+      "allocineId": "274111"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Angry Birds - La grande envolée",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Jason Sudeikis"
+      ],
+      "knownActors": [
+        "Jason Sudeikis"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004507.html",
+      "allocineId": "1000004507"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Roma Elastica",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Marion Cotillard"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017272.html",
+      "allocineId": "1000017272"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "The Baltimorons - Noël à Baltimore",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Michael Strassner"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023667.html",
+      "allocineId": "1000023667"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Procès",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Paul Boche"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324671.html",
+      "allocineId": "324671"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "King",
+      "releaseDate": "2026-12-24",
+      "actors": [
+        "Shah Rukh Khan"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039097.html",
+      "allocineId": "1000039097"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "The Education Of Jane Cumming",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Flora Nicholson"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039482.html",
+      "allocineId": "1000039482"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Solo Mamma",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Lisa Loven Kongsli"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016431.html",
+      "allocineId": "1000016431"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Une famille de Singapour",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Yann Yann Yeo"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=294374.html",
+      "allocineId": "294374"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+      "releaseDate": "2026-12-29",
+      "actors": [],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054151.html",
+      "allocineId": "1000054151"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Les Carnets d'Ozu",
+      "releaseDate": "2026-12-23",
+      "actors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "knownActors": [
+        "Matt Dillon"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326180.html",
+      "allocineId": "326180"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Rafadan Tayfa: Gordion",
+      "releaseDate": "2026-12-25",
+      "actors": [
+        "Hakan Coşar"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029965.html",
+      "allocineId": "1000029965"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Du soleil pour les gueux",
+      "releaseDate": "2001-03-07",
+      "actors": [
+        "Isabelle Girardet"
+      ],
+      "knownActors": [],
+      "pressScore": 3.4,
+      "pressReviews": 15,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29476.html",
+      "allocineId": "29476"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Thagappan",
+      "releaseDate": "2026-12-24",
+      "actors": [
+        "Jiiva"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054604.html",
+      "allocineId": "1000054604"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "L'Arche de Noé",
+      "releaseDate": "2000-03-01",
+      "actors": [
+        "Philippe Garziano"
+      ],
+      "knownActors": [],
+      "pressScore": 3.2,
+      "pressReviews": 14,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=20913.html",
+      "allocineId": "20913"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Athimanoharam",
+      "releaseDate": "2026-12-24",
+      "actors": [
+        "Mohanlal"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054547.html",
+      "allocineId": "1000054547"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Moonwalk",
+      "releaseDate": "2026-12-24",
+      "actors": [
+        "Prabhu Deva"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038950.html",
+      "allocineId": "1000038950"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Soins et beauté",
+      "releaseDate": "2000-05-03",
+      "actors": [
+        "Viviane De Muynck"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35360.html",
+      "allocineId": "35360"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La Beauté du monde",
+      "releaseDate": "1999-08-25",
+      "actors": [
+        "Martine Vandeville"
+      ],
+      "knownActors": [],
+      "pressScore": 2.6,
+      "pressReviews": 5,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=18065.html",
+      "allocineId": "18065"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "You Can See Everything",
+      "releaseDate": "2026-12-30",
+      "actors": [
+        "Nathan Fielder"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html",
+      "allocineId": "1000051707"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Les Nouvelles Mésaventures de Cliff Booth",
+      "releaseDate": null,
+      "actors": [
+        "Brad Pitt"
+      ],
+      "knownActors": [
+        "Brad Pitt"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022651.html",
+      "allocineId": "1000022651"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Diable noir",
+      "releaseDate": "2027-06-23",
+      "actors": [
+        "Théo Christine"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html",
+      "allocineId": "1000013823"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "7h40 ce matin-là",
+      "releaseDate": "2027-01-20",
+      "actors": [
+        "Marion Cotillard"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034048.html",
+      "allocineId": "1000034048"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Star Wars: Starfighter",
+      "releaseDate": "2027-05-26",
+      "actors": [
+        "Ryan Gosling"
+      ],
+      "knownActors": [
+        "Ryan Gosling"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=310191.html",
+      "allocineId": "310191"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Année Zéro",
+      "releaseDate": "2027-01-13",
+      "actors": [
+        "Deva Cassel"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015051.html",
+      "allocineId": "1000015051"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Seigneur des anneaux : la traque de Gollum",
+      "releaseDate": "2027-12-15",
+      "actors": [
+        "Andy Serkis"
+      ],
+      "knownActors": [
+        "Andy Serkis"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313770.html",
+      "allocineId": "313770"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Avis de tempête",
+      "releaseDate": "2026-12-30",
+      "actors": [
+        "Christian Clavier"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html",
+      "allocineId": "1000031926"
+    },
     {
       "source": "AlloCiné",
       "kind": "film",
@@ -15,46 +474,12 @@
       "knownActors": [
         "Robert Downey Jr."
       ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 2.3,
+      "pressReviews": 24,
+      "status": "rejected",
+      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html",
       "allocineId": "269068"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Dune : Troisième partie",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Timothée Chalamet"
-      ],
-      "knownActors": [
-        "Timothée Chalamet"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html",
-      "allocineId": "324508"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "La Bola Negra",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Guitarricadelafuente"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.html",
-      "allocineId": "1000024810"
     },
     {
       "source": "AlloCiné",
@@ -62,83 +487,15 @@
       "title": "Léo, le chant des océans",
       "releaseDate": "2026-12-16",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Arthur Dubois"
       ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "knownActors": [],
+      "pressScore": 2.5,
+      "pressReviews": 4,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html",
       "allocineId": "275256"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Je vois des immeubles tomber comme la foudre",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Anthony Boyle"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022460.html",
-      "allocineId": "1000022460"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Carmen, l’oiseau rebelle",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Camélia Jordana"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=319971.html",
-      "allocineId": "319971"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Le Père Noël est une ordure",
-      "releaseDate": "1982-08-25",
-      "actors": [
-        "Anémone"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4478.html",
-      "allocineId": "4478"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Route Algéricaine",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Slimane Dazi"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047461.html",
-      "allocineId": "1000047461"
     },
     {
       "source": "AlloCiné",
@@ -149,68 +506,12 @@
         "Stéphane Bak"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 3.1,
+      "pressReviews": 10,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.html",
       "allocineId": "1000050663"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Classe Libre",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.html",
-      "allocineId": "1000028361"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Six mois dans la maison rose et bleue",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Jade Reyes"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309190.html",
-      "allocineId": "309190"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Là où l'herbe est plus verte",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053016.html",
-      "allocineId": "1000053016"
     },
     {
       "source": "AlloCiné",
@@ -227,38 +528,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=125516.html",
       "allocineId": "125516"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "La Ciociara",
-      "releaseDate": "1961-05-17",
-      "actors": [
-        "Sophia Loren"
-      ],
-      "knownActors": [],
-      "pressScore": 3.0,
-      "pressReviews": 1,
-      "status": "pending",
-      "reason": "Moins de 3 critiques presse : attente d'un échantillon plus fiable.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=9525.html",
-      "allocineId": "9525"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Linka Linka",
-      "releaseDate": "2026-12-16",
-      "actors": [
-        "Dechen Banzom"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032465.html",
-      "allocineId": "1000032465"
     },
     {
       "source": "AlloCiné",
@@ -282,12 +551,12 @@
       "title": "Les 24h du Mans 2026",
       "releaseDate": "2026-12-18",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -299,132 +568,14 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "You Can See Everything",
-      "releaseDate": "2026-12-30",
-      "actors": [
-        "Nathan Fielder"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html",
-      "allocineId": "1000051707"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Jumanji : Bienvenue dans notre monde",
-      "releaseDate": "2026-12-23",
-      "actors": [
-        "Dwayne Johnson"
-      ],
-      "knownActors": [
-        "Dwayne Johnson"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.html",
-      "allocineId": "274111"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "I Play Rocky",
-      "releaseDate": "2026-12-23",
-      "actors": [
-        "Anthony Ippolito"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000002678.html",
-      "allocineId": "1000002678"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Les Nouvelles Mésaventures de Cliff Booth",
-      "releaseDate": null,
-      "actors": [
-        "Brad Pitt"
-      ],
-      "knownActors": [
-        "Brad Pitt"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022651.html",
-      "allocineId": "1000022651"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Star Wars: Starfighter",
-      "releaseDate": "2027-05-26",
-      "actors": [
-        "Ryan Gosling"
-      ],
-      "knownActors": [
-        "Ryan Gosling"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=310191.html",
-      "allocineId": "310191"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Le Faux Soir",
-      "releaseDate": "2027-01-13",
-      "actors": [
-        "Arieh Worthalter"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024109.html",
-      "allocineId": "1000024109"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "En haut de la pile",
-      "releaseDate": "2027-01-06",
-      "actors": [
-        "Anthony Bajon"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028341.html",
-      "allocineId": "1000028341"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Le Chat chapeauté",
       "releaseDate": "2026-12-09",
       "actors": [
         "Ahmed Sylla"
       ],
       "knownActors": [],
-      "pressScore": 3.4,
-      "pressReviews": 11,
+      "pressScore": 3.3,
+      "pressReviews": 12,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html",
@@ -440,45 +591,11 @@
       ],
       "knownActors": [],
       "pressScore": 3.4,
-      "pressReviews": 14,
+      "pressReviews": 15,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044048.html",
       "allocineId": "1000044048"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Nina Roza",
-      "releaseDate": "2026-12-09",
-      "actors": [
-        "Galin Stoev"
-      ],
-      "knownActors": [],
-      "pressScore": 3.1,
-      "pressReviews": 10,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.html",
-      "allocineId": "1000012486"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Hot Spot",
-      "releaseDate": "2026-12-09",
-      "actors": [
-        "Noomi Rapace"
-      ],
-      "knownActors": [
-        "Noomi Rapace"
-      ],
-      "pressScore": 2.1,
-      "pressReviews": 7,
-      "status": "rejected",
-      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016226.html",
-      "allocineId": "1000016226"
     },
     {
       "source": "AlloCiné",
@@ -501,38 +618,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Tanger blues",
+      "title": "Nina Roza",
       "releaseDate": "2026-12-09",
       "actors": [
-        "Julie Fournier"
+        "Galin Stoev"
       ],
       "knownActors": [],
-      "pressScore": 1.1,
-      "pressReviews": 7,
+      "pressScore": 3.1,
+      "pressReviews": 10,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.html",
-      "allocineId": "1000046828"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Trop chaud ! Le combat des Aînées pour le climat",
-      "releaseDate": "2026-12-09",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051781.html",
-      "allocineId": "1000051781"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.html",
+      "allocineId": "1000012486"
     },
     {
       "source": "AlloCiné",
@@ -549,6 +646,56 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055991.html",
       "allocineId": "1000055991"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Hot Spot",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Noomi Rapace"
+      ],
+      "knownActors": [
+        "Noomi Rapace"
+      ],
+      "pressScore": 2.4,
+      "pressReviews": 10,
+      "status": "rejected",
+      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016226.html",
+      "allocineId": "1000016226"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Tanger blues",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Julie Fournier"
+      ],
+      "knownActors": [],
+      "pressScore": 1.1,
+      "pressReviews": 7,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.html",
+      "allocineId": "1000046828"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Mr Bhaarath",
+      "releaseDate": "2026-12-11",
+      "actors": [
+        "Bhaarath Balraj"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050084.html",
+      "allocineId": "1000050084"
     },
     {
       "source": "AlloCiné",
@@ -587,38 +734,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Annamalai",
-      "releaseDate": "2026-12-12",
-      "actors": [
-        "Rajinikanth"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146827.html",
-      "allocineId": "146827"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Mr Bhaarath",
-      "releaseDate": "2026-12-11",
-      "actors": [
-        "Bhaarath Balraj"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050084.html",
-      "allocineId": "1000050084"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Makkal Kaavalan",
       "releaseDate": "2026-12-11",
       "actors": [
@@ -631,6 +746,22 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050550.html",
       "allocineId": "1000050550"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Annamalai",
+      "releaseDate": "2026-12-12",
+      "actors": [
+        "Rajinikanth"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146827.html",
+      "allocineId": "146827"
     },
     {
       "source": "AlloCiné",
@@ -683,22 +814,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Mon fils président",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Mathias Mlekuz"
-      ],
-      "knownActors": [],
-      "pressScore": 2.8,
-      "pressReviews": 16,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044336.html",
-      "allocineId": "1000044336"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Violent Night 2",
       "releaseDate": "2026-12-02",
       "actors": [
@@ -706,7 +821,7 @@
       ],
       "knownActors": [],
       "pressScore": 2.3,
-      "pressReviews": 9,
+      "pressReviews": 10,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312651.html",
@@ -733,6 +848,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Mon fils président",
+      "releaseDate": "2026-12-02",
+      "actors": [
+        "Mathias Mlekuz"
+      ],
+      "knownActors": [],
+      "pressScore": 2.8,
+      "pressReviews": 16,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044336.html",
+      "allocineId": "1000044336"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Le Lièvre",
       "releaseDate": "2026-12-02",
       "actors": [
@@ -749,35 +880,15 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Ruy Blas (Comédie-Française)",
-      "releaseDate": "2026-12-03",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047295.html",
-      "allocineId": "1000047295"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Ardèche",
       "releaseDate": "2026-12-02",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -789,70 +900,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Train",
-      "releaseDate": "2026-12-04",
+      "title": "Ruy Blas (Comédie-Française)",
+      "releaseDate": "2026-12-03",
       "actors": [
-        "Vijay Sethupathi"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037745.html",
-      "allocineId": "1000037745"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Samson et Dalila (Metropolitan Opera)",
-      "releaseDate": "2026-12-05",
-      "actors": [
-        "Aigul Akhmetshina"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043021.html",
-      "allocineId": "1000043021"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Maatrubhumi",
-      "releaseDate": "2026-12-04",
-      "actors": [
-        "Salman Khan"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027191.html",
-      "allocineId": "1000027191"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Queer me",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023399.html",
-      "allocineId": "1000023399"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047295.html",
+      "allocineId": "1000047295"
     },
     {
       "source": "AlloCiné",
@@ -873,6 +936,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Train",
+      "releaseDate": "2026-12-04",
+      "actors": [
+        "Vijay Sethupathi"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037745.html",
+      "allocineId": "1000037745"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Qui sera tué demain ?",
       "releaseDate": "2026-12-02",
       "actors": [
@@ -889,6 +968,42 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Queer me",
+      "releaseDate": "2026-12-02",
+      "actors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "knownActors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023399.html",
+      "allocineId": "1000023399"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Maatrubhumi",
+      "releaseDate": "2026-12-04",
+      "actors": [
+        "Salman Khan"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027191.html",
+      "allocineId": "1000027191"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "100 Litres",
       "releaseDate": "2026-12-02",
       "actors": [
@@ -901,6 +1016,38 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012542.html",
       "allocineId": "1000012542"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Samson et Dalila (Metropolitan Opera)",
+      "releaseDate": "2026-12-05",
+      "actors": [
+        "Aigul Akhmetshina"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043021.html",
+      "allocineId": "1000043021"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Hello Kadhal",
+      "releaseDate": "2026-12-04",
+      "actors": [
+        "Nikhila Vimal"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054446.html",
+      "allocineId": "1000054446"
     },
     {
       "source": "AlloCiné",
@@ -1001,46 +1148,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "“Des K-soss” comme vous dites",
-      "releaseDate": "2026-11-26",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044473.html",
-      "allocineId": "1000044473"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Lilo & Scratch",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048198.html",
-      "allocineId": "1000048198"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Yeh Prem Mol Liya",
       "releaseDate": "2026-11-27",
       "actors": [
@@ -1057,18 +1164,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Gunmaaster G9",
-      "releaseDate": "2026-11-27",
+      "title": "Lilo & Scratch",
+      "releaseDate": "2026-11-25",
       "actors": [
-        "Genelia Deshmukh"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
-      "knownActors": [],
+      "knownActors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027246.html",
-      "allocineId": "1000027246"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048198.html",
+      "allocineId": "1000048198"
     },
     {
       "source": "AlloCiné",
@@ -1089,15 +1200,51 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "“Des K-soss” comme vous dites",
+      "releaseDate": "2026-11-26",
+      "actors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "knownActors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044473.html",
+      "allocineId": "1000044473"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Gunmaaster G9",
+      "releaseDate": "2026-11-27",
+      "actors": [
+        "Genelia Deshmukh"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027246.html",
+      "allocineId": "1000027246"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Fractures - mémoire et souvenir",
       "releaseDate": "2026-11-25",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -1125,22 +1272,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Hunger Games : Lever de soleil sur la moisson",
-      "releaseDate": "2026-11-18",
-      "actors": [
-        "Joseph Zada"
-      ],
-      "knownActors": [],
-      "pressScore": 3.0,
-      "pressReviews": 25,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004528.html",
-      "allocineId": "1000004528"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Jupiter",
       "releaseDate": "2026-11-18",
       "actors": [
@@ -1153,6 +1284,22 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022995.html",
       "allocineId": "1000022995"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Hunger Games : Lever de soleil sur la moisson",
+      "releaseDate": "2026-11-18",
+      "actors": [
+        "Joseph Zada"
+      ],
+      "knownActors": [],
+      "pressScore": 3.0,
+      "pressReviews": 25,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004528.html",
+      "allocineId": "1000004528"
     },
     {
       "source": "AlloCiné",
@@ -1189,6 +1336,26 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "À la poursuite de l’Affreunard",
+      "releaseDate": "2026-11-18",
+      "actors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "knownActors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046705.html",
+      "allocineId": "1000046705"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Fais-moi un signe",
       "releaseDate": "2026-11-18",
       "actors": [
@@ -1201,58 +1368,6 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010370.html",
       "allocineId": "1000010370"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "À la poursuite de l’Affreunard",
-      "releaseDate": "2026-11-18",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046705.html",
-      "allocineId": "1000046705"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "O.M Operation Mole",
-      "releaseDate": "2026-11-20",
-      "actors": [
-        "Dhanush"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048062.html",
-      "allocineId": "1000048062"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Tu ne jugeras point",
-      "releaseDate": "2026-11-18",
-      "actors": [
-        "Catherine Sorolla"
-      ],
-      "knownActors": [],
-      "pressScore": 2.4,
-      "pressReviews": 8,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052544.html",
-      "allocineId": "1000052544"
     },
     {
       "source": "AlloCiné",
@@ -1273,18 +1388,54 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Weed Eaters",
+      "title": "Tu ne jugeras point",
       "releaseDate": "2026-11-18",
       "actors": [
-        "Alice May Connolly"
+        "Catherine Sorolla"
       ],
       "knownActors": [],
-      "pressScore": 2.6,
-      "pressReviews": 5,
+      "pressScore": 2.4,
+      "pressReviews": 8,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028451.html",
-      "allocineId": "1000028451"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052544.html",
+      "allocineId": "1000052544"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "O.M Operation Mole",
+      "releaseDate": "2026-11-20",
+      "actors": [
+        "Dhanush"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048062.html",
+      "allocineId": "1000048062"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La passion de la liberté, une histoire populaire de  la Grèce",
+      "releaseDate": "2026-11-20",
+      "actors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "knownActors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052325.html",
+      "allocineId": "1000052325"
     },
     {
       "source": "AlloCiné",
@@ -1301,6 +1452,22 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021751.html",
       "allocineId": "1000021751"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Weed Eaters",
+      "releaseDate": "2026-11-18",
+      "actors": [
+        "Alice May Connolly"
+      ],
+      "knownActors": [],
+      "pressScore": 2.6,
+      "pressReviews": 5,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028451.html",
+      "allocineId": "1000028451"
     },
     {
       "source": "AlloCiné",
@@ -1326,12 +1493,12 @@
       "title": "La Montagne d'or",
       "releaseDate": "2026-11-18",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -1343,35 +1510,15 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "La passion de la liberté, une histoire populaire de  la Grèce",
-      "releaseDate": "2026-11-20",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052325.html",
-      "allocineId": "1000052325"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Meeting The Buddha",
       "releaseDate": "2026-11-18",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "pressScore": 2.3,
       "pressReviews": 4,
@@ -1420,6 +1567,20 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
+      "releaseDate": "2026-11-21",
+      "actors": [],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054150.html",
+      "allocineId": "1000054150"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "City Exterminator",
       "releaseDate": "2026-11-18",
       "actors": [
@@ -1448,174 +1609,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055601.html",
       "allocineId": "1000055601"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
-      "releaseDate": "2026-11-21",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054150.html",
-      "allocineId": "1000054150"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Scrooge",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Johnny Depp"
-      ],
-      "knownActors": [
-        "Johnny Depp"
-      ],
-      "pressScore": 2.4,
-      "pressReviews": 19,
-      "status": "rejected",
-      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034007.html",
-      "allocineId": "1000034007"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Les Yeux Verts",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Douae Butarbuch Mzaouki"
-      ],
-      "knownActors": [],
-      "pressScore": 3.1,
-      "pressReviews": 21,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=323956.html",
-      "allocineId": "323956"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "George Michael: The Faith Tour",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "George Michael"
-      ],
-      "knownActors": [],
-      "pressScore": 3.3,
-      "pressReviews": 6,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041856.html",
-      "allocineId": "1000041856"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "À jamais les premières",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Aixa Villagran"
-      ],
-      "knownActors": [],
-      "pressScore": 3.3,
-      "pressReviews": 9,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020962.html",
-      "allocineId": "1000020962"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Infirmary",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Paul Syre"
-      ],
-      "knownActors": [],
-      "pressScore": 2.5,
-      "pressReviews": 10,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048020.html",
-      "allocineId": "1000048020"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Pierre ou les ambiguïtés",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Guillaume Depardieu"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=58916.html",
-      "allocineId": "58916"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Face à face",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Valérie Mairesse"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040446.html",
-      "allocineId": "1000040446"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Centenaires",
-      "releaseDate": "2026-11-11",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053702.html",
-      "allocineId": "1000053702"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Faire Santé Commune",
-      "releaseDate": "2026-11-12",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054131.html",
-      "allocineId": "1000054131"
     }
   ]
 }

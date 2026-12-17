@@ -547,9 +547,9 @@
       "knownActors": [
         "Leïla Bekhti"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:55:49Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "1000000085": {
       "allocineId": "1000000085",
@@ -4671,15 +4671,15 @@
       "actors": [
         "Robert Downey Jr."
       ],
-      "synopsis": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent.",
-      "pressScore": null,
-      "pressReviews": 0,
+      "synopsis": "Avengers : Doomsday constitue un crossover d’une ampleur inégalée pour Marvel Studios. Il réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Ave",
+      "pressScore": 2.3,
+      "pressReviews": 24,
       "knownActors": [
         "Robert Downey Jr."
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:38Z"
+      "status": "rejected",
+      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
+      "checkedAt": "2026-12-17T11:43:12Z"
     },
     "316136": {
       "allocineId": "316136",
@@ -4702,7 +4702,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:21Z"
+      "checkedAt": "2026-12-17T11:43:45Z"
     },
     "1000030383": {
       "allocineId": "1000030383",
@@ -5615,7 +5615,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:21Z"
+      "checkedAt": "2026-12-17T11:43:45Z"
     },
     "1000049002": {
       "allocineId": "1000049002",
@@ -5781,19 +5781,19 @@
       "genres": [],
       "director": "Gabriel Campina,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "L'Ardèche se dévoile dans ses pierres, ses vallées encaissées, ses villages et ses gorges spectaculaires. Sur les routes de ce département montagneux, John et Gabriel partent à la",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:07Z"
+      "checkedAt": "2026-12-17T11:43:31Z"
     },
     "1000033620": {
       "allocineId": "1000033620",
@@ -6183,7 +6183,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:13Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000041856": {
       "allocineId": "1000041856",
@@ -6867,14 +6867,14 @@
         "Timothée Chalamet"
       ],
       "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menac",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.9,
+      "pressReviews": 33,
       "knownActors": [
         "Timothée Chalamet"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:38Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-17T11:43:13Z"
     },
     "1000051707": {
       "allocineId": "1000051707",
@@ -6895,7 +6895,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:46Z"
+      "checkedAt": "2026-12-17T11:43:09Z"
     },
     "1000034007": {
       "allocineId": "1000034007",
@@ -6939,7 +6939,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:21Z"
+      "checkedAt": "2026-12-17T11:43:44Z"
     },
     "323193": {
       "allocineId": "323193",
@@ -7609,7 +7609,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:13Z"
+      "checkedAt": "2026-12-17T11:43:37Z"
     },
     "324536": {
       "allocineId": "324536",
@@ -7651,7 +7651,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:22Z"
+      "checkedAt": "2026-12-17T11:43:46Z"
     },
     "1000017168": {
       "allocineId": "1000017168",
@@ -7672,7 +7672,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:22Z"
+      "checkedAt": "2026-12-17T11:43:45Z"
     },
     "298873": {
       "allocineId": "298873",
@@ -7694,7 +7694,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:22Z"
+      "checkedAt": "2026-12-17T11:43:45Z"
     },
     "1000010370": {
       "allocineId": "1000010370",
@@ -7715,7 +7715,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:23Z"
+      "checkedAt": "2026-12-17T11:43:46Z"
     },
     "1000046705": {
       "allocineId": "1000046705",
@@ -7728,19 +7728,19 @@
       "genres": [],
       "director": "Benjamin Botella,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissan",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:23Z"
+      "checkedAt": "2026-12-17T11:43:46Z"
     },
     "1000052544": {
       "allocineId": "1000052544",
@@ -7761,7 +7761,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:25Z"
+      "checkedAt": "2026-12-17T11:43:47Z"
     },
     "1000028480": {
       "allocineId": "1000028480",
@@ -7782,7 +7782,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:22Z"
+      "checkedAt": "2026-12-17T11:43:46Z"
     },
     "1000054150": {
       "allocineId": "1000054150",
@@ -7801,7 +7801,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:32Z"
+      "checkedAt": "2026-12-17T11:43:51Z"
     },
     "1000051654": {
       "allocineId": "1000051654",
@@ -7826,7 +7826,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:23Z"
+      "checkedAt": "2026-12-17T11:43:46Z"
     },
     "1000028451": {
       "allocineId": "1000028451",
@@ -7847,7 +7847,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:26Z"
+      "checkedAt": "2026-12-17T11:43:49Z"
     },
     "1000040428": {
       "allocineId": "1000040428",
@@ -7860,19 +7860,19 @@
       "genres": [],
       "director": "Marta György-Kessler",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Meeting The Buddha est un documentaire sur la vie de Rangjung Rigpé Dorjé (XVIe Karmapa) et de son élève Ole Nydahl devenu lama, ayant perpétué la transmission vivante de la lignée",
       "pressScore": 2.3,
       "pressReviews": 4,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "rejected",
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "checkedAt": "2026-12-10T20:56:28Z"
+      "checkedAt": "2026-12-17T11:43:50Z"
     },
     "1000032333": {
       "allocineId": "1000032333",
@@ -7885,19 +7885,19 @@
       "genres": [],
       "director": "Roland Edzard",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "La fièvre de l’or s’est emparée du Nord du Niger. En quête du métal précieux et malgré les risques, une armée de chercheurs d'or a pris d’assaut les sites d’intérêt. Tandis que les",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:27Z"
+      "checkedAt": "2026-12-17T11:43:50Z"
     },
     "57392": {
       "allocineId": "57392",
@@ -7918,7 +7918,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:25Z"
+      "checkedAt": "2026-12-17T11:43:49Z"
     },
     "1000020268": {
       "allocineId": "1000020268",
@@ -7939,7 +7939,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:25Z"
+      "checkedAt": "2026-12-17T11:43:48Z"
     },
     "1000021751": {
       "allocineId": "1000021751",
@@ -7960,7 +7960,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:26Z"
+      "checkedAt": "2026-12-17T11:43:48Z"
     },
     "1000055079": {
       "allocineId": "1000055079",
@@ -7986,7 +7986,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:29Z"
+      "checkedAt": "2026-12-17T11:43:51Z"
     },
     "1000054537": {
       "allocineId": "1000054537",
@@ -8029,7 +8029,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:31Z"
+      "checkedAt": "2026-12-17T11:43:52Z"
     },
     "1000022255": {
       "allocineId": "1000022255",
@@ -8050,7 +8050,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:30Z"
+      "checkedAt": "2026-12-17T11:43:51Z"
     },
     "780": {
       "allocineId": "780",
@@ -8073,7 +8073,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:27Z"
+      "checkedAt": "2026-12-17T11:43:49Z"
     },
     "1000052325": {
       "allocineId": "1000052325",
@@ -8086,19 +8086,19 @@
       "genres": [],
       "director": "Yannis Youlountas",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "L’histoire de la Grèce est aussi notre histoire. Elle nous parle de nous, partout, au-delà des frontières, par-delà les époques. Quelle est cette autre Grèce, d’hier et d’aujourd’h",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:27Z"
+      "checkedAt": "2026-12-17T11:43:48Z"
     },
     "1000055076": {
       "allocineId": "1000055076",
@@ -8141,7 +8141,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:28Z"
     },
     "300613": {
       "allocineId": "300613",
@@ -8206,7 +8206,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:13Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000027620": {
       "allocineId": "1000027620",
@@ -8229,7 +8229,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:13Z"
+      "checkedAt": "2026-12-17T11:43:37Z"
     },
     "1000004190": {
       "allocineId": "1000004190",
@@ -8250,7 +8250,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000028064": {
       "allocineId": "1000028064",
@@ -8271,7 +8271,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000041096": {
       "allocineId": "1000041096",
@@ -8296,7 +8296,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "57887": {
       "allocineId": "57887",
@@ -8336,7 +8336,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000052290": {
       "allocineId": "1000052290",
@@ -8357,7 +8357,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:15Z"
+      "checkedAt": "2026-12-17T11:43:39Z"
     },
     "28251": {
       "allocineId": "28251",
@@ -8380,7 +8380,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:16Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000037949": {
       "allocineId": "1000037949",
@@ -8403,7 +8403,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:39Z"
     },
     "1000023042": {
       "allocineId": "1000023042",
@@ -8424,7 +8424,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:16Z"
+      "checkedAt": "2026-12-17T11:43:40Z"
     },
     "1000044062": {
       "allocineId": "1000044062",
@@ -8443,7 +8443,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:38Z"
     },
     "1000012306": {
       "allocineId": "1000012306",
@@ -8464,7 +8464,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:14Z"
+      "checkedAt": "2026-12-17T11:43:39Z"
     },
     "1000042502": {
       "allocineId": "1000042502",
@@ -8550,7 +8550,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:19Z"
+      "checkedAt": "2026-12-17T11:43:42Z"
     },
     "1000044473": {
       "allocineId": "1000044473",
@@ -8563,19 +8563,19 @@
       "genres": [],
       "director": "Bertrand Vinsu,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Rose, Suha, Sofiane et Matthias sont quatre adolescents confiés à l’ASE. Accompagnés par deux éducateurs, ils écrivent et mettent en musique leurs histoires, leurs colères et leurs",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:17Z"
+      "checkedAt": "2026-12-17T11:43:43Z"
     },
     "1000022517": {
       "allocineId": "1000022517",
@@ -8609,19 +8609,19 @@
       "genres": [],
       "director": "Jérôme Lévy,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Et si la mémoire n’était pas seulement tournée vers le passé ? À travers cinq courts métrages mêlant fiction, animation et documentaire, cette séance propose d’explorer la mémoire et le souvenir. De la perte d’un repère à l’effacement d’un lieu en passant par la séparation et le deuil, chaque film refuse la nostalgie pour devenir les points de départ d’une reconstruction. Le souvenir y devient un refuge protecteur, parfois troublant, toujours révélateur. Un ensemble de récits où le passé vient réinventer le présent.",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:20Z"
+      "checkedAt": "2026-12-17T11:43:43Z"
     },
     "296439": {
       "allocineId": "296439",
@@ -8640,9 +8640,9 @@
       "pressScore": 4.1,
       "pressReviews": 28,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:50Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "1000024810": {
       "allocineId": "1000024810",
@@ -8658,12 +8658,12 @@
         "Guitarricadelafuente"
       ],
       "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.7,
+      "pressReviews": 43,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:39Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:13Z"
     },
     "1000048062": {
       "allocineId": "1000048062",
@@ -8684,7 +8684,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:24Z"
+      "checkedAt": "2026-12-17T11:43:48Z"
     },
     "1000055601": {
       "allocineId": "1000055601",
@@ -8705,7 +8705,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:31Z"
+      "checkedAt": "2026-12-17T11:43:53Z"
     },
     "1000054488": {
       "allocineId": "1000054488",
@@ -8749,7 +8749,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:28Z"
     },
     "302095": {
       "allocineId": "302095",
@@ -8772,7 +8772,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:28Z"
     },
     "1000038378": {
       "allocineId": "1000038378",
@@ -8793,7 +8793,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:29Z"
     },
     "1000021740": {
       "allocineId": "1000021740",
@@ -8816,7 +8816,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:29Z"
     },
     "1000031015": {
       "allocineId": "1000031015",
@@ -8837,7 +8837,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:29Z"
     },
     "1791": {
       "allocineId": "1791",
@@ -8877,7 +8877,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:03Z"
+      "checkedAt": "2026-12-17T11:43:30Z"
     },
     "312651": {
       "allocineId": "312651",
@@ -8894,11 +8894,11 @@
       ],
       "synopsis": "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois so",
       "pressScore": 2.3,
-      "pressReviews": 9,
+      "pressReviews": 10,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:04Z"
+      "checkedAt": "2026-12-17T11:43:29Z"
     },
     "1000014166": {
       "allocineId": "1000014166",
@@ -8919,7 +8919,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:05Z"
+      "checkedAt": "2026-12-17T11:43:31Z"
     },
     "1000055612": {
       "allocineId": "1000055612",
@@ -8942,7 +8942,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:04Z"
+      "checkedAt": "2026-12-17T11:43:30Z"
     },
     "1000047295": {
       "allocineId": "1000047295",
@@ -8955,19 +8955,19 @@
       "genres": [],
       "director": "Dominique Thiel,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre…",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:06Z"
+      "checkedAt": "2026-12-17T11:43:32Z"
     },
     "1000054484": {
       "allocineId": "1000054484",
@@ -9007,7 +9007,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:04Z"
+      "checkedAt": "2026-12-17T11:43:30Z"
     },
     "1000026311": {
       "allocineId": "1000026311",
@@ -9031,7 +9031,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:05Z"
+      "checkedAt": "2026-12-17T11:43:30Z"
     },
     "7312": {
       "allocineId": "7312",
@@ -9075,7 +9075,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:08Z"
+      "checkedAt": "2026-12-17T11:43:31Z"
     },
     "324538": {
       "allocineId": "324538",
@@ -9121,7 +9121,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:56:08Z"
+      "checkedAt": "2026-12-17T11:43:33Z"
     },
     "1000023399": {
       "allocineId": "1000023399",
@@ -9134,19 +9134,19 @@
       "genres": [],
       "director": "Irene Bailo Carramiñana",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "En 2015, Irene, tout juste arrivée d’Espagne, débarque au TDB, un squat toulousain occupé par des jeunes queer radicaux, refuge dans un monde hostile. Elle y filme et partage l’eup",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:09Z"
+      "checkedAt": "2026-12-17T11:43:34Z"
     },
     "1000054539": {
       "allocineId": "1000054539",
@@ -9188,7 +9188,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:56:11Z"
+      "checkedAt": "2026-12-17T11:43:35Z"
     },
     "1000043021": {
       "allocineId": "1000043021",
@@ -9209,7 +9209,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:08Z"
+      "checkedAt": "2026-12-17T11:43:36Z"
     },
     "1000037745": {
       "allocineId": "1000037745",
@@ -9230,7 +9230,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:07Z"
+      "checkedAt": "2026-12-17T11:43:34Z"
     },
     "309927": {
       "allocineId": "309927",
@@ -9251,7 +9251,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:10Z"
+      "checkedAt": "2026-12-17T11:43:34Z"
     },
     "1000027075": {
       "allocineId": "1000027075",
@@ -9293,7 +9293,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:13Z"
+      "checkedAt": "2026-12-17T11:43:37Z"
     },
     "272596": {
       "allocineId": "272596",
@@ -9333,7 +9333,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:11Z"
+      "checkedAt": "2026-12-17T11:43:37Z"
     },
     "1000026607": {
       "allocineId": "1000026607",
@@ -9375,7 +9375,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:18Z"
+      "checkedAt": "2026-12-17T11:43:41Z"
     },
     "1000047833": {
       "allocineId": "1000047833",
@@ -9386,7 +9386,7 @@
       "year": 2026,
       "duration": null,
       "genres": [],
-      "director": "Denis Villeneuve",
+      "director": "Peter Farrelly",
       "actors": [
         "Mysskin"
       ],
@@ -9396,7 +9396,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:21Z"
+      "checkedAt": "2026-12-17T11:43:44Z"
     },
     "1000027246": {
       "allocineId": "1000027246",
@@ -9417,7 +9417,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:19Z"
+      "checkedAt": "2026-12-17T11:43:43Z"
     },
     "204864": {
       "allocineId": "204864",
@@ -9433,12 +9433,12 @@
         "Ahmed Sylla"
       ],
       "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redon",
-      "pressScore": 3.4,
-      "pressReviews": 11,
+      "pressScore": 3.3,
+      "pressReviews": 12,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:49Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "1000033622": {
       "allocineId": "1000033622",
@@ -9459,9 +9459,9 @@
       "knownActors": [
         "Adèle Exarchopoulos"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:55:50Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "229490": {
       "allocineId": "229490",
@@ -9484,7 +9484,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:55:51Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "58525": {
       "allocineId": "58525",
@@ -9524,9 +9524,9 @@
       "knownActors": [
         "Anders Danielsen Lie"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-10T20:55:51Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "1000043825": {
       "allocineId": "1000043825",
@@ -9545,9 +9545,9 @@
       "pressScore": 4.2,
       "pressReviews": 23,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:51Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "1000044048": {
       "allocineId": "1000044048",
@@ -9564,11 +9564,11 @@
       ],
       "synopsis": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent",
       "pressScore": 3.4,
-      "pressReviews": 14,
+      "pressReviews": 15,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:51Z"
+      "checkedAt": "2026-12-17T11:43:20Z"
     },
     "1000016226": {
       "allocineId": "1000016226",
@@ -9583,15 +9583,15 @@
       "actors": [
         "Noomi Rapace"
       ],
-      "synopsis": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique.",
-      "pressScore": 2.1,
-      "pressReviews": 7,
+      "synopsis": "Dans une société dominée par une IA, un détective privé vient à enquêter sur un meurtre et découvre un groupe rebelle capable de renverser cet insaisissable pouvoir. Tandis que le",
+      "pressScore": 2.4,
+      "pressReviews": 10,
       "knownActors": [
         "Noomi Rapace"
       ],
       "status": "rejected",
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "checkedAt": "2026-12-10T20:55:53Z"
+      "checkedAt": "2026-12-17T11:43:22Z"
     },
     "1000012486": {
       "allocineId": "1000012486",
@@ -9612,7 +9612,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:52Z"
+      "checkedAt": "2026-12-17T11:43:21Z"
     },
     "1000046828": {
       "allocineId": "1000046828",
@@ -9633,7 +9633,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:54Z"
+      "checkedAt": "2026-12-17T11:43:23Z"
     },
     "2344": {
       "allocineId": "2344",
@@ -9667,19 +9667,19 @@
       "genres": [],
       "director": "Benjamin Weiss",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Malgré la menace grandissante du dérèglement climatique et les avertissements répétés sur ce qui nous attend, nos sociétés peinent encore à répondre à l’un des plus grands défis de",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.0,
+      "pressReviews": 3,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:55Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-17T11:43:24Z"
     },
     "1000055991": {
       "allocineId": "1000055991",
@@ -9700,7 +9700,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:56Z"
+      "checkedAt": "2026-12-17T11:43:21Z"
     },
     "195032": {
       "allocineId": "195032",
@@ -9721,7 +9721,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:57Z"
+      "checkedAt": "2026-12-17T11:43:25Z"
     },
     "29599": {
       "allocineId": "29599",
@@ -9811,7 +9811,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:59Z"
+      "checkedAt": "2026-12-17T11:43:26Z"
     },
     "1000025551": {
       "allocineId": "1000025551",
@@ -9832,7 +9832,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-10T20:55:58Z"
+      "checkedAt": "2026-12-17T11:43:25Z"
     },
     "1000056086": {
       "allocineId": "1000056086",
@@ -9855,7 +9855,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:53Z"
+      "checkedAt": "2026-12-17T11:43:20Z"
     },
     "146827": {
       "allocineId": "146827",
@@ -9876,7 +9876,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:00Z"
+      "checkedAt": "2026-12-17T11:43:27Z"
     },
     "1000055253": {
       "allocineId": "1000055253",
@@ -9921,7 +9921,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:01Z"
+      "checkedAt": "2026-12-17T11:43:25Z"
     },
     "297793": {
       "allocineId": "297793",
@@ -9966,7 +9966,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:02Z"
+      "checkedAt": "2026-12-17T11:43:28Z"
     },
     "274111": {
       "allocineId": "274111",
@@ -9989,7 +9989,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:46Z"
+      "checkedAt": "2026-12-17T11:42:59Z"
     },
     "1000002678": {
       "allocineId": "1000002678",
@@ -10010,7 +10010,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:47Z"
+      "checkedAt": "2026-12-17T11:42:59Z"
     },
     "1000022651": {
       "allocineId": "1000022651",
@@ -10025,7 +10025,7 @@
       "actors": [
         "Brad Pitt"
       ],
-      "synopsis": "Le cascadeur Cliff Booth enchaîne petits boulots et services à haut risque à Los Angeles en 1977.",
+      "synopsis": "Quand il ne gagne pas sa vie en tant que barman ou projectionniste, Cliff Booth est un \"arrangeur\" pour les monstres, sacrés ou non, d'Hollywood.  Sa curiosité est piquée lorsque K",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
@@ -10033,7 +10033,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:47Z"
+      "checkedAt": "2026-12-17T11:43:09Z"
     },
     "1000047975": {
       "allocineId": "1000047975",
@@ -10054,7 +10054,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:09Z"
+      "checkedAt": "2026-12-17T11:43:32Z"
     },
     "1000027191": {
       "allocineId": "1000027191",
@@ -10075,7 +10075,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:08Z"
+      "checkedAt": "2026-12-17T11:43:35Z"
     },
     "1000048198": {
       "allocineId": "1000048198",
@@ -10086,21 +10086,21 @@
       "year": 2026,
       "duration": null,
       "genres": [],
-      "director": "Denis Villeneuve",
+      "director": "Peter Farrelly",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "La bonne surprise avant la projection de Billie. Un dessin animé traditionnel plutôt sympathique et assez drôle.",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:17Z"
+      "checkedAt": "2026-12-17T11:43:42Z"
     },
     "1000056121": {
       "allocineId": "1000056121",
@@ -10121,7 +10121,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:25Z"
+      "checkedAt": "2026-12-17T11:43:47Z"
     },
     "1000045645": {
       "allocineId": "1000045645",
@@ -10153,21 +10153,17 @@
       "year": 2026,
       "duration": null,
       "genres": [],
-      "director": "Reza Memari",
+      "director": "Reza Memari,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Arthur Dubois"
       ],
       "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan",
-      "pressScore": null,
-      "pressReviews": 0,
-      "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
-      ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:39Z"
+      "pressScore": 2.5,
+      "pressReviews": 4,
+      "knownActors": [],
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:14Z"
     },
     "1000022460": {
       "allocineId": "1000022460",
@@ -10183,12 +10179,12 @@
         "Anthony Boyle"
       ],
       "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.7,
+      "pressReviews": 26,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:40Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:15Z"
     },
     "319971": {
       "allocineId": "319971",
@@ -10204,12 +10200,12 @@
         "Camélia Jordana"
       ],
       "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flambo",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.9,
+      "pressReviews": 28,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:40Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:14Z"
     },
     "4478": {
       "allocineId": "4478",
@@ -10246,12 +10242,12 @@
         "Slimane Dazi"
       ],
       "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agre",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.8,
+      "pressReviews": 15,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:41Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:15Z"
     },
     "1000050663": {
       "allocineId": "1000050663",
@@ -10267,12 +10263,12 @@
         "Stéphane Bak"
       ],
       "synopsis": "Simon, ingénieur cognitif chez Forbin, géant du numérique, découvre que la technologie qu’il vient de concevoir permettra à l’entreprise de contrôler les cerveaux des êtres humains",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.1,
+      "pressReviews": 10,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:41Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:16Z"
     },
     "1000028361": {
       "allocineId": "1000028361",
@@ -10285,19 +10281,18 @@
       "genres": [],
       "director": "Ambroise Sabbagh",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
-      "synopsis": "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentis comédiens ont joué, ri et douté ensemble. Maintenant, ils préparent leur dernier specta",
-      "pressScore": null,
-      "pressReviews": 0,
+      "synopsis": "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier sp",
+      "pressScore": 3.0,
+      "pressReviews": 13,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Matt Dillon"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:42Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-17T11:43:17Z"
     },
     "309190": {
       "allocineId": "309190",
@@ -10313,12 +10308,12 @@
         "Jade Reyes"
       ],
       "synopsis": "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chant",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.7,
+      "pressReviews": 13,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:42Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:16Z"
     },
     "1000053016": {
       "allocineId": "1000053016",
@@ -10331,19 +10326,19 @@
       "genres": [],
       "director": "Coco Tassel",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Sylvain est un agriculteur qui considère le bio comme un retour en arrière.En nous immergeant dans son quotidien, celui d’un homme confronté aux transformations de son métier, le f",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.3,
+      "pressReviews": 4,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:43Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-17T11:43:17Z"
     },
     "125516": {
       "allocineId": "125516",
@@ -10364,7 +10359,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:43Z"
+      "checkedAt": "2026-12-17T11:43:18Z"
     },
     "9525": {
       "allocineId": "9525",
@@ -10427,7 +10422,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:45Z"
+      "checkedAt": "2026-12-17T11:43:18Z"
     },
     "1000056620": {
       "allocineId": "1000056620",
@@ -10440,19 +10435,19 @@
       "genres": [],
       "director": "Christophe Hanquet,",
       "actors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "synopsis": "Plongez au cœur de la 94e édition des 24 Heures du Mans, troisième manche du Championnat du monde d’Endurance FIA WEC. Parties loin sur la grille, les Toyota adoptent une stratégie audacieuse qui leur permet de remonter dans la hiérarchie. Au fil des heures, Toyota, BMW et Cadillac se disputent les avant-postes dans une lutte intense où chaque relais et chaque choix stratégique peuvent rebattre les cartes.",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Timothée Chalamet",
-        "Zendaya"
+        "Anthony Ippolito",
+        "Matt Dillon"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:46Z"
+      "checkedAt": "2026-12-17T11:43:19Z"
     },
     "310191": {
       "allocineId": "310191",
@@ -10475,7 +10470,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:48Z"
+      "checkedAt": "2026-12-17T11:43:11Z"
     },
     "1000024109": {
       "allocineId": "1000024109",
@@ -10538,14 +10533,588 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:56:02Z"
+      "checkedAt": "2026-12-17T11:43:26Z"
+    },
+    "1000004507": {
+      "allocineId": "1000004507",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004507.html",
+      "title": "Angry Birds - La grande envolée",
+      "originalTitle": "The Angry Birds Movie 3",
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "John Rice",
+      "actors": [
+        "Jason Sudeikis"
+      ],
+      "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Jason Sudeikis"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:00Z"
+    },
+    "1000017272": {
+      "allocineId": "1000017272",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017272.html",
+      "title": "Roma Elastica",
+      "originalTitle": null,
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Bertrand Mandico",
+      "actors": [
+        "Marion Cotillard"
+      ],
+      "synopsis": "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction to",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:00Z"
+    },
+    "1000023667": {
+      "allocineId": "1000023667",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023667.html",
+      "title": "The Baltimorons - Noël à Baltimore",
+      "originalTitle": "The Baltimorons",
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Jay Duplass",
+      "actors": [
+        "Michael Strassner"
+      ],
+      "synopsis": "Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un conc",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:00Z"
+    },
+    "59125": {
+      "allocineId": "59125",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=59125.html",
+      "title": "Mysterious Skin",
+      "originalTitle": null,
+      "releaseDate": "2005-03-30",
+      "year": 2005,
+      "duration": null,
+      "genres": [],
+      "director": "Gregg Araki",
+      "actors": [
+        "Brady Corbet"
+      ],
+      "synopsis": "À huit ans, Brian se réveille dans la cave de sa maison, le nez en sang, sans souvenir de ce qui lui est arrivé. Dix ans plus tard, convaincu d’avoir été enlevé par des extraterres",
+      "pressScore": 4.5,
+      "pressReviews": 23,
+      "knownActors": [],
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:01Z"
+    },
+    "324671": {
+      "allocineId": "324671",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324671.html",
+      "title": "Le Procès",
+      "originalTitle": "Der Heimatlose",
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Kai Stänicke",
+      "actors": [
+        "Paul Boche"
+      ],
+      "synopsis": "Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:01Z"
+    },
+    "1000039097": {
+      "allocineId": "1000039097",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039097.html",
+      "title": "King",
+      "originalTitle": null,
+      "releaseDate": "2026-12-24",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Siddharth Anand",
+      "actors": [
+        "Shah Rukh Khan"
+      ],
+      "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre, tout en étant confronté à des conflits émotionnels déchirants liés à son histoire d'amour.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:02Z"
+    },
+    "1000039482": {
+      "allocineId": "1000039482",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039482.html",
+      "title": "The Education Of Jane Cumming",
+      "originalTitle": null,
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Sophie Heldman",
+      "actors": [
+        "Flora Nicholson"
+      ],
+      "synopsis": "Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:02Z"
+    },
+    "1000016431": {
+      "allocineId": "1000016431",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016431.html",
+      "title": "Solo Mamma",
+      "originalTitle": "Solomamma",
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Janicke Askevold",
+      "actors": [
+        "Lisa Loven Kongsli"
+      ],
+      "synopsis": "Édith, journaliste et mère célibataire, voit son quotidien bouleversé lorsqu'elle découvre l'identité du donneur à l'origine de la naissance de son fils : Niels, créateur de jeux v",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:03Z"
+    },
+    "294374": {
+      "allocineId": "294374",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=294374.html",
+      "title": "Une famille de Singapour",
+      "originalTitle": "Wo Men Bu Shi Mo Sheng Ren",
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Anthony Chen",
+      "actors": [
+        "Yann Yann Yeo"
+      ],
+      "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre,",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:03Z"
+    },
+    "1000054151": {
+      "allocineId": "1000054151",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054151.html",
+      "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+      "originalTitle": null,
+      "releaseDate": "2026-12-29",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Jungjae Ha",
+      "actors": [],
+      "synopsis": "Terminez l’année en apothéose avec un événement exceptionnel : BTS sur grand écran ! L’aventure bat tous les records et se poursuit à travers l’Asie : la tournée historique de BTS arrive au cinéma ! En décembre, retrouvez BTS à Jakarta pour un final grandiose et vibrez au rythme de performances spectaculaires, portées par toute l’énergie et l’intensité de leur tournée des stades. Ne manquez pas cette occasion unique de vivre BTS World Tour 'ARIRANG' dans toute sa splendeur, au cinéma, partout dans le monde !",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:04Z"
+    },
+    "326180": {
+      "allocineId": "326180",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326180.html",
+      "title": "Les Carnets d'Ozu",
+      "originalTitle": null,
+      "releaseDate": "2026-12-23",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Daniel Raim",
+      "actors": [
+        "Anthony Ippolito",
+        "Matt Dillon"
+      ],
+      "synopsis": "Tokyo, au début du XXe siècle. Enfant à la santé fragile et cinéphile précoce, chéri par ses parents, le jeune Yasujiro Ozu entre à la Shochiku – à leur grande déception – pour ass",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Matt Dillon"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:04Z"
+    },
+    "21759": {
+      "allocineId": "21759",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=21759.html",
+      "title": "Promène-toi donc tout nu !",
+      "originalTitle": null,
+      "releaseDate": "1999-12-15",
+      "year": 1999,
+      "duration": null,
+      "genres": [],
+      "director": "Emmanuel Mouret",
+      "actors": [
+        "Emmanuel Mouret"
+      ],
+      "synopsis": "Clément est confronté à un ultimatum. Il a vingt-quatre heures pour choisir de vivre ou non avec celle qu'il aime. Constance, sa meilleure amie, veut sauver ce couple en persuadant",
+      "pressScore": 3.6,
+      "pressReviews": 9,
+      "knownActors": [],
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:05Z"
+    },
+    "1000029965": {
+      "allocineId": "1000029965",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029965.html",
+      "title": "Rafadan Tayfa: Gordion",
+      "originalTitle": null,
+      "releaseDate": "2026-12-25",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "İsmail Fidan",
+      "actors": [
+        "Hakan Coşar"
+      ],
+      "synopsis": "L’équipe se rend à Ankara pour tourner un clip musical. Mais lorsqu’un mystérieux vase est volé, les amis se retrouvent soudain entraînés dans une aventure palpitante autour d’une",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:05Z"
+    },
+    "22274": {
+      "allocineId": "22274",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=22274.html",
+      "title": "La Brèche de Roland",
+      "originalTitle": null,
+      "releaseDate": "2000-11-15",
+      "year": 2000,
+      "duration": null,
+      "genres": [],
+      "director": "Jean-Marie Larrieu,",
+      "actors": [
+        "Mathieu Amalric"
+      ],
+      "synopsis": "Roland, jeune père de famille, a décidé de faire l'ascension d'une fameuse brèche en montagne dont il porte le nom, en compagnie de sa femme et de ses deux enfants de 14 et 15 ans.",
+      "pressScore": 3.6,
+      "pressReviews": 20,
+      "knownActors": [
+        "Mathieu Amalric"
+      ],
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-17T11:43:05Z"
+    },
+    "29476": {
+      "allocineId": "29476",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=29476.html",
+      "title": "Du soleil pour les gueux",
+      "originalTitle": null,
+      "releaseDate": "2001-03-07",
+      "year": 2001,
+      "duration": null,
+      "genres": [],
+      "director": "Alain Guiraudie",
+      "actors": [
+        "Isabelle Girardet"
+      ],
+      "synopsis": "Par une matinée d'été, Nathalie Sanchez (Isabelle Girardet), une jeune coiffeuse au chômage, arrive sur un grand causse à la recherche des bergers d'ounayes. Elle rencontre l'un d'",
+      "pressScore": 3.4,
+      "pressReviews": 15,
+      "knownActors": [],
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:06Z"
+    },
+    "1000054604": {
+      "allocineId": "1000054604",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054604.html",
+      "title": "Thagappan",
+      "originalTitle": null,
+      "releaseDate": "2026-12-24",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Ra. Venkat",
+      "actors": [
+        "Jiiva"
+      ],
+      "synopsis": "Situé dans la région de Madurai, le film explore les relations entre un père et son fils, ainsi que les liens familiaux et les émotions humaines. Une histoire familiale portée par",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:06Z"
+    },
+    "20913": {
+      "allocineId": "20913",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=20913.html",
+      "title": "L'Arche de Noé",
+      "originalTitle": null,
+      "releaseDate": "2000-03-01",
+      "year": 2000,
+      "duration": null,
+      "genres": [],
+      "director": "Philippe Ramos",
+      "actors": [
+        "Philippe Garziano"
+      ],
+      "synopsis": "Les vies paisibles d'Antoine et du sourcier Noé se trouvent bouleversées par l'irruption d'une femme qu'ils trouvent en pleurs sur le bord de la route.",
+      "pressScore": 3.2,
+      "pressReviews": 14,
+      "knownActors": [],
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:07Z"
+    },
+    "1000054547": {
+      "allocineId": "1000054547",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054547.html",
+      "title": "Athimanoharam",
+      "originalTitle": null,
+      "releaseDate": "2026-12-24",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Tharun Moorthy",
+      "actors": [
+        "Mohanlal"
+      ],
+      "synopsis": "T. S. Lovelajan est un sous-inspecteur de police confronté aux difficultés de sa vie professionnelle et personnelle. Entre les responsabilités de son métier, les défis familiaux et",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:07Z"
+    },
+    "1000038950": {
+      "allocineId": "1000038950",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038950.html",
+      "title": "Moonwalk",
+      "originalTitle": null,
+      "releaseDate": "2026-12-24",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Manoj Nirmala Sreedharan",
+      "actors": [
+        "Prabhu Deva"
+      ],
+      "synopsis": "Babootty, un chorégraphe passionné de danse, voit sa vie bouleversée par l’arrivée de deux femmes et se retrouve entraîné dans une série de quiproquos et de situations improbables,",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:08Z"
+    },
+    "35360": {
+      "allocineId": "35360",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=35360.html",
+      "title": "Soins et beauté",
+      "originalTitle": null,
+      "releaseDate": "2000-05-03",
+      "year": 2000,
+      "duration": null,
+      "genres": [],
+      "director": "Alejandra Rojo",
+      "actors": [
+        "Viviane De Muynck"
+      ],
+      "synopsis": "Mum, vieille réfugiée latino-américaine au passé obscur, tient une boutique de manucure avec l'aide de ses deux filles. Ce n'est que la partie visible de son travail, l'arrière bou",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:08Z"
+    },
+    "18065": {
+      "allocineId": "18065",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=18065.html",
+      "title": "La Beauté du monde",
+      "originalTitle": null,
+      "releaseDate": "1999-08-25",
+      "year": 1999,
+      "duration": null,
+      "genres": [],
+      "director": "Yves Caumon",
+      "actors": [
+        "Martine Vandeville"
+      ],
+      "synopsis": "Suzanne s'isole à la campagne. Mais elle supporte difficilement la solitude.",
+      "pressScore": 2.6,
+      "pressReviews": 5,
+      "knownActors": [],
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-17T11:43:09Z"
+    },
+    "1000013823": {
+      "allocineId": "1000013823",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html",
+      "title": "Le Diable noir",
+      "originalTitle": null,
+      "releaseDate": "2027-06-23",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Ladj Ly",
+      "actors": [
+        "Théo Christine"
+      ],
+      "synopsis": "Né esclave, rien ne prédestinait Thomas Alexandre Dumas à entrer dans l’Histoire. Pourtant, il deviendra l’un des plus grands généraux de la Révolution française. Héros de guerre a",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:10Z"
+    },
+    "1000034048": {
+      "allocineId": "1000034048",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034048.html",
+      "title": "7h40 ce matin-là",
+      "originalTitle": null,
+      "releaseDate": "2027-01-20",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Nicole Garcia",
+      "actors": [
+        "Marion Cotillard"
+      ],
+      "synopsis": "Automne 2011. Un matin, une femme arrive en lisière d’une ville de la Drôme. Un centre commercial, un garage, une cafétéria où elle se fait engager comme serveuse. Alice a passé vi",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:10Z"
+    },
+    "1000015051": {
+      "allocineId": "1000015051",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015051.html",
+      "title": "Année Zéro",
+      "originalTitle": "ZERO A.D.: The Birth Of Christ",
+      "releaseDate": "2027-01-13",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Alejandro Monteverde",
+      "actors": [
+        "Deva Cassel"
+      ],
+      "synopsis": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au massacre des innocents",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:11Z"
+    },
+    "313770": {
+      "allocineId": "313770",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313770.html",
+      "title": "Le Seigneur des anneaux : la traque de Gollum",
+      "originalTitle": "The Lord Of The Rings: The Hunt For Gollum",
+      "releaseDate": "2027-12-15",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Andy Serkis",
+      "actors": [
+        "Andy Serkis"
+      ],
+      "synopsis": "Une nouvelle vision du Seigneur des anneaux par New Line Cinema et Warner Bros Pictures.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Andy Serkis"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:12Z"
+    },
+    "1000031926": {
+      "allocineId": "1000031926",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html",
+      "title": "Avis de tempête",
+      "originalTitle": null,
+      "releaseDate": "2026-12-30",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Ludovic Bernard",
+      "actors": [
+        "Christian Clavier"
+      ],
+      "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque mini",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:12Z"
+    },
+    "1000054446": {
+      "allocineId": "1000054446",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054446.html",
+      "title": "Hello Kadhal",
+      "originalTitle": null,
+      "releaseDate": "2026-12-04",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Nikhil Muraly",
+      "actors": [
+        "Nikhila Vimal"
+      ],
+      "synopsis": "Jayanthan, Veena et Shruthi voient leurs chemins se croiser de manière inattendue. Au fil de leurs rencontres, leurs histoires s’entremêlent dans un récit mêlant amour, émotions et",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-17T11:43:36Z"
     }
   },
-  "updatedAt": "2026-12-10T20:56:38Z",
-  "checkedThisRun": 121,
-  "addedThisRun": 5,
+  "updatedAt": "2026-12-17T11:43:53Z",
+  "checkedThisRun": 129,
+  "addedThisRun": 12,
   "pendingThisRun": 66,
-  "rejectedThisRun": 29,
+  "rejectedThisRun": 30,
   "failuresThisRun": 0,
   "criteria": {
     "knownActorPressMinimum": 2.5,
