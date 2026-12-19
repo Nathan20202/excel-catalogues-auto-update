@@ -1,9 +1,1385 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T19:52:59Z",
+  "updatedAt": "2026-12-19T10:11:07Z",
   "catalog": "tech",
   "count": 250,
   "records": [
+    {
+      "id": "TECH-AUTO-DAB2DCBC24C0",
+      "url": "https://www.apple.com/newsroom/2026/10/open-up-to-new-possibilities-with-iphone-duo/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "3aff859b4f0682d8d542ce4672c185f39f07f2776d6e28bf0a0fc7db14e7045d",
+      "newHash": "1f1837bfa807091c47cceae776e9e731518e5894b664cfd29009ba9ccd7c4325",
+      "title": "Open up to new possibilities with iPhone Duo - Apple"
+    },
+    {
+      "id": "TECH-AUTO-B9E8A3AEB9C1",
+      "url": "https://www.apple.com/newsroom/2026/10/developers-bring-incredible-new-app-experiences-to-iphone-duo/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "908b7ac69c44a36395ddfe9d3e791a649ddb03d340257a9ddd0368041c7811f0",
+      "newHash": "d8bab5b5a7434b126a3299edbb0600c5110d0630a55f5f332badf64fbca736ca",
+      "title": "Developers bring incredible new app experiences to iPhone Duo - Apple"
+    },
+    {
+      "id": "TECH-AUTO-A89F115EB254",
+      "url": "https://www.apple.com/newsroom/2026/10/apple-announces-american-manufacturing-program-partners-for-latest-iphone-lineup/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "82c275432d841ea8130ddae2f51075d6934be0f20bdef5ed53e6348f05371be2",
+      "newHash": "e53b0ce8fa3781febf5c4a26c73af7026ada140d129a6115275aa55e274e1678",
+      "title": "Apple announces American Manufacturing Program partners for latest iPhone lineup - Apple"
+    },
+    {
+      "id": "TECH-AUTO-06769EFCF6F4",
+      "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "d76d015f4874c7f54fc2098b57016967af7a671344d61a03f73fad5a8c39e6cf",
+      "newHash": "d0dc4ca440689d031d5485b562d6615a5b3a96cd4ec8db6ea10247a28dd333ff",
+      "title": "NVIDIA Unveils Minerva to Bring End-to-End Observability for AI Factories | NVIDIA Blog"
+    },
+    {
+      "id": "TECH-AUTO-1D26FB3E4AC1",
+      "url": "https://news.microsoft.com/source/2026/10/29/microsoft-announces-debt-offerings-7/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "9e86cd19cbca6a3359975f590110d31daaddfa7d16840896642eb8eae23022d0",
+      "newHash": "71d602a7d21b578eeb2dfe37f47a07cd7ea17c9015767f96ecd965f8b59fcc79",
+      "title": "Microsoft announces debt offerings - Source"
+    },
+    {
+      "id": "TECH-AUTO-8DA55E4D5264",
+      "url": "https://blog.playstation.com/2026/11/05/assassins-creed-valhalla-new-update-brings-new-game-upgraded-pssr-support-for-ps5-pro-today/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "538baee378b8dadf2001f3d8939e8508df04502dd22f0f222696bedc31e138e9",
+      "newHash": "15599a42c94284c424eb122c0f9fcefa167b9ca544ed4355a76d44177289753d",
+      "title": "Assassin’s Creed Valhalla: new update brings New Game Plus, upgraded PSSR support for PS5 Pro today – PlayStation.Blog"
+    },
+    {
+      "id": "TECH-AUTO-13AACF9F27D8",
+      "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "57cf3a0fc65e92d1ce213ce38e861c23c4bd2affc36e7a265ab49aff3c63d7ef",
+      "newHash": "04f8b6601511270d809bbdfe8640ad4c3ccc4d1b4f5fa5a2007cabaf043d3829",
+      "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics"
+    },
+    {
+      "id": "TECH-AUTO-5F463FCD052A",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "b8eccdd26c40c5616f654b7e3e39a7f6a7d54868f735682b6a5ab03e975f9625",
+      "newHash": "5ef06904242d1aefc2e57e6fe76f7ed10de15e8b4ae45f091264f2560fdc51a1",
+      "title": "Google partners with Blue Origin on Project Suncatcher heavy-lift launch"
+    },
+    {
+      "id": "TECH-DISPLAY-TV-OLED-ULTIME-VALUE",
+      "url": "https://www.lg.com/fr/tv-barres-de-son/oled-evo/lg-oled65c66lb/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "cc3bc14750b57eb97031dcf0e2bdecf46fc78a2f40eb59738af77fa879d4f2e8",
+      "newHash": "2f6e10f11a55be6e172dd70bb6333ff53f9d23e2e4a15944dbc96c0f8069442d",
+      "title": "TV LG OLED65C66LB - 65 pouces (164 cm) | LG OLED evo AI C6 | 4K Smart TV | 2026 | LG France"
+    },
+    {
+      "id": "TECH-DISPLAY-TV-GRANDE-PIECE-LUMINEUSE-VALUE",
+      "url": "https://www.samsung.com/fr/tvs/qled-tv/qn80h-65-inch-neo-qled-4k-mini-led-smart-tv-tq65qn80hauxxc/",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "9619346fe7a7db1bb7ab946aca918177076094ad36ac6ada59c5648d818ac66d",
+      "newHash": "2aaaf2b2fe3032e7e33cad56ac942ed32e526520000fdc01fec19c1c77b1aa5b",
+      "title": "Smart TV Neo QLED 65″ QN80H 4K 2026 Vision AI TQ65QN80HAUXXC | Samsung France"
+    },
+    {
+      "id": "TECH-DISPLAY-TV-Q-P-VALUE",
+      "url": "https://www.tcl.com/fr/fr/tvs",
+      "detectedAt": "2026-12-19T10:10:28Z",
+      "oldHash": "75114190e0f0eacdd31b3f4962820728d6ad62f2df215483b692906ad5e9e7a1",
+      "newHash": "42a5547330525d8820958913394ddc8510489a5c0739d4135cbc4a5645fa2a05",
+      "title": "Smart TV - Téléviseur - Mini LED QLED TV - 4K/8K -TCL France"
+    },
+    {
+      "id": "TECH-DISPLAY-MONITEUR-GAMING-4K-VALUE",
+      "url": "https://rog.asus.com/fr/monitors/27-to-31-5-inches/rog-strix-oled-xg32uqdms/",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "31a4aac010236847a18524a4ae2b15ece263c2098ebddb260bb2b900e2e716be",
+      "newHash": "16d3420921e19e13640855908f990ddc0b9fc8a631095266b71f72bc3db058f6",
+      "title": "Écran de gaming 4K QD OLED 32 pouces | ASUS Global"
+    },
+    {
+      "id": "TECH-DISPLAY-MONITEUR-E-SPORT-BEST",
+      "url": "https://www.lg.com/fr/moniteurs/gaming/lg-27gx790b-b/",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "b3a55892d3d1b1008c28419ffb548b7d34cfc375213a72549f952d063f8fa68e",
+      "newHash": "fef6a3eaad4048d4ba21fe7b0aade0be3b39e1f46a72fa2e23064f77ca91a71d",
+      "title": "Moniteur gaming 27\" OLED 4ème génération QHD avec Dual Mode(540Hz@QHD, 720Hz@HD) | LG France"
+    },
+    {
+      "id": "TECH-DISPLAY-MONITEUR-E-SPORT-VALUE",
+      "url": "https://rog.asus.com/fr/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqwp-w/",
+      "detectedAt": "2026-12-19T10:10:29Z",
+      "oldHash": "c56fed4f55e807b160809cba638bf44f72d3f4fb52a9452b8163f39954801233",
+      "newHash": "d878d0463ed3e7d6420fbb861725cc3de0cd2166c06149013edb2f1327d143f7",
+      "title": "ROG Swift OLED PG27AQWP-W | Tandem TrueBlack Glossy™ OLED"
+    },
+    {
+      "id": "TECH-DISPLAY-MONITEUR-CREATEUR-BEST",
+      "url": "https://www.asus.com/fr/displays-desktops/monitors/proart/proart-display-oled-pa32ucdm/",
+      "detectedAt": "2026-12-19T10:10:29Z",
+      "oldHash": "79fc52887ac723be1f62a9e1a250d7ea4eb24555202cf7acce128691c7a3b994",
+      "newHash": "e5a7fbfcad1dc2c9e828fd41aed60853e48aef0746ede642e0af8c34ce26f15c",
+      "title": "ProArt Display OLED PA32UCDM｜Moniteurs｜ASUS France"
+    },
+    {
+      "id": "TECH-DISPLAY-PROJECTEUR-HOME-CINEMA-VALUE",
+      "url": "https://www.epson.fr/fr_FR/for-home/home-cinema",
+      "detectedAt": "2026-12-19T10:10:29Z",
+      "oldHash": "f72e74bb9b8468c172d757e687fe0971253bd84accae870105ae4d29128c3f79",
+      "newHash": "46a143e7d7380401ebd17846a82fa6174710448b60ca26a846654747a44de38f",
+      "title": "Pour les particuliers | Projecteurs de divertissement à domicile | Epson France"
+    },
+    {
+      "id": "TECH-DISPLAY-PROJECTEUR-ULTRA-COURTE-FOCALE-BEST",
+      "url": "https://www.epson.fr/fr_FR/for-home/home-cinema/ultra-short-throw-smart-projectors",
+      "detectedAt": "2026-12-19T10:10:29Z",
+      "oldHash": "1b0a6458222895712bddb9f3604211b4df0032d5a47be771eb89234c78be8810",
+      "newHash": "c2009a853b602cb067ec8bfae966f1a4e06270e0f541770aba245cadfdadd824",
+      "title": "Projecteurs intelligents à ultra-courte focale Epson Lifestudio | Epson France"
+    },
+    {
+      "id": "TECH-DISPLAY-PROJECTEUR-ULTRA-COURTE-FOCALE-VALUE",
+      "url": "https://www.hisense.fr/laser-tv/",
+      "detectedAt": "2026-12-19T10:10:29Z",
+      "oldHash": "2de8cd2776eece23959e653debbc15066b772a5ca52ca9ebfc3af3ea9694b023",
+      "newHash": "8056df49e72fb061223db79979f4208d5ae0594fb84acf2f049afaec050f1150",
+      "title": "Laser TV Hisense | Écran géant chez vous"
+    },
+    {
+      "id": "TECH-DISPLAY-ECRAN-PORTABLE-BEST",
+      "url": "https://www.asus.com/fr/displays-desktops/monitors/zenscreen/",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "cbff170af83a2dc0d12fba3ac86edf9be75d1b4d7a5367501ff9c5346bd5c8a0",
+      "newHash": "4d9fba3ac44fd85477ec57edf5f1b035a69c6edde1b218188fee9cd5bf075883",
+      "title": "ZenScreen｜Moniteurs｜ASUS France"
+    },
+    {
+      "id": "TECH-DISPLAY-ECRAN-POUR-MAC-VALUE",
+      "url": "https://www.benq.eu/fr-fr/monitor/home/ma320u.html",
+      "detectedAt": "2026-12-19T10:10:29Z",
+      "oldHash": "bc226c329f162bf01c3c4c212b3ae35edb1ebc02292cea95f76f3e6c8ba0f7a7",
+      "newHash": "2d67593229ee41112a550795ba5dddab714d18ab434d2b213c184d479f06acd6",
+      "title": "MA320U｜Moniteur Nano Mat 32'' 4K pour utilisateur MacBook, couleur Mac P3, USB-C 90W, support réglable | BenQ France"
+    },
+    {
+      "id": "TECH-AUDIO-CASQUE-BLUETOOTH-ANC-VALUE",
+      "url": "https://www.bose.fr/fr_fr/products/headphones/noise_cancelling_headphones/quietcomfort-headphones.html",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "4e502c06600231626b0d1615b7fe1a034f502fcbb629a8ceab9006de15df33c8",
+      "newHash": "73f4c1b748d2998ccbaf54fbe7745e428f768ebcaad6f8b3b666b3cb2e8d4f69",
+      "title": "Casques, écouteurs, enceintes, barres de son et bien plus encore | Bose"
+    },
+    {
+      "id": "TECH-AUDIO-CASQUE-ANC-PREMIUM-BEST",
+      "url": "https://www.bose.fr/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "10e76f8b06738eca1406658184a3a7c52097dd2fbc2c1bd8d1c1c9c66563fc30",
+      "newHash": "3a7c7300f10d1f8b48bcf25d86819fc4a38a5dd0f385c15415f2784ac698e5a9",
+      "title": "Achetez le casque Bose QuietComfort Ultra (2e génération) | Bose"
+    },
+    {
+      "id": "TECH-AUDIO-ECOUTEURS-ANC-VALUE",
+      "url": "https://www.apple.com/fr/airpods-pro/",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "48249ed1dfd744a4bf4b5cb68c16aa2a88038c32429a6e593ba744e5b1c4add6",
+      "newHash": "207b309cb6bb55654495a691a490b3d5e7c3202da8a6bbd2724f95b6dddbc011",
+      "title": "AirPods Pro 3 - Apple (FR)"
+    },
+    {
+      "id": "TECH-AUDIO-CASQUE-HI-FI-OUVERT-BEST",
+      "url": "https://www.sennheiser-hearing.com/fr-FR/p/hd-800-s/",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "1c0e1e16f1f1c9d43f013034a8d90f0aa2f53dcc3d1acf7665e0d9798752f69a",
+      "newHash": "f854f828ab834409b085c75a655a4d32941d4200aa4c33bddfa6d6ba29de88e2",
+      "title": "Sennheiser HD 800 S – Casque de référence à dos ouvert"
+    },
+    {
+      "id": "TECH-AUDIO-CASQUE-HI-FI-OUVERT-VALUE",
+      "url": "https://www.sennheiser-hearing.com/fr-FR/p/hd-600/",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "283c6d3cf81c890d14eca428cac8b24b79d6b18b540673dea543fdc11d8ce7d0",
+      "newHash": "e916bf73872b39fe29c36e3ca6b22c2dbacede343d5c3837b03c0a09c568131c",
+      "title": "Sennheiser HD 600 – Casque de référence à dos ouvert"
+    },
+    {
+      "id": "TECH-AUDIO-DAC-AMPLI-PORTABLE-BEST",
+      "url": "https://chordelectronics.co.uk/product/mojo-2",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "286d58d09e17d124368fceddb33a08e2e45cf7e08d43b26801bc9e66794b5ffb",
+      "newHash": "0708fb27fd40ba94aac8f2a97f36a622c1afc845dbfa1d4989c9250f3cb0f99e",
+      "title": "Mojo 2 - Chord Electronics Ltd"
+    },
+    {
+      "id": "TECH-AUDIO-DAC-AMPLI-PORTABLE-VALUE",
+      "url": "https://www.fiio.com/btr17",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "7d1830bb757afa8c03ba7889be087fb6167d9a884a33a39db9c4bed5c1c87185",
+      "newHash": "c975f28dc06490249729235560b318de744bfafd6259013d49dd3c21c5103ac4",
+      "title": "Portable Bluetooth DAC and Headphone Amplifier-BTR17"
+    },
+    {
+      "id": "TECH-AUDIO-ENCEINTE-BLUETOOTH-BEST",
+      "url": "https://www.sonos.com/fr-fr/shop/move-2",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "f011b62802331406a75c4df1fb2439a6b84fd27cd83efd59939f3e695effe748",
+      "newHash": "94d067201c1b2f14fcb872e4f637264e347a8c549f4545790d11a783f7f62b02",
+      "title": "Sonos Move 2: l'enceinte nomade Bluetooth et Wi-Fi - Sonos"
+    },
+    {
+      "id": "TECH-AUDIO-MULTIROOM-BEST",
+      "url": "https://www.sonos.com/fr-fr/shop/era-300",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "38f82d9b08823d9a0c3f34fcfbbaaf8071377b193b8db554525bcaa68feebaaa",
+      "newHash": "a3bd42de15a9af4dbfb42c0447cb58ab5333e4a1b10bf60611cff31680e4c9c3",
+      "title": "Sonos Era 300: l'enceinte stéréo compatible Dolby Atmos | Sonos"
+    },
+    {
+      "id": "TECH-AUDIO-MULTIROOM-VALUE",
+      "url": "https://www.sonos.com/fr-fr/shop/era-100",
+      "detectedAt": "2026-12-19T10:10:30Z",
+      "oldHash": "3a160093a43ebda0ef44d165d5e5d7240af9c38a16997214c1955dcb32f4262e",
+      "newHash": "9c2afb81c161dae3fef6bcf80bb8edfa52c50e76919044b4a938896af3a57d65",
+      "title": "Sonos Era 100: la nouvelle enceinte de bibliothèque | Sonos"
+    },
+    {
+      "id": "TECH-AUDIO-BARRE-DE-SON-VALUE",
+      "url": "https://www.samsung.com/fr/audio-devices/soundbar/",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "5783d1780ede90819299c442476a7dec90c6d643980dc13a4d1ead07d5d10064",
+      "newHash": "ac3045b3d7f70a43292fa38f539b310bfb3dac3caf33cd67eafe57815abad9ed",
+      "title": "Audio Samsung | Enceintes et barres de son | Samsung France"
+    },
+    {
+      "id": "TECH-AUDIO-HOME-CINEMA-SEPARE-BEST",
+      "url": "https://www.denon.com/fr-fr/category/av-receivers/",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "af502b3080c780ed94c43ad1a53425a0a13e4b6eb287b7f2bfc68cbc9652838a",
+      "newHash": "c209edae99b8e1fa97ba33da241674e2c90002313ac29406bbbc87cfcb06d7e2",
+      "title": "Amplis tuner audio/vidéo | Denon - France"
+    },
+    {
+      "id": "TECH-AUDIO-ENCEINTES-ACTIVES-BUREAU-BEST",
+      "url": "https://fr.kef.com/products/lsx-2",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "e5ed118af5a4b936b4b0576b53f7caacfa0e4e01a905ba031ab353432b3ca15a",
+      "newHash": "391b14eb4fa922545c325778806f300076962d6ba49ce264e0bc89de249809ea",
+      "title": "LSX II - Enceintes Bibliothèque | KEF FR"
+    },
+    {
+      "id": "TECH-AUDIO-ENCEINTES-ACTIVES-BUREAU-VALUE",
+      "url": "https://www.kaliaudio.com/lp-unf",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "f1e1838b7acf60ae599e0a4c9d7968f065d2aa8701658bc78c5b39f0b1ac6f93",
+      "newHash": "6a1d1c04ab0dc9c526f572c382f5a7eddfd0c421341c51d191d2f0ec7702ec48",
+      "title": "Kali Audio — LP-UNF"
+    },
+    {
+      "id": "TECH-AUDIO-MONITEURS-STUDIO-BEST",
+      "url": "https://www.genelec.com/8341a",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "d46a6ca9d67b955b4c0a2dbbd05659ec026caaf45c850ec731f346a3ae33d64a",
+      "newHash": "ec14ba5455835cace6ffcf80660be58517dd77e5538db47f041cd1cee32c688b",
+      "title": "8341A - Genelec.com"
+    },
+    {
+      "id": "TECH-AUDIO-MONITEURS-STUDIO-VALUE",
+      "url": "https://www.kaliaudio.com/independence",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "344dc76b426ff0f69c2ae61684bcfe67123158f7768ee7816c14f55edeaa9efe",
+      "newHash": "bab6dbcaf41c8474e6faca8950b8bde3bbcbed8ada80552cd650eb3e9f17e26b",
+      "title": "Kali Audio — Kali Audio's IN-8 is a best-in-class 3-way studio monitor with an 8\" woofer, 4\" midrange & 1\" tweet."
+    },
+    {
+      "id": "TECH-AUDIO-INTERFACE-AUDIO-VALUE",
+      "url": "https://focusrite.com/products/scarlett-2i2",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "6a9d79bfe57d0d270a43318bcc2ea995a0023636d1f2172338bd699ae99f6652",
+      "newHash": "36eb4d9e1f7c588bb148e81da3118d481646f9f0d76eff77ed3ff73368b88a8a",
+      "title": "Scarlett 2i2 4th Generation | Focusrite"
+    },
+    {
+      "id": "TECH-AUDIO-MICRO-STREAMING-BEST",
+      "url": "https://www.shure.com/fr-FR/produits/microphones/sm7db",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "78f3e598fc6a7bfaf1c8248007b80ef5996e6af9f023271cf76bc5dd25b45539",
+      "newHash": "193139e208124915c4d29229547183358a119a3965e232c1d901ba38c399ced3",
+      "title": "SM7dB - Microphone dynamique pour la voix avec préampli intégré - Shure France"
+    },
+    {
+      "id": "TECH-AUDIO-RADIO-STREAMER-VALUE",
+      "url": "https://www.wiimhome.com/wiimpro/overview",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "d3eda05b7b43867a379ad8ecc4432150fe52dfa490abc5fea8fe56d6d767acb1",
+      "newHash": "3518fd2a2fbb2e47f18ba4ada2a65889ccc2d9fd0c45a70bfcb560b0d65a13cc",
+      "title": "WiiM Pro/Pro Plus | Versatile Audiophile Streaming: Unleash the Brilliance"
+    },
+    {
+      "id": "TECH-AUTO-4C5CCED9CBA3",
+      "url": "https://www.apple.com/newsroom/2026/09/apple-introduces-airpods-5-with-best-in-class-open-ear-active-noise-cancellation/",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "4d7406393e6ab5b0d37c2c766aba22cf2d51e72cc0d4731671bc8a709900dee2",
+      "newHash": "1e36d47e33c1d45b07ec39224afbbae7b432b6405e3c3f6cad484d730e17fd2a",
+      "title": "Apple introduces AirPods 5 with best-in-class open-ear Active Noise Cancellation - Apple"
+    },
+    {
+      "id": "TECH-GAMING-CONSOLE-SALON-PREMIUM-VALUE",
+      "url": "https://direct.playstation.com/fr-fr/buy-consoles/playstation5-console-model-group-slim",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "d208049b02a178bc89c83cc798bf51400d1cdf1d4e211d90d80e9686380ea642",
+      "newHash": "64851610508a7b72050218ee9dea927a8349343a80becb83a99ff7ab1fb68274",
+      "title": "Acheter des packs et consoles PS5 | PlayStation®"
+    },
+    {
+      "id": "TECH-GAMING-CONSOLE-PORTABLE-PC-VALUE",
+      "url": "https://store.steampowered.com/steamdeck?l=french",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "43b308fad588eeeec304377f81995e8f85f184dce382d536bf2ef75be239d0f1",
+      "newHash": "040821706435662c04c2c1a38150c60f3a7297bb79ca4682bb2d05af676708ca",
+      "title": "Steam Deck"
+    },
+    {
+      "id": "TECH-GAMING-CONSOLE-XBOX-BEST",
+      "url": "https://news.xbox.com/fr-fr/2026/03/11/preparer-la-prochaine-generation-de-xbox/",
+      "detectedAt": "2026-12-19T10:10:31Z",
+      "oldHash": "fea700cf1f0de25fb6a45e72fc49df75b4047627cb5459138d63eb38b644fc27",
+      "newHash": "a019d3af955f581220db4f931136c06989b3be824f1a79a810eaf66fe3d9d306",
+      "title": "Préparer la prochaine génération de Xbox - XBOX Wire en Francais"
+    },
+    {
+      "id": "TECH-GAMING-CASQUE-VR-AUTONOME-VALUE",
+      "url": "https://www.meta.com/fr/quest/quest-3s/",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "ec57d8cc4f403ce7803655090ae911e2ca67ab901758c1e637c2ce77d8cbb5cd",
+      "newHash": "d7ec372a3cff55495ec97e3edf0f07f7091d92b64e0ec3135bb2d713e11f1e3e",
+      "title": "Meta Quest 3S : casque de réalité virtuelle nouvelle génération | Meta Store (fr-FR)"
+    },
+    {
+      "id": "TECH-GAMING-VR-PLAYSTATION-BEST",
+      "url": "https://www.playstation.com/fr-fr/ps-vr2/",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "6d7aa64f4dc386b8b87d42b8a0b716bc6288fe4ca89aa6fc9160abfd9b0a73a2",
+      "newHash": "70d95b9a26f4216fd89585ba58a0a330c20af33bb5655945f11c8688e2e24340",
+      "title": "PlayStation®VR2 | La nouvelle génération du jeu en VR sur PS5 | PlayStation (France)"
+    },
+    {
+      "id": "TECH-GAMING-VOLANT-SIM-RACING-BEST",
+      "url": "https://www.fanatec.com/eu-en/racing-wheels-direct-drive-bases/",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "76ceae8bde20a656267b1226be649a857e4c013954acd1a8d565b71a8270d6f0",
+      "newHash": "00afc65a966d09e8b6dbab2fbddbb8fc9a952e85d60975596389eda2a5eccc2a",
+      "title": "Direct Drive Wheel Bases | Sim Racing Bases | Fanatec"
+    },
+    {
+      "id": "TECH-GAMING-MANETTE-PC-CONSOLE-BEST",
+      "url": "https://www.xbox.com/fr-FR/accessories/controllers/elite-wireless-controller-series-2",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "13db8d62f3b30dbe4f6a8cbe6c56df1cac8111e29e5be1fa6c5dd3643a3e850c",
+      "newHash": "e9cb7891349c2643c7bccb33b92c1920234a08624b55191bab10eb8b78bac76b",
+      "title": "Manette sans fil XBOX Elite Series 2 | XBOX"
+    },
+    {
+      "id": "TECH-GAMING-MANETTE-PLAYSTATION-BEST",
+      "url": "https://www.playstation.com/fr-fr/accessories/dualsense-edge-wireless-controller/",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "bd917238bd6b279cccae51ed0a5e16bc1681c52d32bf24ebb9f4605b91d12b2d",
+      "newHash": "0fc60337aa0b27d4cba414b0d3f1b5fbb5c17ccd10e88488ed7d9510537cc8d0",
+      "title": "Manette sans fil DualSense Edge® | La manette pro pour PS5 | PlayStation (France)"
+    },
+    {
+      "id": "TECH-GAMING-MANETTE-PLAYSTATION-VALUE",
+      "url": "https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "064106d6c62be80cce653846f8c2e9a394a0c38fe9f64a2475e14559b6844c5e",
+      "newHash": "cea873da0ab704944e674bdae2cd78c58fcdccfd4790b071660a49e21f192bdc",
+      "title": "Manette sans fil DualSense | La nouvelle manette PS5 novatrice | PlayStation"
+    },
+    {
+      "id": "TECH-GAMING-CLAVIER-GAMING-VALUE",
+      "url": "https://www.keychron.com/collections/keychron-he-keyboards",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "8fd5764d1ffb01f5fad08acac02f5280b497c07ebe831e61405b7ed170dda777",
+      "newHash": "a6c64fafc1afc097476a07cef54f09327d718be92ada580fc63fc2e2e5f03f0f",
+      "title": "Keychron HE Keyboards"
+    },
+    {
+      "id": "TECH-GAMING-SOURIS-FPS-BEST",
+      "url": "https://www.razer.com/eu-en/pc/gaming-mice",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "1ef016b3b62e77ba234bce2748bee5211fe3223fef01efb6dcd479315c970677",
+      "newHash": "be20cf0d8aa8a0d9cdb1709f230a61b4bfd8a74c2afa7bc642ac4410e6aac0c9",
+      "title": "Gaming Mice - Wired and Wireless Gaming Mouse | Razer Europe"
+    },
+    {
+      "id": "TECH-GAMING-SOURIS-FPS-VALUE",
+      "url": "https://www.razer.com/eu-en/gaming-mice/razer-viper-v3-pro",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "3cd1b9fe0bd474c17c21750dc0b9d23a18fac3ebb40b138c0cde4a3c38c0915f",
+      "newHash": "2656868d873d5ffadf3000671d7415e4880fe4be424d161a7d3d2a2e8abc9cc6",
+      "title": "Razer Viper V3 Pro - Ultralight Wireless Esports Mouse | Razer Europe"
+    },
+    {
+      "id": "TECH-GAMING-SOURIS-POLYVALENTE-BEST",
+      "url": "https://www.razer.com/eu-en/gaming-mice/razer-basilisk-v3-pro-35k",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "3f1ad916699ff3b61959b29f240e7f4846bfc94845fe97e64cd46c58a130c54e",
+      "newHash": "5645e01d929e2d6d37b559d248cbc1fbcbef714a6eb77c8f13a1bf23043bcfbf",
+      "title": "Wireless Ergonomic RGB Gaming Mouse - Razer Basilisk V3 Pro 35K | Razer Europe"
+    },
+    {
+      "id": "TECH-GAMING-SOURIS-POLYVALENTE-VALUE",
+      "url": "https://www.logitechg.com/fr-fr/products/gaming-mice.html",
+      "detectedAt": "2026-12-19T10:10:32Z",
+      "oldHash": "d2da6eef24c71bd7aa84f349fc9dccd95d157aa4d450fc5d4f33b30689414965",
+      "newHash": "db4b05e583114e0013adc346afb2f47532de4f8cf891756486ad768080a2c95e",
+      "title": "Souris Gaming - Sans fil, PC, Filaires | Logitech G"
+    },
+    {
+      "id": "TECH-GAMING-CHAISE-GAMING-VALUE",
+      "url": "https://secretlab.eu/fr/pages/titan-evo-2022-series",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "3f47f74d02a2f354f4db49f55da41327826611b334ac7dc1bcbe307fa7c77caf",
+      "newHash": "f819f38e9653969506f1deb656103d9c303777a8ff7ed8fdb55fe6c2b6d8a3fd",
+      "title": "Caractéristiques des chaises gaming | Secretlab TITAN Evo | Secretlab EU"
+    },
+    {
+      "id": "TECH-AUTO-83F7E5AFBE52",
+      "url": "https://blog.playstation.com/2026/09/21/lisa-x-playstation-arrives-this-october-first-look-at-the-dualsense-wireless-controller-lisa-limited-edition-and-all-new-merchandise/",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "fda5dc437e8fd2ba5387fce67c42e5d2cf68d6467c826511ba105283e13011ee",
+      "newHash": "717a082c13065301b5695a4fa3ea9295362cc64976c4d90d986d070f4c8d4c68",
+      "title": "LISA x PlayStation arrives this October: First look at the DualSense wireless controller – LISA Limited Edition and all-new merchandise – PlayStation.Blog"
+    },
+    {
+      "id": "TECH-AUTO-9F2CCCF16C58",
+      "url": "https://news.xbox.com/en-us/2026/10/01/ikea-xbox-gaming-collection-yxstaby/",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "45a6c31ce9be7463bd1cd7926b3e096f199646c2337355c5a4835643364a0be9",
+      "newHash": "66623bac9d7333f294f300904d963dacd3f3d48ba8f860a5559fb5f5fa0fc204",
+      "title": "IKEA and XBOX Team Up on YXSTABY, a New Collection Made for Gaming at Home - XBOX Wire"
+    },
+    {
+      "id": "TECH-AUTO-D39A426CBFD9",
+      "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "0f60195d379e632c8bfc1a94936c04fc67edd04705b1e5cc37340302d4dcfade",
+      "newHash": "be6823eae9ed0efc464013aa5576fea076b40298091fd76323553b9746d5836a",
+      "title": "Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history – PlayStation.Blog"
+    },
+    {
+      "id": "TECH-AUTO-1FD5C4EB139D",
+      "url": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "90972c36f8a9b0042c6c37b2ad7466e1f259ea6f65795871f9cea1fb98a6356a",
+      "newHash": "e445c3c7325f7bd261fdfb053939cde92409a9bf13f693d1d2c94244383478e5",
+      "title": "PlayStation Partner Awards 2026 Japan Asia winners announced – PlayStation.Blog"
+    },
+    {
+      "id": "TECH-CAMERA-HYBRIDE-ULTIME-VALUE",
+      "url": "https://www.nikon.fr/fr_FR/product/cameras/mirrorless/z-8",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "b5d96cf2946076b807ce15598e47b47086be1c2aefdc940ef16a458a2fa3762e",
+      "newHash": "6a36e42005f8eaa8e90f8494f07f6a5241cdd05ce84d707865c35b5656375a37",
+      "title": "Z8 : Appareil photo hybride plein format professionnel pour les vidéos et les photos | Nikon"
+    },
+    {
+      "id": "TECH-CAMERA-HYBRIDE-POLYVALENT-VALUE",
+      "url": "https://www.nikon.fr/fr_FR/product/cameras/mirrorless/z6iii",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "7f1453ca4ebfd130b349ebe2d3b3c46bafedbececf877deca8b5e49c9e8ce438",
+      "newHash": "48902a58fe6e8795e7790d9706193a920057095efc0edda231b2c5e0d25a108b",
+      "title": "Appareil photo hybride plein format Z6III avec viseur électronique DCI-P3 | Nikon"
+    },
+    {
+      "id": "TECH-CAMERA-HYBRIDE-DEBUTANT-PLEIN-FORMAT-BEST",
+      "url": "https://www.nikon.fr/fr_FR/product/cameras/mirrorless/z5ii--28-75mm-f2.8-VOA170K007",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "1a47ffdb6d5312c59d2af5bd9f754fc7a35341037039ef8480591253b46e1b19",
+      "newHash": "4e74c08d573653f67563bcf4ed13ec4fac4baffddd395a5eb92b35034c109bcd",
+      "title": "Z5II + 28-75mm f/2.8"
+    },
+    {
+      "id": "TECH-CAMERA-HYBRIDE-APS-C-BEST",
+      "url": "https://fujifilm-x.com/fr-fr/products/cameras/x-h2s/",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "ed56424b5a1d0e6041b8f28c36a513abfeb2db9cec10350f5622a78ddf1ac059",
+      "newHash": "856f8ca07a4177f0d363cca623c4aaa7acae1c90ace4f9236f06594ab4d6cee6",
+      "title": "FUJIFILM X-H2S | Appareils photo | FUJIFILM X Series & GFX - France"
+    },
+    {
+      "id": "TECH-CAMERA-HYBRIDE-APS-C-VALUE",
+      "url": "https://fujifilm-x.com/fr-fr/products/cameras/x-s20/",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "a2c242b616106e44d2d6a4d1382b2f1d482239291eaaca938b160f4bb60a2c24",
+      "newHash": "6be7818368d8879227bf24374c72a2a079a32a4f0167e563d885e4bf9ffdccc3",
+      "title": "FUJIFILM X-S20 | Appareils photo | FUJIFILM X Series & GFX - France"
+    },
+    {
+      "id": "TECH-CAMERA-COMPACT-EXPERT-BEST",
+      "url": "https://leica-camera.com/fr-FR/photographie/appareils-photo/q/q3-43-noir",
+      "detectedAt": "2026-12-19T10:10:33Z",
+      "oldHash": "a4d74ee3f912c001a6d6eb13532d58216af2f94602f956b3205c771d0210586e",
+      "newHash": "ba782fbeb454906d1e0b6c53db30ecd87de09f3641b76652a64bdebe94dc0a1e",
+      "title": "Leica Q3 43mm | Leica Camera FR"
+    },
+    {
+      "id": "TECH-CAMERA-COMPACT-EXPERT-VALUE",
+      "url": "https://fujifilm-x.com/fr-fr/products/cameras/x100vi/",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "114a34d692ec0b7fb79111b2f0abb884a88cacc0e8e7378301d8047b11d5a39c",
+      "newHash": "1f303488f47bab40415ba0c1bc3d3391c04a1d1f1196ee202bb00e90f7135389",
+      "title": "FUJIFILM X100VI | Appareils photo | FUJIFILM X Series & GFX - France"
+    },
+    {
+      "id": "TECH-CAMERA-ACTION-CAM-VALUE",
+      "url": "https://www.dji.com/fr/osmo-action-5-pro",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "7694be25041c9d845e05da05bdea5778eb7d96c4e5ded55cf5f473c4ba2f1686",
+      "newHash": "f1de99b5306c4d1a1d0aec03f290d9be53f25a325ef3c2fff47d524755b0f689",
+      "title": "Osmo Action 5 Pro - Be All In - DJI United States"
+    },
+    {
+      "id": "TECH-CAMERA-CAMERA-360-BEST",
+      "url": "https://www.dji.com/fr/360",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "64b93c6b1b5b9a30ec5772ed7f310100354c487e8482d50de4b854c7069c1780",
+      "newHash": "f9b77ca90fbe33ad4841813b32efcdb6a62d3cf1855ca735bcd233298f26a89a",
+      "title": "Osmo 360 - All in One - DJI United States"
+    },
+    {
+      "id": "TECH-CAMERA-CAMERA-360-VALUE",
+      "url": "https://www.insta360.com/fr/",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "c1f4efea9de93ab8652a36829de3e3ede2cb8d03f7d39ee0301ee0a396c7ba44",
+      "newHash": "686bbb085cb69e79c2aa71fc77c55e00116e2e0c266581875f78e6dbb36707e8",
+      "title": "Insta360 Camera 360 - Insta360, le leader des caméras 360"
+    },
+    {
+      "id": "TECH-CAMERA-DRONE-CAMERA-ULTIME-BEST",
+      "url": "https://www.dji.com/fr",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "9ea320685333fc4930c11d5e4c6837a6d9539b8f924f0fe0417063ade68dbe64",
+      "newHash": "6b8269cec7b62443dd1515b54b27456efc7ce658048828e7ef6960bbb47d57da",
+      "title": "DJI - Official Website"
+    },
+    {
+      "id": "TECH-CAMERA-DRONE-LEGER-VALUE",
+      "url": "https://www.dji.com/fr/mini-4-pro",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "e0e1b5c4c1c27d52d8c9de61a6f18c40ccddc4c74bd180b2ef5a172b2af086f9",
+      "newHash": "f41daf0e753e73ed371058e7e59e9a2d7e17a6775724fa5aca3ddb2ce9ee8676",
+      "title": "DJI Mini 4 Pro - Mini to the Max - DJI United States"
+    },
+    {
+      "id": "TECH-CAMERA-GIMBAL-SMARTPHONE-BEST",
+      "url": "https://www.dji.com/fr/osmo-mobile-7-series",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "b0300299e456e032260a7cac61db97431a74f1610281065bd0bb553b7e825c28",
+      "newHash": "6fbcd8df159a140633a22006e85ccafa5ba381cb11e737d8dd26b3dd75aea1ae",
+      "title": "Osmo Mobile 7 Series - Focus On Every Move - DJI United States"
+    },
+    {
+      "id": "TECH-CAMERA-WEBCAM-BEST",
+      "url": "https://www.elgato.com/fr/fr/p/facecam-pro",
+      "detectedAt": "2026-12-19T10:10:34Z",
+      "oldHash": "8d30aa7b5c6ef0311a3cad3b033600c811316eac9514281461f45b0e9fa37a03",
+      "newHash": "0a2e3ec0b81d696d1b0c233e362007ce4833dcef9158c265f50254aa20a801c0",
+      "title": "Facecam Pro | Elgato"
+    },
+    {
+      "id": "TECH-CAMERA-WEBCAM-VALUE",
+      "url": "https://www.logitech.com/fr-fr/products/webcams/mx-brio-4k-webcam.html",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "f81a2bca0600ac8a786882a47fd0c4707857855abd32a7f15f2b4130b559b413",
+      "newHash": "f9687a3b725e6431a37bd8e49306f1f57d230bfdcd0da89e32d7325bd56f7361",
+      "title": "Acheter la webcam MX Brio UHD 4K | Logitech"
+    },
+    {
+      "id": "TECH-CAMERA-ECLAIRAGE-CREATEUR-BEST",
+      "url": "https://www.aputure.com/products/ls-600x-pro",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "420d9b9fad824b5a79c93e1f8505b1a9c99178847366dcbcb4ae4f103a97dbfc",
+      "newHash": "8e1731cd7866ac008345661de4ed2ad252a2d96fec7b0c3b49311b1d19904439",
+      "title": "LS 600x Pro | Aputure"
+    },
+    {
+      "id": "TECH-CAMERA-ECLAIRAGE-CREATEUR-VALUE",
+      "url": "https://amarancreators.com/products/amaran-200x-s",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "d040c3e2295f2de140d30c162984aa119bc7fc7ab6eeb9080f2ddf7cde3933fa",
+      "newHash": "7e447e09d8b3deadc801275486551153ead18e2d34a014871c6133f0164e2f8f",
+      "title": "amaran 200x S | amaran"
+    },
+    {
+      "id": "TECH-NETWORK-ROUTEUR-WI-FI-7-VALUE",
+      "url": "https://www.asus.com/fr/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be86u/",
+      "detectedAt": "2026-12-19T10:10:37Z",
+      "oldHash": "745bf7b957dcebb2f90828a632e9aa23e538a5c6b314b520a76f1f006323eee2",
+      "newHash": "d76656903284c3a358e9600341f9e8c6a2d7e3967eb48deb3b7100806d671574",
+      "title": "RT-BE86U｜｜ASUS France"
+    },
+    {
+      "id": "TECH-NETWORK-MESH-WI-FI-7-VALUE",
+      "url": "https://www.tp-link.com/fr/whole-home-mesh/deco-7-series/",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "8b1bf5c1e74262b9ce5d304da0c6095bb3a934c233fa7e7cace430cf89fa4762",
+      "newHash": "5421424e7cc3ef8e8587512f320d65631da609ce6f704c4ca99bca54e8b1bd72",
+      "title": "Deco 7 Series | Système WiFi Mesh 7 pour toute la maison | TP-Link"
+    },
+    {
+      "id": "TECH-NETWORK-RESEAU-PROSUMER-BEST",
+      "url": "https://eu.store.ui.com/eu/en/category/all-unifi-cloud-gateways/products/udm-pro-max",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "2e16dc62e8b56b7ffdfa87c27991cf97579d7e32ad8fcfa002d14c212223933c",
+      "newHash": "39156bc4c2c5c816ac56801c2cebf84c64606a1ab4887eae2fed88b7f45af382",
+      "title": "Dream Machine Pro Max - Ubiquiti Store Europe"
+    },
+    {
+      "id": "TECH-NETWORK-RESEAU-PROSUMER-VALUE",
+      "url": "https://eu.store.ui.com/eu/en/category/cloud-gateways-compact/products/ucg-ultra",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "af769a4e4d5d56d357ce0c8738aa460e53098574467e567fda9c641e1e8aa105",
+      "newHash": "dfaf10e1b3301da9ccc54df4acd96c1e1b2f37fe24544018788f38c10e7f3886",
+      "title": "Cloud Gateway Ultra - Ubiquiti Store Europe"
+    },
+    {
+      "id": "TECH-NETWORK-POINT-D-ACCES-WI-FI-BEST",
+      "url": "https://eu.store.ui.com/eu/en/category/all-wifi/products/u7-pro-max",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "e2688567d3723f193509a7dac218ceb7ea48234880c439958c55f0f6c41d6cc8",
+      "newHash": "d92a3d49b06cd9cf67060e4045192031325af2429ba36884cae97011264a6fcf",
+      "title": "Access Point U7 Pro Max - Ubiquiti Store Europe"
+    },
+    {
+      "id": "TECH-NETWORK-POINT-D-ACCES-WI-FI-VALUE",
+      "url": "https://www.tp-link.com/fr/business-networking/omada-wifi-ceiling-mount/eap773/",
+      "detectedAt": "2026-12-19T10:10:35Z",
+      "oldHash": "01f6d288bb0e6039a2c27e6baf097fb29004abae102e00d6a8ecf4c1a10dff5f",
+      "newHash": "9badad643f43079030c7fdb64cb8a966ddabaa708fade757841586b9f8e7986c",
+      "title": "EAP773 | Point d'accès WiFi 7 BE9300 Tri-Bande plafonnier | TP-Link France"
+    },
+    {
+      "id": "TECH-NETWORK-SWITCH-10-GBE-BEST",
+      "url": "https://eu.store.ui.com/eu/en/category/all-switching/products/usw-pro-max-16-poe",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "f854d81f831a1621b7b18fe366235fd6aadbec0499dc3b1170effb4ef87ffab9",
+      "newHash": "168963d88984c8d1eda3d3be6d70e8893aa917f7b99cd3ee2aa8dc3351781797",
+      "title": "Switch Pro Max 16 PoE - Ubiquiti Store Europe"
+    },
+    {
+      "id": "TECH-NETWORK-SWITCH-10-GBE-VALUE",
+      "url": "https://www.qnap.com/fr-fr/product/qsw-2104-2t",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "2fb4f4ad6ea05be7e85c15a587628475e456cdc8a3e569d57d523abbc730da83",
+      "newHash": "cda744fb95730d9de9a55172f69858c3769745aa647d7e5bbd173a33c8f6b558",
+      "title": "QSW-2104-2T | Un switch plug and play doté de la connectivité 10GbE et 2,5GbE, adapté aux TPE et aux professionnels | QNAP"
+    },
+    {
+      "id": "TECH-NETWORK-NAS-2-BAIES-VALUE",
+      "url": "https://www.qnap.com/fr-fr/qutube/video/3hqYyHM7keA",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "8090377591e62d993ce05b466967fbd2be994b6b269929fd0aa2ed31aab5c24d",
+      "newHash": "c9c3adc13f9ad3a71bf1ea6b72454a90f7ace86e3344c642ab5f11656a4906c2",
+      "title": "🔥Latest QNAP 2-Bay NAS | TS-233 Product Overview and PLEX Test | QNAP"
+    },
+    {
+      "id": "TECH-NETWORK-NAS-4-BAIES-VALUE",
+      "url": "https://www.qnap.com/fr-fr/product/ts-464",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "3766e50ee68a843c5ba96265ed4418d6a83ff882d6a62a45f27285d1314c1168",
+      "newHash": "d57cc129caac8c610cb0260cd8f71f3769bfca45e331bb158329342c2232918d",
+      "title": "TS-464 | Dites au revoir au NAS 1 Giga et bonjour au NAS 2,5GbE. | QNAP"
+    },
+    {
+      "id": "TECH-NETWORK-NAS-HAUT-DE-GAMME-VALUE",
+      "url": "https://www.qnap.com/fr-fr/product/tvs-h674",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "fe814c8a8bb2c1fd220122e218bb8b588584cd7598332f328fc4bc5f4388f0ff",
+      "newHash": "8a5ee6374fd7c43588b04877711926c9f6a88f8aea170663d86897038bf85c7e",
+      "title": "TVS-h674 | Stockage sous ZFS hautement fiable avec l’extensibilité PCIe Gen 4 pour la connectivité 10/25GbE, cache SSD M.2 NVMe et processeurs multi-thread pour les applications de virtualisation | QNAP"
+    },
+    {
+      "id": "TECH-NETWORK-SSD-EXTERNE-VALUE",
+      "url": "https://www.crucial.fr/ssd/x9-pro/ct2000x9prossd9",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "b8db4d82d4bbd95de82221628a3bdc2f6a31a0af41a48efb0c9c1e676fbc6d2a",
+      "newHash": "620de391f483ad8d775789e6e6afe6571dbdd830b61843a577321289b0f56319",
+      "title": "Request Rejected"
+    },
+    {
+      "id": "TECH-NETWORK-SSD-EXTERNE-THUNDERBOLT-BEST",
+      "url": "https://www.owc.com/solutions/envoy-ultra",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "23d2bcf04f7c465e05ca63c9d36a75c2a168c0ffff7577fc1b931b2846b56509",
+      "newHash": "d7c0e2ba4152a03c758d5093842b69ca3aa2842d5aa4122a04863f12b8558433",
+      "title": ""
+    },
+    {
+      "id": "TECH-NETWORK-SSD-EXTERNE-THUNDERBOLT-VALUE",
+      "url": "https://www.westerndigital.com/fr-fr/products/portable-drives/sandisk-professional-pro-g40-ssd",
+      "detectedAt": "2026-12-19T10:10:41Z",
+      "oldHash": "874cedcf93adda7724dc8c9ea98dcb8960608a7ca312fb548335c2a3d7951760",
+      "newHash": "c2060b3e5111b1366528380d76b225f5b09f1615fc27e4e02a42912da1bb59ad",
+      "title": ""
+    },
+    {
+      "id": "TECH-NETWORK-CLE-USB-VALUE",
+      "url": "https://www.samsung.com/fr/memory-storage/usb-flash-drive/",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "3778eef29063684868a1a1b554e768795c0dffb94907d33910ea4ccd5ebd2cab",
+      "newHash": "4efa5b460b1ffd0da09b439823ba05a746c90e6b7b7411a6464244ded569ce31",
+      "title": "Clé USB et USB-C | Pour téléphone | Samsung France"
+    },
+    {
+      "id": "TECH-NETWORK-CARTE-MEMOIRE-SD-VALUE",
+      "url": "https://www.westerndigital.com/fr-fr/products/memory-cards/sandisk-extreme-pro-uhs-ii-sd",
+      "detectedAt": "2026-12-19T10:10:42Z",
+      "oldHash": "38502de61e28a685a193f6b97559b460b557d5177397a5c32c6af744c486216f",
+      "newHash": "559714af1df14cc91bc4f1468a14552950f7470771d2657392dfc662f1677ce3",
+      "title": ""
+    },
+    {
+      "id": "TECH-NETWORK-SAUVEGARDE-CLOUD-PERSONNELLE-BEST",
+      "url": "https://c2.synology.com/fr-fr/storage/overview",
+      "detectedAt": "2026-12-19T10:10:39Z",
+      "oldHash": "9ff9b7bb27d42183d2bbecced1f30bbd4731cd7c7d6c12f0c37560619f5d8e7d",
+      "newHash": "4ac892d654565bd6673b9cceb2e12f4cfeca88f9e88cbcaffce7558e2366a389",
+      "title": "C2 Storage"
+    },
+    {
+      "id": "TECH-NETWORK-SAUVEGARDE-CLOUD-PERSONNELLE-VALUE",
+      "url": "https://www.backblaze.com/cloud-backup/personal",
+      "detectedAt": "2026-12-19T10:10:36Z",
+      "oldHash": "e98e43c7b2f0249d7c3be0b8c8d7d7d115d0e7a0a6d74efb1b74fa226843a7e7",
+      "newHash": "fa74c8f2488cca79f9d0d581be36f1f98f3b2459ff3b7afc4adb8f95122fae73",
+      "title": "Unlimited Cloud Backup for Mac & PC | Backblaze — $9/Month"
+    },
+    {
+      "id": "TECH-NETWORK-MODEM-5G-SECOURS-BEST",
+      "url": "https://www.netgear.com/fr/home/mobile-wifi/hotspots/",
+      "detectedAt": "2026-12-19T10:10:38Z",
+      "oldHash": "a356df9696cf440dc321ad9d30ff912e1cc981ae7cf6b5ae10340f1fdcd589cc",
+      "newHash": "5abba0e5103416208e4ce85907f4976c0682bc933705f974a9db48b014d370e5",
+      "title": "Routeurs mobiles : 5G, 4G LTE - Appareils WiFi portables - NETGEAR"
+    },
+    {
+      "id": "TECH-NETWORK-MODEM-5G-SECOURS-VALUE",
+      "url": "https://www.tp-link.com/fr/home-networking/deco/deco-x50-5g/",
+      "detectedAt": "2026-12-19T10:10:37Z",
+      "oldHash": "98ffaec56d3ed1e8929e686a5b0bb632c907c976c72b843c3ef6f2e9f81b3bf0",
+      "newHash": "da5f4fc9c000e106cfab5be3ff049fcb9397b12aee25618164ad4f9101df1cf6",
+      "title": "Deco X50-5G | Routeur 5G WiFi 6 AX3000 | TP-Link France"
+    },
+    {
+      "id": "TECH-NETWORK-VPN-ROUTEUR-BEST",
+      "url": "https://firewalla.com/products/firewalla-gold-pro",
+      "detectedAt": "2026-12-19T10:10:37Z",
+      "oldHash": "8f6145d0f93fe319a18bf6fca650a81ffe09013b7fc68eb703c47f30de9c4eaa",
+      "newHash": "fb33e6aa856a4cec7d291ee7fa5946b57b87c1ae2e47b881f072f24218153288",
+      "title": "Firewalla Gold Pro: (10 Gbps) Security Gateway | Next-Generation Firew | Firewalla"
+    },
+    {
+      "id": "TECH-NETWORK-VPN-ROUTEUR-VALUE",
+      "url": "https://www.gl-inet.com/products/gl-mt6000/",
+      "detectedAt": "2026-12-19T10:10:38Z",
+      "oldHash": "d94baf4676313cd86fb32191950c909eb1f82cecbb65733e72b03921e5a8a579",
+      "newHash": "03bc3bf9e9d71f3ab563a966c3363d91d25620aba7b3eb5ea1a8e232248aac58",
+      "title": "Flint 2 (GL-MT6000) | High-Performance VPN Router — GL.iNet"
+    },
+    {
+      "id": "TECH-HOME-ECLAIRAGE-CONNECTE-VALUE",
+      "url": "https://www.ikea.com/fr/fr/cat/maison-connectee-hs001/",
+      "detectedAt": "2026-12-19T10:10:38Z",
+      "oldHash": "f36765cee32c8b9e7d2c3baa4c25ab3c3995f07343f9e0f75a2450fc872c2377",
+      "newHash": "11387a01dab60c064f2e2408a2dae96d82596c63a02c235ee386fec74ed24d96",
+      "title": "Maison connectée - domotique et objet connecté - IKEA"
+    },
+    {
+      "id": "TECH-HOME-HUB-DOMOTIQUE-BEST",
+      "url": "https://www.home-assistant.io/green/",
+      "detectedAt": "2026-12-19T10:10:38Z",
+      "oldHash": "686eba0ddc2a0fd9d0b22c3a2f24bb1c3b7250af4bb118905d58d8f6ba0dbfc0",
+      "newHash": "2096b6d34df6e780da9c594745004a8d6067cd3ba1216eb8248694b38da5049d",
+      "title": "Home Assistant Green - Home Assistant"
+    },
+    {
+      "id": "TECH-HOME-SERRURE-CONNECTEE-BEST",
+      "url": "https://nuki.io/fr-fr/produits/smart-lock-ultra",
+      "detectedAt": "2026-12-19T10:10:40Z",
+      "oldHash": "cde9be530efd313e8f39ff5b7f32297d248dbef89f61793f4a4b6b2e08e7f83d",
+      "newHash": "83d5aa979e6182025c46481099bc24a62b1c3daef99c59b1c939928f929aea3b",
+      "title": "Nuki | Smart Lock Ultra | Smart Locks en ligne | Nuki The Smart Lock"
+    },
+    {
+      "id": "TECH-HOME-SONNETTE-VIDEO-BEST",
+      "url": "https://ring.com/fr/fr/products/battery-doorbell-pro-2nd-gen",
+      "detectedAt": "2026-12-19T10:10:40Z",
+      "oldHash": "e28e91c69cfc9d1afecb7b20ac62eb1312f6b47565a217040d5d193250730192",
+      "newHash": "aa37809f2682a5cbad1e3c4353c6685d569835f7ddcd9cacbf7e6b5b0dd229d8",
+      "title": "Ring Battery Video Doorbell Pro (2e gén.) | Sonnette vidéo | Ring | Ring"
+    },
+    {
+      "id": "TECH-HOME-CAMERA-EXTERIEURE-BEST",
+      "url": "https://www.eufy.com/eu-fr",
+      "detectedAt": "2026-12-19T10:10:40Z",
+      "oldHash": "ee767130a683b4b16c88746c8267a394351e890ea6e9fa0232e33c6a81e8b0a4",
+      "newHash": "ddcf33e80769b43ef5353d12eef266d72c3b083e95ecccea01c98b8842b33fb8",
+      "title": "eufy | Construit avec soin - eufy France"
+    },
+    {
+      "id": "TECH-HOME-CAMERA-EXTERIEURE-VALUE",
+      "url": "https://www.tapo.com/fr/product/smart-camera/tapo-c425/",
+      "detectedAt": "2026-12-19T10:10:40Z",
+      "oldHash": "b1979c391db8336336c71025fe9f042363accfef1d4b2e7119834787442fec33",
+      "newHash": "e3ee9a042812e42ad003d374ac25fff9b48d8eb1a96a359fc0e6bff61d0ae558",
+      "title": "Tapo C425 | Caméra de surveillance connectée intérieure/extérieure sans fil 2K+ QHD 4MP (base magnétique incluse) | Tapo"
+    },
+    {
+      "id": "TECH-HOME-CAMERA-POE-BEST",
+      "url": "https://eu.store.ui.com/eu/en/category/cameras-bullet/products/uvc-ai-pro",
+      "detectedAt": "2026-12-19T10:10:41Z",
+      "oldHash": "597e1a754ffd454904b5a4edc066684cb64d77a1a5dbcd90db9064f099530bd3",
+      "newHash": "e5db0afb88903f4c7576ac0da54d8345a444a0cff221fd9d857e6aa7c0a4c31c",
+      "title": "Camera AI Pro - Ubiquiti Store Europe"
+    },
+    {
+      "id": "TECH-HOME-CAMERA-POE-VALUE",
+      "url": "https://reolink.com/fr/product/rlc-810a/",
+      "detectedAt": "2026-12-19T10:10:42Z",
+      "oldHash": "b3af067ec592e3cebeb6be4ef2096ba39c6fbdc0cfe3266e98d67a96376ee8e9",
+      "newHash": "63734aad35be87cda17b97665c2a89cb702754453b09dee0cddc24bcec941340",
+      "title": "[Officiel] Reolink RLC-810A | Caméra de sécurité PoE 4K avec détection intelligente"
+    },
+    {
+      "id": "TECH-HOME-ALARME-CONNECTEE-BEST",
+      "url": "https://ajax.systems/fr/",
+      "detectedAt": "2026-12-19T10:10:41Z",
+      "oldHash": "53fd5fa2326a1664bd4027840cff8ec418a5c9d11a15ba1aad91f4c0a380d00e",
+      "newHash": "807d3e8b77b71d553f73f17fb8db487b685596a0a7d3ce3312fc83589564fc35",
+      "title": "Système de sécurité Ajax | Site officiel"
+    },
+    {
+      "id": "TECH-HOME-ROBOT-ASPIRATEUR-ULTIME-VALUE",
+      "url": "https://fr.roborock.com/pages/robot-vacuum-cleaner",
+      "detectedAt": "2026-12-19T10:10:42Z",
+      "oldHash": "9c9b9a23642d4b8067170951402692a605460be078ac7cdeb9236f705f2d2b62",
+      "newHash": "f8669495d5febdbfd876e1906f6764e9312d5706852350c5e08170ddceeb022b",
+      "title": "Robots Aspirateurs | Roborock FR Official Store"
+    },
+    {
+      "id": "TECH-HOME-THERMOSTAT-CONNECTE-BEST",
+      "url": "https://www.tado.com/fr-fr",
+      "detectedAt": "2026-12-19T10:10:42Z",
+      "oldHash": "992f5fd59fa8b3ece3201d245c3caa6637faf4a74b2a5197bae6bfb57ee187f5",
+      "newHash": "803aa82e8bfe3ac9ce8561832289be0015f48671e5225a1fd4bfe5c3e4dea15f",
+      "title": "Économisez en pilotant votre chauffage via une appli | tado°"
+    },
+    {
+      "id": "TECH-HOME-DETECTEUR-FUMEE-CONNECTE-VALUE",
+      "url": "https://www.x-sense.com/collections/smart-smoke-alarms",
+      "detectedAt": "2026-12-19T10:10:42Z",
+      "oldHash": "5d3e0e5b442fa63245e24aa8eb442c0914f2c96b0a692ddcea90c474f111ae80",
+      "newHash": "56aa0af30f42fd09c18ffc5af8f97bb06a16c920a9eda25871a132706796a038",
+      "title": "Smart Smoke Alarms for Home Safety | X-SENSE"
+    },
+    {
+      "id": "TECH-HOME-PRISE-CONNECTEE-BEST",
+      "url": "https://www.evehome.com/fr/eve-energy",
+      "detectedAt": "2026-12-19T10:10:43Z",
+      "oldHash": "4dd7d8f46afcc37a6983ae4d03f5b51428fe5adb612cabb96f9a5af4fb4adecf",
+      "newHash": "b38151075e8d0699a11b6a0a0c3d5d0943278d73972f778951bb720a62492d69",
+      "title": "Eve Energy | evehome.com"
+    },
+    {
+      "id": "TECH-HOME-PRISE-CONNECTEE-VALUE",
+      "url": "https://www.tapo.com/fr/product/smart-plug/tapo-p110m/",
+      "detectedAt": "2026-12-19T10:10:42Z",
+      "oldHash": "e6f27b3f4a4b5225ed6719ae9876021b4153ef2ebb3ef4513a67f8b472af5c1f",
+      "newHash": "57e33cbc7d866ccbc8bc8c96e8a944df136db3952a94b28dfebf8a8f64a2bc6f",
+      "title": "Tapo P110M | Mini Prise Connectée WiFi avec suivi de conso - Compatible Matter | Tapo"
+    },
+    {
+      "id": "TECH-HOME-ECRAN-CONNECTE-VALUE",
+      "url": "https://store.google.com/fr/product/nest_hub_2nd_gen?hl=fr",
+      "detectedAt": "2026-12-19T10:10:43Z",
+      "oldHash": "e16abc6e8323a1f0535fcd58c1f872afc05b574dfa3e62ea3e5de370e0942f70",
+      "newHash": "5d2166b544b4d7609be5062c5a562e88e8a1c277b1c4d53f16f8844be9a5ee42",
+      "title": ""
+    },
+    {
+      "id": "TECH-HOME-INTERPHONE-PORTAIL-VALUE",
+      "url": "https://reolink.com/fr/product/reolink-video-doorbell-poe/",
+      "detectedAt": "2026-12-19T10:10:43Z",
+      "oldHash": "77f177ce96e3fb5abf7230488accf8e2e3444340d15d2560b5412f0e6ae2a48a",
+      "newHash": "3d6e767983c7a4b69ff8a051c7ff4b185bf7c65b0c1e239a6a0eb33dabfa27e3",
+      "title": "Reolink PoE Doorbell | Sonnette vidéo PoE 2K+ intelligente"
+    },
+    {
+      "id": "TECH-AUTO-B28BD93CACA9",
+      "url": "https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/",
+      "detectedAt": "2026-12-19T10:10:43Z",
+      "oldHash": "2e6cbdf872be2f8face8697eeb84d556d2dc5b54c645bb6f47ad60d5ed463e8f",
+      "newHash": "b853da5e56e2fd4927105656ddfdfad44ab0c62e7e909fa49cdad9fff2ce18d0",
+      "title": "Apple announces the next generation of HomePod mini - Apple"
+    },
+    {
+      "id": "TECH-AUTO-1EBC583E2CAF",
+      "url": "https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/",
+      "detectedAt": "2026-12-19T10:10:43Z",
+      "oldHash": "fda6b1436e37fdbe8abd2cd59b3f8efe3cb990d51923e27fe18fb08a4f8f64ba",
+      "newHash": "88c0e4396f9c9ab895fa89ae2621b6f1e11d85a0904c64414a67e1d97226c801",
+      "title": "Introducing Apple Home Collection, a new lineup of smart home accessories - Apple"
+    },
+    {
+      "id": "TECH-DESK-CLAVIER-MECANIQUE-BUREAU-VALUE",
+      "url": "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "a24f57f1799fa28906eccabaab7878c79587b12a921044dc5f9c373747702f08",
+      "newHash": "302d5d9f8fd843b5dd1f27cba5c7ca45e7938e57a011b61bf567132ea777235b",
+      "title": ""
+    },
+    {
+      "id": "TECH-DESK-CLAVIER-BUREAUTIQUE-BEST",
+      "url": "https://www.logitech.com/fr-fr/products/keyboards/mx-keys-s.html",
+      "detectedAt": "2026-12-19T10:10:43Z",
+      "oldHash": "8bfcf4e2bbdf5df4fb616dd9f4798a0518c134d25838c2328a74e840f6d43e01",
+      "newHash": "b9a873b079b0b51cccfe3290b4cddff7fed9630d54f3ea8b0011a5a2f2ba252c",
+      "title": "Acheter le clavier MX Keys S - Standard ou mini | Logitech"
+    },
+    {
+      "id": "TECH-DESK-CLAVIER-BUREAUTIQUE-VALUE",
+      "url": "https://www.logitech.com/fr-fr/products/keyboards.html",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "292ea1095f41a689a2b91d8742cf8156cdbfddc9d37d5bf43cf66ce815631589",
+      "newHash": "a391137c61804f55c88b76235a5b90c8342f3c59734a8d82fc92800b9d6a0994",
+      "title": "Claviers d'ordinateur - Sans fil, Bluetooth, mécaniques | Logitech"
+    },
+    {
+      "id": "TECH-DESK-SOURIS-BUREAUTIQUE-VALUE",
+      "url": "https://www.logitech.com/fr-fr/products/mice/lift-vertical-ergonomic-mouse.html",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "a8ebb5e683f8e7ec01fef6cf51bce08281348efd95953d38d3fdbae76a93d9ef",
+      "newHash": "3e7ab4934e04a469c13ec68a637573a6c50ae635fab098a6780397c5b21801cc",
+      "title": "Souris ergonomique verticale Lift | Logitech"
+    },
+    {
+      "id": "TECH-DESK-TRACKBALL-BEST",
+      "url": "https://www.logitech.com/fr-fr/products/mice.html",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "aae6cf1dc37adb1843e87f6e7c9977db069a5f9c4fc01fb68b4076e744666671",
+      "newHash": "e8a6695143111fc37a9ba03b7b06f5ed5655bff10db07c9e2aecbf208b7d9320",
+      "title": "Souris d'ordinateur - Souris sans fil, Bluetooth, filaire | Logitech"
+    },
+    {
+      "id": "TECH-DESK-DOCK-THUNDERBOLT-VALUE",
+      "url": "https://fr.ugreen.com/",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "7af239d73f35dd27fe75ddb1b4671f5944b00ea9d1666ee58dabc802b2d110e4",
+      "newHash": "b877986c84e30e0faf68864a743334298ed930d283b342551ab8ad72adbf7f65",
+      "title": "Chargeur, Hub USB, Station d'accueil et plus ! – UGREEN FR"
+    },
+    {
+      "id": "TECH-DESK-HUB-USB-C-BEST",
+      "url": "https://www.anker.com/eu-en/collections/hubs-and-docks",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "d367e49c3b2bd80d150211be4ccf03d50f2ee26fec23a2f36087fe653bef00e8",
+      "newHash": "15dcd282f1ae6c43ac890476a1bd7bcfd569dd2f8ee3312b7faac68dd6d0e5df",
+      "title": "Hubs and Docks - Anker EU"
+    },
+    {
+      "id": "TECH-DESK-CHARGEUR-USB-C-BEST",
+      "url": "https://www.anker.com/eu-en/collections/chargers",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "c4b86fb9f334131bdeeb895cd442c7a49942879c397103bb0311190dc32e2e13",
+      "newHash": "37a4b77ab8e8123a5702d22519cd267a6ac4810229f5c1bc55e06795c9872543",
+      "title": "Chargers - Anker EU"
+    },
+    {
+      "id": "TECH-DESK-BATTERIE-EXTERNE-BEST",
+      "url": "https://www.anker.com/eu-en/collections/power-banks",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "ada0db781b5da0a6f8bd76341a75cdd4f96b463ed1d759a05e713f42e5b48ba1",
+      "newHash": "00a846f6331214722efaff8cb17f1d5886153499ebe09286375a0961623efb25",
+      "title": "Power Banks - Anker EU"
+    },
+    {
+      "id": "TECH-DESK-CONTROLEUR-DE-RACCOURCIS-BEST",
+      "url": "https://www.elgato.com/fr/fr/s/explore-stream-deck",
+      "detectedAt": "2026-12-19T10:10:44Z",
+      "oldHash": "b3b113503d4333996cc40944321c5a7db016a4f5e0009c31fa0113d457e4e60f",
+      "newHash": "2dfe2502916f22da856921f70dd8d37350bebcc4df08e6c0c5dd0e5e244154b6",
+      "title": "Explorez Stream Deck | Elgato"
+    },
+    {
+      "id": "TECH-DESK-ONDULEUR-BUREAU-BEST",
+      "url": "https://www.apc.com/fr/fr/product-range/61915-smartups/",
+      "detectedAt": "2026-12-19T10:10:45Z",
+      "oldHash": "43042cc6ddb92bfeae859fb7e1b4507cda74d8f3a3e053bd788fc905b3d6078d",
+      "newHash": "6aaa3fb2f8414e15fdaeeabf411eec67d156d79faf2e39fa517bc7eea9c103c4",
+      "title": "Smart-UPS - Onduleur – Professionnels | Schneider Electric France"
+    },
+    {
+      "id": "TECH-DESK-ONDULEUR-BUREAU-VALUE",
+      "url": "https://www.cyberpower.com/eu/fr/product/sku/cp1500epfclcd",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "442e690d39e99e3bd33ba9140488a60666e68846d92d7a5df2681c09dc003505",
+      "newHash": "b2b4b38dc46a4840f7366af86bf1ca8eb54c3d3a6acd632b41ace3c703103dbb",
+      "title": "CyberPower | UPS Systems, PDUs, Inverters | Professional Power Solutions"
+    },
+    {
+      "id": "TECH-DESK-BUREAU-ASSIS-DEBOUT-VALUE",
+      "url": "https://www.flexispot.fr/bureau-assis-debout",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "38b2365e24a486577edc8e7824e17baacf25ca8ce8e448ac4d11ed28d5576b51",
+      "newHash": "60e9864bbdd4c54b5cacd51aed6d1f2b340e919f0dadb9fed027f898ed972f81",
+      "title": "Product details|FlexiSpot | FlexiSpot"
+    },
+    {
+      "id": "TECH-MAKERS-IMPRIMANTE-3D-ULTIME-BEST",
+      "url": "https://blog.bambulab.com/xcellence-made-simple-bambu-lab-presents-the-x2d/",
+      "detectedAt": "2026-12-19T10:10:45Z",
+      "oldHash": "437de8e4d2af0f05c302945e6e0636b62d765057d2a9bbc3f9a080af15c2c696",
+      "newHash": "5e6ea463f1cf9abe5eec29341d6e234e6b57d71279bb674aa140b2cd55a36642",
+      "title": "Xcellence made simple - Bambu Lab presents the X2D"
+    },
+    {
+      "id": "TECH-MAKERS-IMPRIMANTE-3D-ULTIME-VALUE",
+      "url": "https://bambulab.com/en/h2d",
+      "detectedAt": "2026-12-19T10:10:45Z",
+      "oldHash": "37ad82a23356ea467ce6a010d0e7657653eff3d1ba3f62d3e5fd42fd8f10388b",
+      "newHash": "04c5b34c30393f26796df6420a381a779f371c94d12a80cd313fb8bc97c302c7",
+      "title": "Bambu Lab H2D|3D Printer|Laser Engrave Cut|Plotting All-in-one | Bambu Lab"
+    },
+    {
+      "id": "TECH-MAKERS-IMPRIMANTE-3D-Q-P-VALUE",
+      "url": "https://bambulab.com/en/p1",
+      "detectedAt": "2026-12-19T10:10:45Z",
+      "oldHash": "ec036b04f157cb8900cb136302c59eeebae755430837794aa98d1bb5a7f6c3ad",
+      "newHash": "84fcb5f38ceae82b36f95d1aba65c574aa4456a8f5729eaf0fa1a361b8082f05",
+      "title": "Bambu Lab P1 Series | Reliable Out-of-the-Box Performance | Bambu Lab"
+    },
+    {
+      "id": "TECH-MAKERS-IMPRIMANTE-3D-DEBUTANT-BEST",
+      "url": "https://www.prusa3d.com/product/original-prusa-mini-semi-assembled-3d-printer-4/",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "0e6ddd99047d3a6efe6cd203a4186ae73c99140ec157d56bc07785f6b2e42948",
+      "newHash": "89c24b214bb9aae229d536d3876f0c3fff9ba18ed5b835ee58e1afd46a919188",
+      "title": "MINI/+ | Original Prusa 3D printers directly from Josef Prusa"
+    },
+    {
+      "id": "TECH-MAKERS-IMPRIMANTE-3D-DEBUTANT-VALUE",
+      "url": "https://bambulab.com/en/a1-mini",
+      "detectedAt": "2026-12-19T10:10:45Z",
+      "oldHash": "3c86fe734c067149cc81d0d15cd5e610383640cc39f3f92719d2cdef52f927ea",
+      "newHash": "f560c2cb3821128bca39c421ed05d0d5b38f4dc5a21ee6950ce2ed0ab760c2dc",
+      "title": "Bambu Lab A1 mini | Desktop 3D Printer | A1 series | Bambu Lab"
+    },
+    {
+      "id": "TECH-MAKERS-DECOUPE-LASER-VALUE",
+      "url": "https://fr.xtool.com/products/xtool-s1-laser-cutter",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "136183d6099ea3f8f85831cecb0d97f26b90096daa1a1c5b98eb63a3da140ff9",
+      "newHash": "425a321921bb2783b596f75f57d4338785be17d8ecca7c172a61b95471cad3cd",
+      "title": "xTool France | Machines de Gravure, Découpe, Soudure & DTF"
+    },
+    {
+      "id": "TECH-MAKERS-CNC-DE-BUREAU-BEST",
+      "url": "https://shop.carbide3d.com/products/shapeoko5",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "794353edb8ac2512a7ba985187a715c067663fd8fab1ce26c33c5796728e3dd9",
+      "newHash": "3fc47c595445d3b05c35ce2d9faacce3c49ee41c461670c6024d54ba48330f44",
+      "title": "Shapeoko 5.1 Pro CNC Router - Carbide 3D"
+    },
+    {
+      "id": "TECH-MAKERS-CNC-DE-BUREAU-VALUE",
+      "url": "https://www.sainsmart.com/collections/genmitsu-cnc",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "3cb6dd0c744be319ffd1890c1ad5799ee1b9c53438a83d19f23788d86e04aec8",
+      "newHash": "1ffd417335128e65fd4858036f529477fd0f58a15319993281f589ffd5014625",
+      "title": "Genmitsu CNC & Engraving – SainSmart.com"
+    },
+    {
+      "id": "TECH-MAKERS-STATION-DE-SOUDAGE-BEST",
+      "url": "https://www.jbctools.com/cd-2bqf-compact-soldering-station-product-1586.html",
+      "detectedAt": "2026-12-19T10:10:47Z",
+      "oldHash": "b96933fc6e91cc912f79cbad7392b52e97dadb23c7ca472bbc9dfc71b29e2a68",
+      "newHash": "a9a8a244c429f57f1348c038461c99f4188fbf614fbea1908d62d9592672a760",
+      "title": "CAE CONTROL UNIT - CAE with Tip Claening System"
+    },
+    {
+      "id": "TECH-MAKERS-STATION-DE-SOUDAGE-VALUE",
+      "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "745a114c4d7bbe8b17691372208667b082e27b4722edfd9dd0eb228ea55fa5d7",
+      "newHash": "252bbd7e684bf5d5d55c422c028e1f1bf7e72c8e446da2132661e27fd32ef216",
+      "title": "PINECIL – Smart Mini Portable Soldering Iron (Version 2) - PINE STORE"
+    },
+    {
+      "id": "TECH-MAKERS-OSCILLOSCOPE-VALUE",
+      "url": "https://www.rigolna.com/products/digital-oscilloscopes/dho800/",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "695db4d70a733842c72fd796db1257f86630cc60fe89465c41f3b287288ef3f0",
+      "newHash": "29744c346d6da42339fbcbccfc99fa22b7d708c9127d0be9b674dae62b4e7177",
+      "title": ""
+    },
+    {
+      "id": "TECH-MAKERS-MULTIMETRE-BEST",
+      "url": "https://www.fluke.com/fr-fr/produit/test-electrique/multimetres-numeriques/fluke-87v",
+      "detectedAt": "2026-12-19T10:10:46Z",
+      "oldHash": "ea4464c531736d82d88f49c5334328a007b56ca0b81935facfb4281372e8b4de",
+      "newHash": "9255a748c29d1aaa363297c4028c6a6f753b2fa03f7b745510c3fdd652413591",
+      "title": "Multimètre industriel Fluke 87V | Fluke"
+    },
+    {
+      "id": "TECH-MAKERS-MULTIMETRE-VALUE",
+      "url": "https://brymen.eu/shop/bm235/",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "b5dabd969aa01b47d90e37b8fd1a7a30b390be04bd1caf3b1f94a30ea0107e58",
+      "newHash": "6755f962dd279f9b46a983beb0a4b7d9869cac51c5c83aa469665bafc153797d",
+      "title": "Brymen BM235 | True RMS Multimeter for Electricians"
+    },
+    {
+      "id": "TECH-MAKERS-STATION-ELECTRIQUE-PORTABLE-VALUE",
+      "url": "https://www.ecoflow.com/fr/x-stream",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "d90edf7ef444e2535ddf139abc10791fb9922437c04714c07a184ea914cecffd",
+      "newHash": "82fb2d4575118c75b47101bcc38807ba80d894a0b75e5a268ba1ce3bfbe6979c",
+      "title": "x-stream | EcoFlow FR"
+    },
+    {
+      "id": "TECH-MAKERS-STATION-ELECTRIQUE-COMPACTE-BEST",
+      "url": "https://fr.bluettipower.eu/pages/elite-200-v2-station-electrique-portable",
+      "detectedAt": "2026-12-19T10:10:47Z",
+      "oldHash": "5c9226b13a19ccc59726f2e2b0ee059a83cfe4282d6b4edc20580a1f794884fb",
+      "newHash": "92dc01233e3776cbd4e216880d065e7c7ab1243562415062d0c535666a1fa1b9",
+      "title": "BLUETTI Elite 200 V2 Station électrique portable - L'énergie ultime pour le hors-réseau, le camping et la sauvegarde de la maison - BLUETTI FR"
+    },
+    {
+      "id": "TECH-MAKERS-STATION-ELECTRIQUE-COMPACTE-VALUE",
+      "url": "https://fr.bluettipower.eu/products/elite-30-v2-station-electrique-portable",
+      "detectedAt": "2026-12-19T10:10:47Z",
+      "oldHash": "306b747021b60898a9b36ffbbb15e7658ee5dc923f31b4a639e2a9e01c1d4763",
+      "newHash": "9610a6ccfcbfbabafdbfa3c76c3d2c39a155eb2c09abb8b69adee58160a1d837",
+      "title": "BLUETTI Elite 30 V2 Station électrique portable - BLUETTI FR"
+    },
+    {
+      "id": "TECH-MAKERS-DOMOTIQUE-ENERGIE-BEST",
+      "url": "https://www.shelly.com/products/shelly-pro-3em",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "5f93cd9724edfad78e93f93c05dabbca9e684d62516ff051b9dff9c2e6b51644",
+      "newHash": "b29244dc60cb37b1b8219118570bc43f3f670f0bc51dbe318e1c88e740ae83a3",
+      "title": "Shelly Smart Home Devices | Shelly Europe"
+    },
+    {
+      "id": "TECH-MAKERS-DOMOTIQUE-ENERGIE-VALUE",
+      "url": "https://www.ecojoko.com/",
+      "detectedAt": "2026-12-19T10:10:47Z",
+      "oldHash": "498ccca74746469f74a12289a7b8d2f3ece24c85200945f696797b8320939af2",
+      "newHash": "3c596844d434104a08f3a2f44974a7ad30edf36927e620a09d765b2ce9c668be",
+      "title": "Ecojoko - mesurez et optimisez votre consommation d'électricité"
+    },
+    {
+      "id": "TECH-MAKERS-ORDINATEUR-MONOCARTE-BEST",
+      "url": "https://developer.nvidia.com/embedded/jetson-agx-orin-developer-kit",
+      "detectedAt": "2026-12-19T10:10:47Z",
+      "oldHash": "c48cf3883b5d4f5514a16443a52abdbe0c7cab24ef4a8f93fa643bb32b866b2c",
+      "newHash": "02ff034202e7b1d71f241697b8a09fa53b19ed0cf6debe380f2fc41d0dae3b2c",
+      "title": "Jetson AGX Orin for Next-Gen Robotics | NVIDIA"
+    },
+    {
+      "id": "TECH-MAKERS-KIT-ROBOTIQUE-BEST",
+      "url": "https://education.lego.com/fr-fr/products/lego-education-spike-prime-set/45678/",
+      "detectedAt": "2026-12-19T10:10:47Z",
+      "oldHash": "868fa215c96a89f71f8ab10fb84006403912be806061afbeb8401788c69a0288",
+      "newHash": "9ec8f6d1523b99a45df0da54b70be65c2bd8ef17c6a2e93e7ec6892ac46a2f8c",
+      "title": "SPIKE™ Prime – STEAM Set - Grades 6 - 8 | LEGO® Education"
+    },
+    {
+      "id": "TECH-AUTO-10535B70F6FA",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/reinventing-organic-redox-flow-batteries-with-microsoft-discovery/4552343",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "7add3b70ea3c1a748d6a8bf89652c3bd68ccf55a5bd2648cd9a24fd28e8d31fd",
+      "newHash": "5005da3beb6b538b71b6afc0a20dba88607d631d2d345061aefada2e1e8ea7aa",
+      "title": "Reinventing Organic Redox Flow Batteries with Microsoft Discovery | Microsoft Community Hub"
+    },
+    {
+      "id": "TECH-MOBILITY-TROTTINETTE-URBAINE-VALUE",
+      "url": "https://www.mi.com/fr/electric-scooter/",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "0b4063a528a6dc89bbb8223aa191f75ca0e49a3add99441ea07dc6a85d35bdc0",
+      "newHash": "9fe1ae752b9a1cb93d0b1160884cd443a5f54ae3b1cd5c046b1e4a5f0b14d65f",
+      "title": "404 - Mi France"
+    },
+    {
+      "id": "TECH-MOBILITY-VELO-ELECTRIQUE-URBAIN-BEST",
+      "url": "https://moustachebikes.com/fr/velos-electriques/lundi-27/",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "fdb92f3a956e48f2d52c2bdc16fa83e22e44b962e06c07cbaec84f6dcddc8879",
+      "newHash": "b04afb856d072d116e38fea93e7aa92bbbeb2645071b4b8f88a30c99641371d5",
+      "title": "Lundi 27 - Moustache Bikes"
+    },
+    {
+      "id": "TECH-MOBILITY-GPS-VELO-BEST",
+      "url": "https://www.garmin.com/fr-FR/p/1196129/",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "74f439f2eaeac409477184c5f562941a3a9bcbf20fcaffee7baeb86d99a1bd29",
+      "newHash": "40d11190ba10004b9a688ceb8a87ac6424ee58201a776254c2b10a924569bf77",
+      "title": "Garmin Edge® 1050 | Compteur de vélo haut de gamme"
+    },
+    {
+      "id": "TECH-MOBILITY-GPS-VELO-VALUE",
+      "url": "https://www.garmin.com/fr-FR/p/798938/",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "3bcb041e315b52010d4a6c2a292e5d6c46dc81c5ec51fcc47f69ebc5c2c5cf6e",
+      "newHash": "07a75032546dfac38ed3aad746c6dee7897938f61a9afb4369fec2bef5080b7a",
+      "title": "Garmin Edge® 540 | Ordinateur de vélo | Cyclisme"
+    },
+    {
+      "id": "TECH-MOBILITY-GPS-MOTO-BEST",
+      "url": "https://www.garmin.com/fr-FR/p/867974/",
+      "detectedAt": "2026-12-19T10:10:48Z",
+      "oldHash": "1f68dd816ba5bc3bbca0551acef75d95c41ecbe7ca01737674aef0177991f4c2",
+      "newHash": "3fd5322c56527222f0c4c68dc537260f614b81d456a37be4cbffbd7ae1cd001c",
+      "title": "Garmin zūmo® XT2 | GPS pour moto"
+    },
+    {
+      "id": "TECH-MOBILITY-TRACEUR-D-OBJET-VALUE",
+      "url": "https://www.samsung.com/fr/mobile-accessories/galaxy-smarttag2-black-ei-t5600bbegeu/",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "3dc8949409efb7707af9030031457e22fee471dbe3b3505a33f922e44df86da5",
+      "newHash": "38580a19792294cf6d72140bf5322ee891f517ef2cbf488961dc548b3e7d3076",
+      "title": "Tracker Bluetooth Galaxy SmartTag2 Anthracite | Samsung FR"
+    },
+    {
+      "id": "TECH-MOBILITY-COMPRESSEUR-PORTABLE-BEST",
+      "url": "https://www.bosch-diy.com/fr/fr/p/easypump-0603947000",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "f623fb4a08a03868acb944099202e9e3b54fd9a0d44f5d8c6917f777194898aa",
+      "newHash": "bfe831428411b4071f8f3cb4dfb393b2956d50002af39056fdaf5f2a0278f1fa",
+      "title": "EasyPump Pompe à air comprimé sans fil | Bosch DIY"
+    },
+    {
+      "id": "TECH-MOBILITY-COMPRESSEUR-PORTABLE-VALUE",
+      "url": "https://www.mi.com/fr/product/xiaomi-portable-electric-air-compressor-2/",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "8b8383fb7071c49835b09e5e92c961050291de962da26f29c2ff139f1a3067ce",
+      "newHash": "61ed93dcbf99eed5a3fd8c2c7a797a8135d763a969d4df8beaf813753bf29306",
+      "title": "Xiaomi Portable Electric Air Compressor 2 | Xiaomi France | Toutes les spécifications et fonctionnalités"
+    },
+    {
+      "id": "TECH-MOBILITY-DEMARREUR-BATTERIE-BEST",
+      "url": "https://no.co/gbx155",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "1f9b7f852fd3a97ac70d5cc42344db0caa3d123c0d7ac8cfc04613a67880445b",
+      "newHash": "33a09724d0e92c9df7fe28562a31f2347810c995fff452ceb0503991e6ec1a80",
+      "title": "NOCO - 4250A Lithium Jump Starter - GBX155"
+    },
+    {
+      "id": "TECH-MOBILITY-DEMARREUR-BATTERIE-VALUE",
+      "url": "https://no.co/gb40",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "42c0a0705b1ead530c5ddba87b69d48d9804ffa58348a77c3619e62981be1eed",
+      "newHash": "0f392f37a57bbac618569dfb2d90b976a2bc402fb9b942f389bcc12d02b2628f",
+      "title": "NOCO - 1000A Lithium Jump Starter - GB40"
+    },
+    {
+      "id": "TECH-MOBILITY-SUPPORT-TELEPHONE-VOITURE-BEST",
+      "url": "https://www.peakdesign.com/eu/pages/mobile",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "8f104d5c2fe098566e8285f55412fc8ebed17e6c924bac602916e2bf3cbebfdc",
+      "newHash": "b0c626ed6e76221ac0114bef8d9b9b5a2972f4b18c8a98140d0a2822f7e58c13",
+      "title": "mobile | Peak Design Official Site"
+    },
+    {
+      "id": "SRC-AUTO-4A2D53C5B8EB",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico/",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "670b28fb27d6947899d4daa026a98395c4150c9335035eaad93051b1e09ff539",
+      "newHash": "db43e4f287c8daa6d1afadab1585ac42d70d355131989f7cfad0573a326dd899",
+      "title": "We’re exploring a potential data center in Lea County, New Mexico."
+    },
+    {
+      "id": "GUIDE-002",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "c193825a4ba5b132f7c6b84147d7671ed16939939e17b0f0b97202b5031c63f0",
+      "newHash": "90ac86dee201e8b6aaad6885b1b18815914c4271a1fcaf34c1118ce3519b1feb",
+      "title": "GeForce RTX 50 Series Graphics Cards | NVIDIA"
+    },
+    {
+      "id": "GUIDE-005",
+      "url": "https://rog.asus.com/fr/laptops/rog-zephyrus/rog-zephyrus-duo-2026/",
+      "detectedAt": "2026-12-19T10:10:51Z",
+      "oldHash": "c5e450803548f38945c3c8aa8571c6818eba63514ab48ab08a9b35d6d9559d3b",
+      "newHash": "60f2582a6d04110232ea54a08ab149a234007b90dd32073137f90b62e61f8532",
+      "title": "ROG Zephyrus Duo (2026) GX651 | ROG Zephyrus | Gaming Ordinateurs portables｜ROG - Republic of Gamers｜ROG France"
+    },
+    {
+      "id": "GUIDE-006",
+      "url": "https://www.apple.com/fr/iphone/",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "8c4bf6c36185d0a6920198afeeed08ec5a342a057a47500109cd7ff08882f58b",
+      "newHash": "781092283751d060c322b68effe37f4f532f515d3dfe7f9eb93c711fdeb55d81",
+      "title": "iPhone - Apple (FR)"
+    },
+    {
+      "id": "GUIDE-007",
+      "url": "https://store.google.com/fr/product/pixel_10a?hl=fr",
+      "detectedAt": "2026-12-19T10:10:49Z",
+      "oldHash": "a9f1375b557fb62e4ad4e796c9d169245cb70e2cdb65a8d9dd721d6c475500ad",
+      "newHash": "723cb166c4e1a309e3e19b5aa1f324d309aebb64e82b1cae90f585e6e550c838",
+      "title": ""
+    },
+    {
+      "id": "GUIDE-008",
+      "url": "https://www.apple.com/fr/ipad/",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "e3f49ed6881e159cee6089ceaa9259266c900419007a9736ac13ed110a637baa",
+      "newHash": "3de1fedb2a2e064c5c12b67d76b0246126a396896100379dbdb103cf5b93b824",
+      "title": "iPad - Apple (FR)"
+    },
+    {
+      "id": "GUIDE-010",
+      "url": "https://www.garmin.com/fr-FR/p/1703902/",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "413ce1e87f55ab2d0b147e936d0b37934c54585257d119aa6b3856c2dc6c4666",
+      "newHash": "c8a674b63aa3cdf3cbb452907c512346bd713d48957d51e4e7f6e6d6563aaa43",
+      "title": "Garmin fenix 8 Pro | Montre connectée multisports haut de gamme | 51 mm"
+    },
+    {
+      "id": "GUIDE-011",
+      "url": "https://www.lg.com/fr/tv-barres-de-son/oled-evo/lg-oled55g64lw/",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "124ce9715570255026070412e9c95bc6451bbeea37677ba16eb6154aa0b2b39d",
+      "newHash": "2b9698ff6125fc87c2b41b29f53356ef0c47d87b78868f5cd6027d44cb7f512a",
+      "title": "Smart TV LG OLED evo AI 4K G6 2026 55 pouces - OLED55G64LW.AEU | FR | LG France"
+    },
+    {
+      "id": "GUIDE-012",
+      "url": "https://www.lg.com/fr/tv-barres-de-son/oled/oled65b6elc/",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "b2842b2af7229995d08d4fb7acce478fdb0d32b7240468344a1ce2fd472bce36",
+      "newHash": "0d3fd260480dae5570e9a0a8bfc701e91fa23bfe5626b55f4100652499a5e55a",
+      "title": "65 pouces (164 cm) | LG OLED AI B6E | 4K Smart TV | 2026 | LG France"
+    },
+    {
+      "id": "GUIDE-014",
+      "url": "https://www.dell.com/fr-fr/shop/%C3%A9cran-4k-avec-hub-thunderbolt-dell-ultrasharp-32-u3225qe/apd/210-bqtk/%C3%A9crans-et-accessoires-pour-%C3%A9crans",
+      "detectedAt": "2026-12-19T10:10:50Z",
+      "oldHash": "7ec604b513195d1fac1633081ec2e96ded7d1fd6aedad0337c01dce30ca7d259",
+      "newHash": "b683a1766536483c0f09a05ce9f4d99f6ba54980de1bc967e85f68242de3dafe",
+      "title": "Écran 4K avec hub Thunderbolt Dell UltraSharp 32 - U3225QE | Dell France"
+    },
+    {
+      "id": "GUIDE-015",
+      "url": "https://www.epson.fr/fr_FR/produits/projector/home-cin%C3%A9ma/eh-ls9000w---projecteur-laser-4k-pour-home-cin%C3%A9ma/p/54430",
+      "detectedAt": "2026-12-19T10:10:51Z",
+      "oldHash": "5f3dd1f2279266c58a7be3a566ad86d8b6daa73f151993a6d9ab1dd16f7ace87",
+      "newHash": "c90aba45d17c816ebf246f4cc04d6d972eed5894d72f9f2c431ec957cb43dad9",
+      "title": "EH-LS9000W - Projecteur laser 4K pour home cinéma | Home cinéma | Projecteurs | Produits | Epson France"
+    },
     {
       "id": "TECH-NETWORK-VPN-ROUTEUR-VALUE",
       "url": "https://www.gl-inet.com/products/gl-mt6000/",
@@ -627,1382 +2003,6 @@
       "oldHash": "eab2bc22e4f7fca86cef736d3f2b04c916674218b97ac01cd3a5213f43ede813",
       "newHash": "a63957b19b6d135cd29e5e5ea93cfd70d7bd6e34852e2467295deca276409ac9",
       "title": "PlayStation®5 Pro | Découvrez Play Unleashed (France)"
-    },
-    {
-      "id": "GUIDE-020",
-      "url": "https://store.nintendo.com/fr-fr/nintendo-switch-2",
-      "detectedAt": "2026-12-12T19:52:22Z",
-      "oldHash": "24c356513a990b5ba641fc186881a021dd8ec3f774e51fcf7ad0a118128170b3",
-      "newHash": "0cd73cb8bd1a9c0558d49b89bb1bc4ca529958148ecd3bb8bc260db79a64d8ba",
-      "title": ""
-    },
-    {
-      "id": "GUIDE-021",
-      "url": "https://rog.asus.com/fr/gaming-handhelds/rog-ally/rog-ally-x-2024/",
-      "detectedAt": "2026-12-12T19:52:22Z",
-      "oldHash": "96bb9d9676ced3bd5836d6b5306c105709a0eddbbb29eca1674bcc9177559b78",
-      "newHash": "219a0eb8ab2292cf916cdda20ba5e43dd4e42524d0e6033ed8cec9961136bd23",
-      "title": "ROG Ally X (2024) | Console portable ASUS｜ROG France"
-    },
-    {
-      "id": "GUIDE-022",
-      "url": "https://www.meta.com/fr/quest/quest-3/",
-      "detectedAt": "2026-12-12T19:52:22Z",
-      "oldHash": "77ba58d7180ba3b057ff7a0d956fe977ac8aa99a36e9fa304c9b4eb5540e79f1",
-      "newHash": "7087d679c5a16a9cdb762d4b574bd709c6786e300cffa1ac352065128fe07212",
-      "title": "Meta Quest 3 : casque de réalité virtuelle nouvelle génération | Meta Store (fr-FR)"
-    },
-    {
-      "id": "GUIDE-024",
-      "url": "https://www.dji.com/fr/osmo-action-6",
-      "detectedAt": "2026-12-12T19:52:22Z",
-      "oldHash": "701690e3d0e8022dd5ff132e60327737bb0f9db06481cdbc6b5c801551cf8b4c",
-      "newHash": "4e7c91084a4a87fa0f0a48a7301024a89b0d923f7e12f9ff45f4b661ae220e96",
-      "title": "Osmo Action 6 - Square Up, Nail the Move - DJI United States"
-    },
-    {
-      "id": "GUIDE-026",
-      "url": "https://www.asus.com/fr/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-be88u/",
-      "detectedAt": "2026-12-12T19:52:25Z",
-      "oldHash": "995cb717ca6d1df33a1c7e6d520e82bfa42443aee480f3ddc9d88dfdfe98081c",
-      "newHash": "d8ac7a98eecc304fa4771066a6583e8ddad6e5dae7e37678b2236a1156084719",
-      "title": "RT-BE88U｜｜ASUS France"
-    },
-    {
-      "id": "GUIDE-027",
-      "url": "https://www.asus.com/fr/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bq16/techspec/",
-      "detectedAt": "2026-12-12T19:52:25Z",
-      "oldHash": "a31781caa3043e847dd0ed5fced66a7104f0aa8c75672e1b854cc41d10bdf867",
-      "newHash": "f8986e31e26c9a23708edb5cedb502ad2522a82bbb33a9e2bb07b20be3887422",
-      "title": "ASUS ZenWiFi BQ16 - Caractéristiques techniques｜Systèmes Mesh pour toute la maison｜ASUS France"
-    },
-    {
-      "id": "GUIDE-028",
-      "url": "https://event.synology.com/fr-fr/enhance-your-nas",
-      "detectedAt": "2026-12-12T19:52:24Z",
-      "oldHash": "7879dbc3bef5be85f3e9e446992487abf99285d5cfc9e279811c50abcb887346",
-      "newHash": "f79d1d943e67b8cf8fedb18734d652f0931e298212a16d2ddce1b9945b61bab1",
-      "title": "Upgrade your NAS with flash storage, 10GbE, and added memory"
-    },
-    {
-      "id": "GUIDE-029",
-      "url": "https://www.samsung.com/fr/memory-storage/portable-ssd/portable-ssd-t9-4tb-black-mu-pg4t0b-eu/",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "e123f1736d2f02c7f880563220c4a28dffc069de18be0946dba840aa60e7efbd",
-      "newHash": "d7fafe299d488f14a6bba01164e56aeaafccd6893e1cb8e29d047e31ac3511b6",
-      "title": "SSD Externe T9 USB 3.2 - 4 To (MU-PG4T0B/EU) | Samsung FR"
-    },
-    {
-      "id": "GUIDE-030",
-      "url": "https://www.philips-hue.com/fr-fr/support/article/philips-hue-and-matter-complete-setup-and-support-guide/000012",
-      "detectedAt": "2026-12-12T19:52:22Z",
-      "oldHash": "cf9a2ad9b065f9fe0ef13815d4e8b95ca23ea81fea0887996826386d32c1d0c9",
-      "newHash": "3272b02bdf528e9f2aaa946d3da5122803643310c31dbacd118e0f64f2e145c3",
-      "title": "Philips Hue et Matter : guide de configuration et de support complet | Philips Hue FR"
-    },
-    {
-      "id": "GUIDE-031",
-      "url": "https://fr.dreametech.com/collections/robot-aspirateur",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "47983d9717d019d77fdc01d46651ac8a06ced24487cf6837de45767620230758",
-      "newHash": "8cbad5ded452f04c0d908fea310621d614e646516bb0a3235c4b471945708e43",
-      "title": "Dreame Robots Aspirateur | Propreté automatisée, temps libre retrouvé | Dreame France"
-    },
-    {
-      "id": "GUIDE-032",
-      "url": "https://www.keychron.com/products/keychron-q1-max-qmk-via-wireless-custom-mechanical-keyboard",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "316bea23aa6375ed425eb84d7011e2f030e73717b6256f80334c14c8d54b7ec1",
-      "newHash": "aa70fbf3c01e0aa70fe2f7fb9c239946b48c5eb1661e8ae8a19130faa99012fb",
-      "title": "Keychron Q1 Max QMK/VIA Wireless Custom Mechanical Keyboard"
-    },
-    {
-      "id": "GUIDE-035",
-      "url": "https://www.epson.fr/fr_FR/for-home/ecotank",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "d59d7f9ebbe6ec86d5683a5f743c0928297b777a94142c1f3fc7905e336e184d",
-      "newHash": "8e7fcf0f14e9e48f1b90daf005f4a5227b8d421617a95ebc67cc025193d32d57",
-      "title": "Pour les particuliers | Imprimantes EcoTank | Epson France"
-    },
-    {
-      "id": "GUIDE-036",
-      "url": "https://www.scansnapit.com/fr-fr/products/",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "59782f461c0235a24a300cbef020e5c790bbea64b75006ce32263b39c622f14f",
-      "newHash": "9e457f3e2a6b710cf968b9bd56030bda9221d31d7855e2f20bc138039d7af6dc",
-      "title": "ScanSnap | Découvrez Nos Scanners de Qualité | Sitio Officiel France"
-    },
-    {
-      "id": "GUIDE-037",
-      "url": "https://www.prusa3d.com/product/prusa-core-one/",
-      "detectedAt": "2026-12-12T19:52:24Z",
-      "oldHash": "17c0902521d3c43618931fec1f320d871210d7864fd3622ee0cde964e0b904a6",
-      "newHash": "966fa0ebcea6f4c46aa7b96b24a0ffefd3bdbf7198fda13df54b3c5b69182acc",
-      "title": "Prusa CORE One+ (Gen 2) | Original Prusa 3D printers directly from Josef Prusa"
-    },
-    {
-      "id": "GUIDE-038",
-      "url": "https://fr.bluettipower.eu/products/apex-300-batterie-de-secours-domestique",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "34d8081e3f5ee8e643d9fd00b588dacef6a1c9195e5a644ee50a14afc5adabed",
-      "newHash": "8a5c771f6668660446e350f267ad380f906e224e2c1ecbfc7d5d09f1423128f6",
-      "title": "BLUETTI Apex 300 Station d'alimentation polyvalente | 3 840 W, 2 764,8 - BLUETTI FR"
-    },
-    {
-      "id": "PC-QP-1440P-03",
-      "url": "https://www.asus.com/fr/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-pro-wifi7-w-neo/",
-      "detectedAt": "2026-12-12T19:52:28Z",
-      "oldHash": "ba73ffa335967b27b4a13bfe631f165de3341393d25b14ed20df1f392dab6ce9",
-      "newHash": "d159a6c8c53e76e88692e437838e3c04d811eb50c576be74d2ec0d27bf75ce49",
-      "title": "TUF GAMING B850-PRO WIFI7 W NEO｜Cartes mères｜ASUS France"
-    },
-    {
-      "id": "PC-QP-1440P-04",
-      "url": "https://www.crucial.fr/campaigns/pro-mode/gamer",
-      "detectedAt": "2026-12-12T19:52:23Z",
-      "oldHash": "1a82ab16b63ea741a1e5e84159925629ba07671280a0bfb3af4dde0654a62f40",
-      "newHash": "c9389f478c2153addff539b16c5f748f433ea7c24573c64a0f42d724ea007882",
-      "title": "Request Rejected"
-    },
-    {
-      "id": "PC-QP-1440P-05",
-      "url": "https://www.westerndigital.com/fr-fr/products/internal-drives/wd-black-sn850x-nvme-ssd",
-      "detectedAt": "2026-12-12T19:52:24Z",
-      "oldHash": "82746d598ba9f530d2885e225f77e2c4295e009310305bd071f5e1bf7afac048",
-      "newHash": "286b6f610f6bd0067ea99160b389c533736bed992bd326c14b7917eaafe07623",
-      "title": ""
-    },
-    {
-      "id": "PC-QP-1440P-06",
-      "url": "https://www.thermalright.com/product/phantom-spirit-120-se/",
-      "detectedAt": "2026-12-12T19:52:25Z",
-      "oldHash": "0c7cb38bd2ffa585f301108b32f88e283962024fed1f49a3942743f89529344f",
-      "newHash": "c11524df6e68d8ea9b2cf924dc7d7fda2fe85d5481cc135644e0adfda48798ed",
-      "title": "Phantom Spirit 120 SE – Thermalright"
-    },
-    {
-      "id": "PC-QP-1440P-08",
-      "url": "https://lian-li.com/product/lancool-207/",
-      "detectedAt": "2026-12-12T19:52:27Z",
-      "oldHash": "494045116aa554e9da8f5faa9d44aa3f842a878ad1b82e6cc04b3a16c1b16e11",
-      "newHash": "585a3d1a3dceacb67dc02206ec72c8d1a805f0c1d7172c2b3f2e532fb562fb59",
-      "title": "LANCOOL 207 - LIAN LI is a Leading Provider of PC Cases | Computer Cases"
-    },
-    {
-      "id": "PC-QP-1440P-09",
-      "url": "https://www.arctic.de/en/P12-PWM-PST/",
-      "detectedAt": "2026-12-12T19:52:30Z",
-      "oldHash": "80d019cb8da2ffd2f7ab6fe98ef7f68468ef9d2dcf47f737554be39b5ea906b6",
-      "newHash": "14bc3fd3944b6de042b2b757de12418d51dba0787cc45b4c0daf244d934ec8c0",
-      "title": "P12 PWM PST A-RGB | 120 mm A-RGB PWM Fan with Cable Splitter | ARCTIC"
-    },
-    {
-      "id": "PC-PREMIUM-4K-04",
-      "url": "https://www.gskill.com/products/1/165/390/Trident-Z5-Neo-RGB-DDR5-AMD-EXPO",
-      "detectedAt": "2026-12-12T19:52:25Z",
-      "oldHash": "6eef8ed995c3e16d90cd04dc8b271951391b50686025176e61f1f7eb81d0b9ec",
-      "newHash": "92248ba6438c7dd8ca81bce11faed3e749b564fe8997dc0e18bd6cb180e53912",
-      "title": ""
-    },
-    {
-      "id": "PC-PREMIUM-4K-05",
-      "url": "https://www.samsung.com/fr/memory-storage/nvme-ssd/9100-pro-4tb-nvme-pcie-gen-5-mz-vap4t0bw/",
-      "detectedAt": "2026-12-12T19:52:25Z",
-      "oldHash": "f631378e1c30b0ea65905237e47d20f59c00986fffacb076c0ec8e4cdfcd693e",
-      "newHash": "f0dce60c59628b6256284d4aa2d73cd044c16fb082d1f8db5e35803037dc0231",
-      "title": "SSD Interne 9100 PRO PCIe® 5.0 x4 - 4 To (MZ-VAP4T0BW) | Samsung FR"
-    },
-    {
-      "id": "PC-ULTIME-03",
-      "url": "https://www.asus.com/fr/motherboards-components/motherboards/proart/proart-x870e-creator-wifi/",
-      "detectedAt": "2026-12-12T19:52:31Z",
-      "oldHash": "4e3679fceffcd2ba068cf9cda5c0791a3007c4de1f1b7338d1df543dfe346c7a",
-      "newHash": "1c68677290d0d52cc050f25bf0ee9492e0c50be1a5408f36bff901d751611506",
-      "title": "ProArt X870E-CREATOR WIFI｜Cartes mères｜ASUS France"
-    },
-    {
-      "id": "PC-ULTIME-04",
-      "url": "https://www.corsair.com/fr/fr/c/memory/ddr5-ram",
-      "detectedAt": "2026-12-12T19:52:26Z",
-      "oldHash": "ace9866f4c4eecc8a66519060db58cc2b49bca2bbfd40a61e7d8a47cbefc8aea",
-      "newHash": "ce7cfcf638ce40cbb0a241756254ab26acc84af146362a5527778d2dc356c7be",
-      "title": "Mémoire RAM DDR5 | Mémoire gaming DDR5 pour ordinateur | CORSAIR"
-    },
-    {
-      "id": "PC-ULTIME-06",
-      "url": "https://www.seagate.com/fr/fr/products/nas-drives/ironwolf-hard-drive/",
-      "detectedAt": "2026-12-12T19:52:26Z",
-      "oldHash": "0a2d7396a3bf94fcdb81a3afd2e6bbf815bf0b7f293469baf3fbc13b4f91ef7e",
-      "newHash": "5c0c7badb0d96119f50753d8f0c134c550ee14a7e57fdc6d55e2bc555ce55080",
-      "title": "Disques durs NAS Seagate IronWolf (stockage NAS) | Seagate France"
-    },
-    {
-      "id": "PC-ULTIME-07",
-      "url": "https://www.arctic.de/en/Liquid-Freezer-III-Pro-420/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "44c7bc1df53e4de2c8d52f297c500fa25ac5b125151fbdf2bd0a4a898d49ea57",
-      "newHash": "dc4f8feeb6ec4a8a92e94b6d6d9d1d903028e1f49b7ded8729e4c8f9621ae1ac",
-      "title": "Liquid Freezer III Pro 420 | Multi Compatible All-in-One CPU Water Cooler | ARCTIC"
-    },
-    {
-      "id": "PC-POLYVALENT-05",
-      "url": "https://www.samsung.com/fr/memory-storage/nvme-ssd/990-pro-2tb-nvme-pcie-gen-4-mz-v9p2t0bw/",
-      "detectedAt": "2026-12-12T19:52:26Z",
-      "oldHash": "adea9fa73c49e07fb871ad464bb25884a05afac51f9aaa9bc9035bb41d7bb474",
-      "newHash": "bf8f9167f5643bbb996bdaf4b462cb7b3bd4d73e6f93d6dca99cab26a2f2afec",
-      "title": "SSD 990 PRO NVMe M.2 PCIe 4.0 - 2 To (MZ-V9P2T0BW) | Samsung FR"
-    },
-    {
-      "id": "PC-COMPACT-03",
-      "url": "https://rog.asus.com/fr/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/",
-      "detectedAt": "2026-12-12T19:52:27Z",
-      "oldHash": "8245b024be61e0f17f22fdf8981ed2c2c5f10ad0acf4edbb095a3f727ea1f2d5",
-      "newHash": "635df6b2c4c877325d9dd9f92f40131b0e017530a6d7bfd1e31c809c1712b67c",
-      "title": "ROG STRIX B850-I GAMING WIFI | ROG Strix | Gaming Cartes mères｜ROG - Republic of Gamers｜ROG France"
-    },
-    {
-      "id": "PC-COMPACT-04",
-      "url": "https://www.gskill.com/",
-      "detectedAt": "2026-12-12T19:52:27Z",
-      "oldHash": "c5a20a5a190bb72a70e8ee575f455ff6cd3f7c50a6223c63bc7b071cbb4ea6f2",
-      "newHash": "98e0d165045e76da81b122d726ecb81d93ecd2cfc7de694d26701b5ac757ca8a",
-      "title": ""
-    },
-    {
-      "id": "PC-COMPACT-08",
-      "url": "https://www.fractal-design.com/products/cases/terra/",
-      "detectedAt": "2026-12-12T19:52:27Z",
-      "oldHash": "d1b5f43774d061f5fe2c489da2ff961d541e4ab0aefc7af908e960d853339192",
-      "newHash": "26b730b8199bf8fa0ab28b71299ffa0ea78b12dab2b99bfca3e85163aada577e",
-      "title": "Cases | Fractal Design"
-    },
-    {
-      "id": "TECH-PC-PROCESSEUR-POLYVALENT-BEST",
-      "url": "https://newsroom.intel.com/client-computing/intel-announces-new-intel-core-ultra-200s-plus-series-desktop-processors",
-      "detectedAt": "2026-12-12T19:52:28Z",
-      "oldHash": "e9f15f6f8987059de75569a2141b345bb88bfac769d2e3f3754d4104fcc3a9e1",
-      "newHash": "393fc0f616d6725fef0336ab88c2d7add4538b721c3a78e9a1a0e6bd56e0a658",
-      "title": "Intel Announces New Intel Core Ultra 200S Plus Series Desktop..."
-    },
-    {
-      "id": "TECH-PC-CARTE-MERE-AM5-Q-P-BEST",
-      "url": "https://www.asus.com/fr/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "cc67d95f226e489c5426428194965bdf8e38fb8e2bcbe3fbd0e9915fa8da0052",
-      "newHash": "51f0a9e2dded88ad9bb5f71b6a93901cf2a92719ff2ceb139bb4a8d866af39ff",
-      "title": "TUF GAMING X870E-PLUS WIFI7｜Cartes mères｜ASUS France"
-    },
-    {
-      "id": "TECH-PC-MEMOIRE-GAMING-VALUE",
-      "url": "https://www.crucial.fr/memory/ddr5/cp2k16g60c36u5b",
-      "detectedAt": "2026-12-12T19:52:27Z",
-      "oldHash": "143a3a866409fe0cfcf7b363c466eb43a3837b81a7abf1960891da4e6781162b",
-      "newHash": "e070bd4d93b72e5fb7b1116417d50d6a90edab9d14a9b979b70c521c8beb6d5a",
-      "title": "Request Rejected"
-    },
-    {
-      "id": "TECH-PC-ALIMENTATION-Q-P-BEST",
-      "url": "https://seasonic.com/vertex-gx/",
-      "detectedAt": "2026-12-12T19:52:29Z",
-      "oldHash": "3f63378c9b46af46eb76f451a96615c7410c89927f6cafc2370e9e6c22882712",
-      "newHash": "311836a6bde4ae165bbef038b84fa547db676ccc02b5221cb7fd5480f7d385b6",
-      "title": "VERTEX GX ATX 3.1 - Seasonic High Quality Power Supplies"
-    },
-    {
-      "id": "TECH-PC-REFROIDISSEMENT-LIQUIDE-VALUE",
-      "url": "https://www.arctic.de/en/Liquid-Freezer-III-Pro-360/",
-      "detectedAt": "2026-12-12T19:52:34Z",
-      "oldHash": "e87d650a3e5c43a1619eebd561fe1d554bb7bed97f904efb953b947e1aa5f191",
-      "newHash": "69f3dab3671a0535579188144bc97a196c3a0da1d375658825a52276f4ec3c9d",
-      "title": "Liquid Freezer III Pro 360 A-RGB | Multi Compatible All-in-One CPU Water Cooler with A-RGB | ARCTIC"
-    },
-    {
-      "id": "TECH-PC-BOITIER-PREMIUM-VALUE",
-      "url": "https://lian-li.com/product/lancool-217/",
-      "detectedAt": "2026-12-12T19:52:31Z",
-      "oldHash": "25bf324a05f32ac77bd7bc4fa421a7bea04a5632b421c35267694c93b528da46",
-      "newHash": "b0005fdf68cd251c46a714beffbbc047b091e03d45184d5f7043df4560298271",
-      "title": "LANCOOL 217 - LIAN LI is a Leading Provider of PC Cases | Computer Cases"
-    },
-    {
-      "id": "TECH-PC-BOITIER-Q-P-BEST",
-      "url": "https://lian-li.com/product/lancool-207-digital/",
-      "detectedAt": "2026-12-12T19:52:31Z",
-      "oldHash": "106299b3e9d5c9a6263ef73ae26b3dbe7da3a1dfa3d35be5d996389f6689d1d2",
-      "newHash": "b43be59cf0a8b605483d519ae6430a7d247f6a30819e640952aca96c77e5ede4",
-      "title": "LANCOOL 207 DIGITAL - LIAN LI is a Leading Provider of PC Cases | Computer Cases"
-    },
-    {
-      "id": "TECH-PC-PATE-THERMIQUE-BEST",
-      "url": "https://www.thermal-grizzly.com/en/kryonaut-extreme/s-tg-ke",
-      "detectedAt": "2026-12-12T19:52:31Z",
-      "oldHash": "b84f5e2ff0a892de53d89cbe5c8467a97fbc319c24b64099685dedfab38489a4",
-      "newHash": "eab45be61f93dfdb9977a7892f2d3eda1b6313d5b30ca3e65fafc7157168a798",
-      "title": "Thermal Grizzly Kryonaut Extreme Thermal Paste"
-    },
-    {
-      "id": "TECH-PC-PATE-THERMIQUE-VALUE",
-      "url": "https://www.arctic.de/en/MX-6/",
-      "detectedAt": "2026-12-12T19:52:37Z",
-      "oldHash": "865fb126d24a09ef95c8ad896cee1a4af511839b7325d7e5619457629ac079e5",
-      "newHash": "d73406f071ec6c59248a266fb3222698af1cd6e78f60fc604cc552716e6c16e8",
-      "title": "MX-6 | ULTIMATE Performance Thermal Paste | ACTCP00079A | ARCTIC"
-    },
-    {
-      "id": "TECH-PC-CARTE-SON-DAC-BEST",
-      "url": "https://rme-audio.de/adi-2-dac.html",
-      "detectedAt": "2026-12-12T19:52:32Z",
-      "oldHash": "47ca586ca67fcd096ef74c5ed93c4a34212b0d4214933fd4b9a08099a775bd4d",
-      "newHash": "901de33a293f3de8683f2a4be266687eda27788440884065e7e81a284a1e9655",
-      "title": "ADI-2-DAC FS - RME Audio Interfaces | Format Converters | Preamps | Network Audio & MADI Solutions"
-    },
-    {
-      "id": "TECH-PC-CARTE-SON-DAC-VALUE",
-      "url": "https://www.fiio.com/k7",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "dfe8184ea38ebc49f4d80d8d95cf5bad3c47f810186aab0d95a6439cb0d5aaa9",
-      "newHash": "74c4c3929da5e63fdd8df005994b2c1678cdf116a298bcff673f0ff928e1fbe6",
-      "title": "Desktop DAC and Amplifier K7/K7 BT"
-    },
-    {
-      "id": "TECH-PC-CARTE-DE-CAPTURE-BEST",
-      "url": "https://www.elgato.com/fr/fr/p/game-capture-4k-pro",
-      "detectedAt": "2026-12-12T19:52:32Z",
-      "oldHash": "eee5e67a667ef2d303c0de8074caff949298d6ec84618b80e08e8a5051d14d7f",
-      "newHash": "d5cb633d8eeba5ff455613c5b9eccd03d7746876f7d2c2ada1a63ab16b47babe",
-      "title": "Game Capture 4K Pro | Elgato"
-    },
-    {
-      "id": "TECH-PC-CARTE-DE-CAPTURE-VALUE",
-      "url": "https://www.elgato.com/fr/fr/p/game-capture-4k-x",
-      "detectedAt": "2026-12-12T19:52:32Z",
-      "oldHash": "11a636ad285131baac5cf007e5a0bac05353bb13575bf9838aaebdba9ca65c80",
-      "newHash": "44e90bcbb5ab8f4fe72ef41921e258b141b0a7997b11bbeb7b12f9fdf1a0638e",
-      "title": "Game Capture 4K X | Elgato"
-    },
-    {
-      "id": "TECH-PC-CARTE-RESEAU-BEST",
-      "url": "https://www.asus.com/fr/networking-iot-servers/wired-networking/all-series/xg-c100c-v2/",
-      "detectedAt": "2026-12-12T19:52:38Z",
-      "oldHash": "b68c6b883af2333829cbb3f5d618674dba26fd4b3a91495d62733889778e8940",
-      "newHash": "7a7829b38ef57ec8cc07b1b45d08babe20bec634a255ec4d8b879f982bed452b",
-      "title": "ASUS France"
-    },
-    {
-      "id": "TECH-PC-LECTEUR-OPTIQUE-ARCHIVAGE-VALUE",
-      "url": "https://www.asus.com/fr/motherboards-components/optical-drives/external-blu-ray-drive/bw16d1hu-pro/",
-      "detectedAt": "2026-12-12T19:52:37Z",
-      "oldHash": "44882008f5b2326b62a6c00ca55eeb4ba854dc4008d66b15971eb3b118a284f0",
-      "newHash": "c2aafcd27f54bd7f211d45a9a63a7e59cd0e1f8b8fa70ebcfa02c758021829e2",
-      "title": "External Blu-ray Drive｜Lecteurs optiques et graveurs｜ASUS France"
-    },
-    {
-      "id": "TECH-PC-CONTROLEUR-HUB-INTERNE-BEST",
-      "url": "https://www.corsair.com/fr/fr/s/icue-link",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "96f6f415f93d7a179cc7ce4d17ddf6e16fe2a6785aa678afa449650536a3efb3",
-      "newHash": "da794ccd04ace743821bf99fcc3d8eb11e0afde9f9889b8f0a54c783799b63b7",
-      "title": "CORSAIR iCUE LINK Smart Component Technology"
-    },
-    {
-      "id": "TECH-PC-CONTROLEUR-HUB-INTERNE-VALUE",
-      "url": "https://nzxt.com/product/internal-usb-hub-gen-3",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "d204ba0b23c75c7c304daab51b9119c796d000f2017804a617b1e6cfbe3aae9d",
-      "newHash": "7da48a96c328ad11f1f1606e23757ee4f2ff2cba9b9afa29928f82b03771b107",
-      "title": "NZXT | Internal USB Hub | 4-Port USB 2.0 Expansion"
-    },
-    {
-      "id": "TECH-AUTO-F3468EA93AA3",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-wardogs/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "a15145793db59a6e2d14b9979ba4c3dd489c3adb6e88868f638a84b345a65986",
-      "newHash": "22a8b979fdc6cc4f8893bde182103ef94f33495d32079695f9e85f4e10465f58",
-      "title": "GFN Thursday: ‘WARDOGS’ on GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-838B591AEB10",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-september-2026-games-list/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "927dd0c0d90d12bfc96f06a5d2aad34b6042ad5db82f4130dab3c6dc82206ce8",
-      "newHash": "a9faa48ec4f86ffbb1dc8d35d72ae6aed9493dd1360968336f3867158226f037",
-      "title": "GFN Thursday: DLSS 5 and September Games | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-04812389539E",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-aniimo/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "1b20330252270523eb79b5813620bdc8174999c2b97dfd83272da566c72cc138",
-      "newHash": "44aed81b02d7436a96682c07ecd220317de72c88eac372a8405f61acc4e14639",
-      "title": "GFN Thursday: ‘Aniimo’ on GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-7A97EF45EF5F",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-control-resonant/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "69e015eb25cdaa05cf18830921ca88dac27d001c05f756d34b7dcb41132b306d",
-      "newHash": "72595c9b82ad8eb456959be8c396cb339855669ad73003fb3928eae39ca51757",
-      "title": "GFN Thursday: 'CONTROL Resonant' | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-77852FB24237",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-october-2026-games-list/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "eacaba38a6f713e10c67a65f3d2c33a183d59fd8bce3591fc52bdb0a3028e582",
-      "newHash": "2a6c184fe0f75363ed3e11ed7e2ade0c281c082e63b391250b204ea8d5ec8acf",
-      "title": "GFN Thursday: GeForce NOW October Games | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-22621A26CA48",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-gears-of-war-e-day/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "000bcf7def1a271ce416a269e5fc9ee0abe1465c6f3ebe8bb91d0e3ff0905403",
-      "newHash": "6a32caca59a1d0dc075a7a15cf3540a7e1089d0933d12f4b86ff1b929822c9a7",
-      "title": "GFN Thursday: 'Gears of War: E-Day' GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-F52687297C33",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "6b0c6a698c4f1da77df5b97665a471307bcd10b4c6729947eec01eada0b4cab7",
-      "newHash": "08b3817521cbd7cba8f6c44ad93f45d7879d52fc47039b0c3ac3a7f3552f3652",
-      "title": "GFN Thursday: ‘Phantom Blade Zero’ GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-42899CB2010A",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
-      "detectedAt": "2026-12-12T19:52:33Z",
-      "oldHash": "bca14d0963244b7fcac5f0d5c489f64be12c70285198f0038802f6d9c3417974",
-      "newHash": "771f7b31d73d33f78202f5e48d1b7c122625034eb8810d19a8f222eac51f2716",
-      "title": "GFN Thursday: ‘Dawn of War IV’ Is Coming | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-COMPUTERS-ULTRAPORTABLE-WINDOWS-VALUE",
-      "url": "https://www.asus.com/fr/blog/first-look-new-asus-laptops-at-ces-2026/",
-      "detectedAt": "2026-12-12T19:52:36Z",
-      "oldHash": "212d1049265ed686f4628fc564ee5965408ebf12981add858da4c50f56188a4f",
-      "newHash": "409d7cb27413bc463c916baf87bcb187eb78089da12b70a1cc63e62babf93729",
-      "title": "Nouveaux PC ASUS au CES 2026 : aperçu complet｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-ULTRAPORTABLE-MAC-BEST",
-      "url": "https://www.apple.com/fr/mac/",
-      "detectedAt": "2026-12-12T19:52:34Z",
-      "oldHash": "42e95b08ae47c586bb2307dd09b761244a498809f7e4466b338b56f2981f58d4",
-      "newHash": "d84c4a9d02c57fa68fc299fac503e684401a119a1a67114d9f35264630d09aec",
-      "title": "Mac - Apple (FR)"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-PREMIUM-VALUE",
-      "url": "https://www.lenovo.com/fr/fr/yoga/",
-      "detectedAt": "2026-12-12T19:52:34Z",
-      "oldHash": "c1cedd34054866cb13aebd48d7c854f00bb5e4e14529619561973c8a51287ed8",
-      "newHash": "1f19d4cbee6873d396b013efcac556a46029178609c6cb4daa4208b575e18aa5",
-      "title": "Série Lenovo Yoga | Yoga Book, Pro, Slim, AIO, portables et PC 2-en-1 | Lenovo France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-GAMING-ULTIME-VALUE",
-      "url": "https://www.lenovo.com/fr/fr/legion/",
-      "detectedAt": "2026-12-12T19:52:34Z",
-      "oldHash": "03c4dea8fab82849a98a8e2019653b175bb297f5c9b63a0b48864f436791117b",
-      "newHash": "ea97ad3338b1edd2fa6959314a991e3ca49d25cd0979633fabda7bf0dcd0c060",
-      "title": "Lenovo Legion : PC Gaming Haute Performance | Lenovo France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-GAMING-FIN-VALUE",
-      "url": "https://www.asus.com/fr/laptops/for-gaming/tuf-gaming/",
-      "detectedAt": "2026-12-12T19:52:38Z",
-      "oldHash": "916c889308d05e0d22adeeb41a1376da3d5db703e4318aedb9fa11c28bfb66e4",
-      "newHash": "dfa538518ff6adcc2110e2c2f53e6dfa686db4021c439dfd88da6e6cef838adf",
-      "title": "TUF Gaming｜PC portables｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-CREATEUR-VALUE",
-      "url": "https://www.asus.com/fr/laptops/for-creators/proart/",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "321ac60c8666347fbbf3f581541c241ed5a824f10b183ea33102e4ebe076bb63",
-      "newHash": "bd8617b649520469f0047f2752caa8f624c9013f4731cadc2a0cc6216a605797",
-      "title": "ProArt PC portable pour créateur ｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-REPARABLE-VALUE",
-      "url": "https://frame.work/fr/fr/products/laptop13-diy-intel-ultra-1",
-      "detectedAt": "2026-12-12T19:52:34Z",
-      "oldHash": "8cf99927e084374f104a6fb796cef810696b9393afde722f2173a1b5801e2bac",
-      "newHash": "40cabc1f4e687d99202aeabb1b64f122598148453586c97c3e4505dc70e2fc5e",
-      "title": "Framework | Configure Framework Laptop 13 DIY Edition (Intel® Core™"
-    },
-    {
-      "id": "TECH-COMPUTERS-STATION-DE-TRAVAIL-MOBILE-BEST",
-      "url": "https://www.lenovo.com/fr/fr/c/laptops/thinkpad/thinkpadp/",
-      "detectedAt": "2026-12-12T19:52:35Z",
-      "oldHash": "9cfe104548fd9ca6e90245454d4549f629e0ea54388e6f89b2f04928640cec32",
-      "newHash": "29e94926928920ee8db7265d7b6ab25a3477587b1e882f6b1aa8a8e1fa8d7dc7",
-      "title": "ThinkPad P : stations de travail mobiles certifiées ISV | Lenovo France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PC-DE-BUREAU-COMPACT-VALUE",
-      "url": "https://store.minisforum.com/collections/amd-series",
-      "detectedAt": "2026-12-12T19:52:36Z",
-      "oldHash": "c967a230374e4f4524e6d153ca385f1d45e86b57da3732e7bdbaae4d27a06938",
-      "newHash": "715a97359ea45adbf52272635f9e8375220eeb9d58c8d8939541e2e00c0feb9d",
-      "title": "MINISFORUM AMD Ryzen Series | AI Mini PCs & Workstations"
-    },
-    {
-      "id": "TECH-COMPUTERS-CHROMEBOOK-VALUE",
-      "url": "https://www.asus.com/fr/laptops/for-home/chromebook/",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "0b0b25707686089d8e9f9d3cfffd9626d0ab3f3bc841ddecb1cd9e41783ee129",
-      "newHash": "3665e5978e63ee98ec10105d7c162d37390bbc3f3d8dcf53b6d7fdf74056a490",
-      "title": "Chromebook｜PC portables Pour la maison｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PC-FAMILIAL-VALUE",
-      "url": "https://www.lenovo.com/fr/fr/c/laptops/ideapad/",
-      "detectedAt": "2026-12-12T19:52:36Z",
-      "oldHash": "14927372442bfc040c720a173a210d89d62e822cf0aa87c4c21dea7a99ac5cbc",
-      "newHash": "131d30d3720daf2f38bb2e1190fc576b555b016066f2211613283091f255d787",
-      "title": "Lenovo IdeaPad : PC Portables pour Tous les Besoins | Lenovo France"
-    },
-    {
-      "id": "TECH-AUTO-C3464F447144",
-      "url": "https://blogs.windows.com/devices/2026/09/23/introducing-surface-pro-12-inch-and-surface-laptop-13-inch-with-snapdragon-x2/",
-      "detectedAt": "2026-12-12T19:52:37Z",
-      "oldHash": "aaeba861b2afd80ad607f440ca16a3f4cefcec198009c1e9188eaa079db54c87",
-      "newHash": "8ca67e6ee6f98a45e74d58b5affa229fd94688868ce8efcaf02bd6547bef6a85",
-      "title": "Introducing the next Surface Pro 12-inch and Surface Laptop 13-inch with Snapdragon X2 Plus: Greater performance that travels light | Microsoft Devices Blog"
-    },
-    {
-      "id": "TECH-AUTO-601FCD684647",
-      "url": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
-      "detectedAt": "2026-12-12T19:52:38Z",
-      "oldHash": "e5df7fb1a18595f61bb2bdb83f81745d26ce70f8270d2198c9ab8d454c7b9475",
-      "newHash": "b4a55f0bb10b3f9288d1e32e50c7bfde722c39d2e5e30a4011de85400644116c",
-      "title": "Apple introduces the new 14-inch MacBook Pro with M6 - Apple"
-    },
-    {
-      "id": "TECH-AUTO-2952348BE6C4",
-      "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/",
-      "detectedAt": "2026-12-12T19:52:37Z",
-      "oldHash": "7bf287d03c9185085c6f94b435b3e9b9b161248f4315e89edb8ef8cd57df2b6b",
-      "newHash": "45c26fb96ac00c557b1e88675c4302b30f81b9d834202aa0d662e188b4124c6c",
-      "title": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-ABSOLU-VALUE",
-      "url": "https://www.samsung.com/fr/smartphones/galaxy-s26-ultra/",
-      "detectedAt": "2026-12-12T19:52:37Z",
-      "oldHash": "c1ca20b25db14ad51bd2ae5dcc51e254908d1a9073b86e092905bdac8ca3cac9",
-      "newHash": "941a5850d05965574e38725e24c8495c2c56680e1232bb5d402f46c0ecf85795",
-      "title": "Galaxy S26 Ultra | Caractéristiques | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-PHOTO-BEST",
-      "url": "https://store.google.com/fr/product/pixel_10_pro?hl=fr",
-      "detectedAt": "2026-12-12T19:52:38Z",
-      "oldHash": "d9cb1659abce14f61b5003a5d156fd493d800aa96f1266d46f8afc632e6d70af",
-      "newHash": "ac2d4f296d92e0b0191da381308c1fb933cead30c81565d0d834cf64419ed5bd",
-      "title": ""
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-PLIANT-BEST",
-      "url": "https://store.google.com/fr/product/pixel_10_pro_fold?hl=fr",
-      "detectedAt": "2026-12-12T19:52:38Z",
-      "oldHash": "4e78d995feea9339b599ea9153691e4755ea6ecef7c33c602cc306f4da83c781",
-      "newHash": "aedd0be78b20123e73eaaa80de7ee323b59991f821a9a89e6bacb37a4faa590b",
-      "title": ""
-    },
-    {
-      "id": "TECH-MOBILE-TELEPHONE-SIMPLE-BEST",
-      "url": "https://www.hmd.com/fr_fr/nokia-3210",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "5d3d5cc366e7dcb1ca0aec60e9e3da648e07563e71b171820e6fbec1b9f6a062",
-      "newHash": "afef3d90abcde8bed03b1f7ac2614ad2576264daeec8e384be55da8485355788",
-      "title": "HMD"
-    },
-    {
-      "id": "TECH-MOBILE-TELEPHONE-SIMPLE-VALUE",
-      "url": "https://www.hmd.com/fr_fr/feature-phones",
-      "detectedAt": "2026-12-12T19:52:41Z",
-      "oldHash": "4d9b8a753ac289d30c56174fa376f10a7c1bb8c7dd0625101e8084946e23ac30",
-      "newHash": "abade9852bf814b283746d5c9b06ab51304412a2df27208c369271cb562a942b",
-      "title": "Feature Phones by HMD. Compare Basic Mobiles by Price"
-    },
-    {
-      "id": "TECH-MOBILE-TABLETTE-ANDROID-BEST",
-      "url": "https://www.samsung.com/fr/tablets/galaxy-tab-s/",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "7d40642f8531921b84e6dfe1185bbd7e3b969eab73850292d94d5cb85d3d3cc6",
-      "newHash": "47eb5e70318cc85bb0ca5a264db076bed1f309fb8f56b1ceef48124678ee3af7",
-      "title": "Tablettes Tactiles Samsung Galaxy Tab S | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-TABLETTE-ANDROID-VALUE",
-      "url": "https://www.samsung.com/fr/tablets/",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "25a379eb9e5110e316acc830c41666cd8709d80fc400b32ef29b656d0dd4f4dc",
-      "newHash": "6941ab89ef0c4c3e338831c96a7624f42ff788d60623cb4bcd52807c4f74f253",
-      "title": "Tablettes Tactiles Samsung Galaxy Tab Android | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-TABLETTE-FAMILIALE-VALUE",
-      "url": "https://www.mi.com/fr/pad/",
-      "detectedAt": "2026-12-12T19:52:41Z",
-      "oldHash": "128f78aa802d7823e92aacb3d95c1983447405d1261f54c3e92f6bd178a15346",
-      "newHash": "98fcbfdc634d776b8f41cb52f25a410956fdadfb86ac14214c95dd9551173660",
-      "title": "404 - Mi France"
-    },
-    {
-      "id": "TECH-MOBILE-LISEUSE-NOIR-ET-BLANC-BEST",
-      "url": "https://fr.kobobooks.com/collections/ereaders",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "d826b76b0459a91b6e6756ed60b228e2e9c2e7596bee01c2538f89074ec670b8",
-      "newHash": "114b92ba29335401d4c27e1ffaa771ff2bbb7c10efa485a8ebdaf338691a3722",
-      "title": "Liseuses | Rakuten Kobo Boutique Liseuse France"
-    },
-    {
-      "id": "TECH-MOBILE-LISEUSE-NOIR-ET-BLANC-VALUE",
-      "url": "https://fr.kobobooks.com/products/kobo-clara-bw",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "b28049861fb89e8b7b8c73cd3dbd6fffe59129d242ac8a96dbb61df9fadd0809",
-      "newHash": "4f0c0a158dbf05622630b7dd0d98275a01cb412e9959a34302ae657f4b6870bb",
-      "title": "Kobo Clara BW | Rakuten Kobo Boutique Liseuse France"
-    },
-    {
-      "id": "TECH-MOBILE-LISEUSE-COULEUR-VALUE",
-      "url": "https://fr.kobobooks.com/products/kobo-libra-colour",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "657a53d9adb0b0d17e93b3e64d1ce3a2a86b3d98dfb732e07e3dacb50c755870",
-      "newHash": "92b9687c1cc3d3d3fbe4c3020911abb5c405c4b5fbe74b0601513dfed914847b",
-      "title": "Kobo Libra Colour | Rakuten Kobo Boutique Liseuse France"
-    },
-    {
-      "id": "TECH-MOBILE-CARNET-NUMERIQUE-BEST",
-      "url": "https://remarkable.com/products/remarkable-paper/pro",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "c2d3cf91216cf8e3198fa17aaa915a3d85c114d88cb5e93d64969447aac2e0fa",
-      "newHash": "c7528d334e7c3c8ca5f83cf1709ad4cdad3b5eaf7d37b4c64e15d52c774b4979",
-      "title": "reMarkable Paper Pro | reMarkable"
-    },
-    {
-      "id": "TECH-MOBILE-CARNET-NUMERIQUE-VALUE",
-      "url": "https://shop.boox.com/products/noteair5c",
-      "detectedAt": "2026-12-12T19:52:39Z",
-      "oldHash": "e501c671dcfabfbb70f717b868cc3a5d9ddd1a8640e36c7052aa9c648e5cf6f3",
-      "newHash": "6fecf7465ddb700383b8956ba97d549c2e99d3d66e2820fc2b355133872dacf8",
-      "title": "BOOX Note Air5 C — 10.3\" Color E-Ink Tablet with Android 15 | BOOX Store – The Official BOOX Store"
-    },
-    {
-      "id": "TECH-MOBILE-MONTRE-CONNECTEE-APPLE-BEST",
-      "url": "https://www.apple.com/fr/watch/",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "96d92a9b2bc7dad18d6dcb7dc7c4623ee694a3b11ee4cdbdb58a1c3948695cfe",
-      "newHash": "43daec8b7f7cee49abb3ba3e7c6a0fba612f9e51a9ef22b91e3e1eb9e7935be8",
-      "title": "Apple Watch - Apple (FR)"
-    },
-    {
-      "id": "TECH-MOBILE-MONTRE-CONNECTEE-ANDROID-BEST",
-      "url": "https://www.samsung.com/fr/watches/",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "a0b5e8e2a833cc492289da4952f3b65d3244304a20dcffb6c4fbe7b3767e9ba3",
-      "newHash": "9b07c51eca62dbfd13f768c1489aecf1d23139841e538fbe8605736d75258dcd",
-      "title": "Montres Connectées Galaxy Watch | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-MONTRE-CONNECTEE-ANDROID-VALUE",
-      "url": "https://store.google.com/fr/product/pixel_watch_4?hl=fr",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "606edf4f24d0f1a328d45d0690f47c1cdcbfcb3c3df38c2ad25b1af4a7c9f117",
-      "newHash": "b21f403b1abfef1855280f865687bbad635461151878a737c48f8c3a75d05e7f",
-      "title": ""
-    },
-    {
-      "id": "TECH-MOBILE-BAGUE-CONNECTEE-BEST",
-      "url": "https://ouraring.com/fr/store/rings/oura-ring-4",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "7cd81b20f45f1cadc9005aec0c47885d4cdf27bfc91d6cdde772241023db109b",
-      "newHash": "3c3c3bcf3ee59fce02b094596fa9b44a9ec1aa418017d692e8f1eb96e493726f",
-      "title": "Découvrez Oura et ses anneaux de suivi de la santé, de l'activité et du sommeil | Oura"
-    },
-    {
-      "id": "TECH-MOBILE-BAGUE-CONNECTEE-VALUE",
-      "url": "https://www.samsung.com/fr/rings/",
-      "detectedAt": "2026-12-12T19:52:41Z",
-      "oldHash": "173f8ae1d68e49228fa1772a6171fcc5601d9978566e86c2873074b7d2ed59e1",
-      "newHash": "02867e761feca4f015a8b08c9fbcb7ded237ac4710876eff8e86208cb9700dcd",
-      "title": "Toutes les bagues intelligentes Galaxy Ring | Samsung France"
-    },
-    {
-      "id": "TECH-AUTO-B02935B93B58",
-      "url": "https://www.apple.com/newsroom/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "17915db3b24e28917221f811c29938ab4c26c8c81cdc5589f5670c7b01b789ed",
-      "newHash": "de616e31dbb469ed85a205dd675627dff7ac67651c4dadeeb008bc1ee0a4daa3",
-      "title": "Get ready to experience iPhone 18 Pro, the new Apple Watch lineup, and AirPods 5 - Apple"
-    },
-    {
-      "id": "TECH-AUTO-728BBEE10DDB",
-      "url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "4702802299efab128a09b5b95a77891514398dbebe640c1e26cdb6bf9b82a911",
-      "newHash": "a2af27f008044fe5b5f37c1daf4fda9069c9514e30a941cc279f5659c10a66d1",
-      "title": "Apple unveils iPhone Duo - Apple"
-    },
-    {
-      "id": "TECH-AUTO-0E4C54E6AC75",
-      "url": "https://www.apple.com/newsroom/2026/09/apple-unveils-apple-watch-ultra-4/",
-      "detectedAt": "2026-12-12T19:52:40Z",
-      "oldHash": "8c7b0e8ced91303527051d895ce3c03588a51fbf21221447f437b33dc73436c2",
-      "newHash": "294b091ec377082ee975331485421dae962b7dba74f5f8af6d103dd508ee07a1",
-      "title": "Apple unveils Apple Watch Ultra 4 - Apple"
-    },
-    {
-      "id": "TECH-AUTO-CCE517CB8665",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-firefox/",
-      "detectedAt": "2026-12-12T19:52:41Z",
-      "oldHash": "58da13ca78ae791d0f246e7610f8df487bc5c8b704166cb15baf27f5145e0e79",
-      "newHash": "0d4769c3620bbfd6593bd4a87258e4ef81bf62f4fc933d9bbc8afacbb9732d9c",
-      "title": "GFN Thursday: GeForce NOW Supports Firefox | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-451B7C3D79F8",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7509227111648452609/",
-      "detectedAt": "2026-12-12T19:52:42Z",
-      "oldHash": "8f05682ef767605dc8235fc8b78806d1960242bec197f03c3376b3c4f79505fc",
-      "newHash": "a742bcbf21512a8ee37f0a2f92f77fc0a4ebf4be57a4fc2101bcbe2861eb1da5",
-      "title": "Copilot Update: Autopilot, Code, Home, Office and More | Satya Nadella posted on the topic | LinkedIn"
-    },
-    {
-      "id": "TECH-AUTO-85C680C4C51F",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508596155145043968/",
-      "detectedAt": "2026-12-12T19:52:42Z",
-      "oldHash": "c5481b244c98996f211afbc0c75cb00c1c559294c23923f7e075e68434856dfa",
-      "newHash": "e2a6d9a1e78cd4cb4353c1864f14836f3852930ce33b960c4d95ae84a25d6f9b",
-      "title": "Majorana-2 Tech Delivered to DARPA for Testing | Satya Nadella posted on the topic | LinkedIn"
-    },
-    {
-      "id": "TECH-AUTO-42A9F993F44B",
-      "url": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
-      "detectedAt": "2026-12-12T19:52:41Z",
-      "oldHash": "f84bb24d1b668506f51e0a978da8f97c0d6e804cdceb0cf4c16758144eaf70e0",
-      "newHash": "8bb23be49e8230bf225a6f41ced97a75bbf8e1bd04920c663a17152f80b087d2",
-      "title": "Our first streaming transcription model debuts at no. 1 on Artificial Analysis | Microsoft AI"
-    },
-    {
-      "id": "TECH-AUTO-095CB26A83EC",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7510854041028108288/",
-      "detectedAt": "2026-12-12T19:52:42Z",
-      "oldHash": "b786493754a7a862a8d88498c70bce11fa2055a33ec53d76e7b0278f917d82bb",
-      "newHash": "4c144bbea16f10c832c8ba5451ffa44d508d8113569b260644097d34d45f9ad8",
-      "title": "Introducing Hiring Assistant 2: More Advanced Reasoning, Memory and Personalization to Deliver Better Candidate Results | Satya Nadella | 144 comments"
-    },
-    {
-      "id": "TECH-AUTO-B5DD0F445A42",
-      "url": "https://news.xbox.com/en-us/2026/10/08/introducing-xp/",
-      "detectedAt": "2026-12-12T19:52:42Z",
-      "oldHash": "b54d1a21c32a23945db4edb1f134ad30635880f06b64e926cd1351522d89057a",
-      "newHash": "58f1bf37815a4ea9d8119cd714f214a4d97065da4fb980b950d49699a89b9176",
-      "title": "Introducing XP - XBOX Wire"
-    },
-    {
-      "id": "TECH-AUTO-21B37ECE9A7D",
-      "url": "https://commandline.microsoft.com/local-models-sandboxed-tools-github-windows/",
-      "detectedAt": "2026-12-12T19:52:41Z",
-      "oldHash": "899062bb4399b2abd0997528d1236a24368414e6d22f822abbeb4523580edc6c",
-      "newHash": "1bc3c938b285084201f2c9bcd8b7b7dfc3fca6f2178ba895afb8e523429bfd16",
-      "title": "Bringing local models and sandboxed tools to Windows and GitHub Copilot"
-    },
-    {
-      "id": "TECH-AUTO-249F2A4CAB6C",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7513664726296354817/",
-      "detectedAt": "2026-12-12T19:52:42Z",
-      "oldHash": "4cc2fa8e2fc41dfb2236880e7b5e8c5f312f6dc74a1bc110d0ccb3f9cdb8a17d",
-      "newHash": "40649f466f85fe226c591bed30571b15266d74d16423465e931d649628c8ece2",
-      "title": "Windows Brings Unmetered Intelligence to Every PC | Satya Nadella posted on the topic | LinkedIn"
-    },
-    {
-      "id": "PC-QP-1440P-03",
-      "url": "https://www.asus.com/fr/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-pro-wifi7-w-neo/",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "41931a3e3f7a92d1b27bade7ad4481e7e9cbe0a32b0c40a691d0259f963de2c6",
-      "newHash": "ba73ffa335967b27b4a13bfe631f165de3341393d25b14ed20df1f392dab6ce9",
-      "title": "TUF GAMING B850-PRO WIFI7 W NEO｜Cartes mères｜ASUS France"
-    },
-    {
-      "id": "PC-QP-1440P-04",
-      "url": "https://www.crucial.fr/campaigns/pro-mode/gamer",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "5d3cd28f6f1a99afab0b27243ae2f333ae0c19c03c1506068e8001eda08d7885",
-      "newHash": "1a82ab16b63ea741a1e5e84159925629ba07671280a0bfb3af4dde0654a62f40",
-      "title": "Request Rejected"
-    },
-    {
-      "id": "PC-QP-1440P-05",
-      "url": "https://www.westerndigital.com/fr-fr/products/internal-drives/wd-black-sn850x-nvme-ssd",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "ae4fc6435f58b55871128ce1a65a519818dad7102ee1c11c9925c4cbffedec1c",
-      "newHash": "82746d598ba9f530d2885e225f77e2c4295e009310305bd071f5e1bf7afac048",
-      "title": ""
-    },
-    {
-      "id": "PC-QP-1440P-06",
-      "url": "https://www.thermalright.com/product/phantom-spirit-120-se/",
-      "detectedAt": "2026-12-05T13:30:40Z",
-      "oldHash": "fdaa3fa2fb6a45bfca785011ab9b032de7460b889f935dbb62de26fb5d75239c",
-      "newHash": "0c7cb38bd2ffa585f301108b32f88e283962024fed1f49a3942743f89529344f",
-      "title": "Phantom Spirit 120 SE – Thermalright"
-    },
-    {
-      "id": "PC-QP-1440P-07",
-      "url": "https://www.corsair.com/fr/fr/explorer/diy-builder/power-supply-units/explaining-the-corsair-psu-lineup/",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "76a5fa46b9deac7fa8ca99f85fcd262a19a759372d12c1e04f2242411a3fab29",
-      "newHash": "4ed2f22b14ca2ecf4f9c298a8f5b91b209bb46ed5d4fc05a568755f00521218d",
-      "title": "Présentation de la gamme d'alimentations CORSAIR (2026) | CORSAIR"
-    },
-    {
-      "id": "PC-QP-1440P-08",
-      "url": "https://lian-li.com/product/lancool-207/",
-      "detectedAt": "2026-12-05T13:30:42Z",
-      "oldHash": "b2967dc86d5bd079d51f6afc6b8a26d58bbe51376ab1cae53f9e352b6850e0c2",
-      "newHash": "494045116aa554e9da8f5faa9d44aa3f842a878ad1b82e6cc04b3a16c1b16e11",
-      "title": "LANCOOL 207 - LIAN LI is a Leading Provider of PC Cases | Computer Cases"
-    },
-    {
-      "id": "PC-QP-1440P-09",
-      "url": "https://www.arctic.de/en/P12-PWM-PST/",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "a3166259333f60a5ffb279290f2e768245026c5fdfcf109adb3c1630762b5392",
-      "newHash": "80d019cb8da2ffd2f7ab6fe98ef7f68468ef9d2dcf47f737554be39b5ea906b6",
-      "title": "P12 PWM PST A-RGB | 120 mm A-RGB PWM Fan with Cable Splitter | ARCTIC"
-    },
-    {
-      "id": "PC-PREMIUM-4K-04",
-      "url": "https://www.gskill.com/products/1/165/390/Trident-Z5-Neo-RGB-DDR5-AMD-EXPO",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "37992ac4b751978b1e2c42864e4dcda9bfad8add5dd7de88939fb5fb0cac95f8",
-      "newHash": "6eef8ed995c3e16d90cd04dc8b271951391b50686025176e61f1f7eb81d0b9ec",
-      "title": ""
-    },
-    {
-      "id": "PC-PREMIUM-4K-05",
-      "url": "https://www.samsung.com/fr/memory-storage/nvme-ssd/9100-pro-4tb-nvme-pcie-gen-5-mz-vap4t0bw/",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "9fb7dc6795e74c4ef218ac2ef50bdb861ee80e396ff41c8b9e339dc071f52762",
-      "newHash": "f631378e1c30b0ea65905237e47d20f59c00986fffacb076c0ec8e4cdfcd693e",
-      "title": "SSD Interne 9100 PRO PCIe® 5.0 x4 - 4 To (MZ-VAP4T0BW) | Samsung FR"
-    },
-    {
-      "id": "PC-PREMIUM-4K-08",
-      "url": "https://www.fractal-design.com/products/cases/north/north-xl/",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "ee2241407e44345ae38439363581f335beea936ad3287c73bc8599fc329af6dd",
-      "newHash": "0ea55ac80b66394325e3f72229cc49d4f718f153a8394250bf296734fceb97c7",
-      "title": "North XL Chalk White Mesh | Fractal Design"
-    },
-    {
-      "id": "PC-ULTIME-03",
-      "url": "https://www.asus.com/fr/motherboards-components/motherboards/proart/proart-x870e-creator-wifi/",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "396ef0ddcde00a102b9958b370a28879fcbff77f7106ed3e479605971a7f341b",
-      "newHash": "4e3679fceffcd2ba068cf9cda5c0791a3007c4de1f1b7338d1df543dfe346c7a",
-      "title": "ProArt X870E-CREATOR WIFI｜Cartes mères｜ASUS France"
-    },
-    {
-      "id": "PC-ULTIME-04",
-      "url": "https://www.corsair.com/fr/fr/c/memory/ddr5-ram",
-      "detectedAt": "2026-12-05T13:30:41Z",
-      "oldHash": "5bcd81afa7b5e6f4594fb2ee0a46854c9b48671b0fb7e294e54f4c000a72bad3",
-      "newHash": "ace9866f4c4eecc8a66519060db58cc2b49bca2bbfd40a61e7d8a47cbefc8aea",
-      "title": "Mémoire RAM DDR5 | Mémoire gaming DDR5 pour ordinateur | CORSAIR"
-    },
-    {
-      "id": "PC-ULTIME-06",
-      "url": "https://www.seagate.com/fr/fr/products/nas-drives/ironwolf-hard-drive/",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "82e32683f8bc85c9839fdc00b92620977edb1ece4ded986fbbac013deac3a12d",
-      "newHash": "0a2d7396a3bf94fcdb81a3afd2e6bbf815bf0b7f293469baf3fbc13b4f91ef7e",
-      "title": "Disques durs NAS Seagate IronWolf (stockage NAS) | Seagate France"
-    },
-    {
-      "id": "PC-ULTIME-07",
-      "url": "https://www.arctic.de/en/Liquid-Freezer-III-Pro-420/",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "478c84aa2c5d95feb1702ef2e9bb646e0345913d15ee75ea01a8d6a847d47688",
-      "newHash": "44c7bc1df53e4de2c8d52f297c500fa25ac5b125151fbdf2bd0a4a898d49ea57",
-      "title": "Liquid Freezer III Pro 420 | Multi Compatible All-in-One CPU Water Cooler | ARCTIC"
-    },
-    {
-      "id": "PC-CREATEUR-09",
-      "url": "https://www.fractal-design.com/products/cases/define/define-7-xl/",
-      "detectedAt": "2026-12-05T13:30:39Z",
-      "oldHash": "6d4debb9686b2c1187ad91a5c2f2185144967d5071777c4b4134241b63ac896c",
-      "newHash": "bd7287a595ca46a2059e5e5f46b7de6c159ba31a72e282b86a238288d7b3d98f",
-      "title": "Define 7 XL Black - Light TG | Fractal Design"
-    },
-    {
-      "id": "PC-POLYVALENT-05",
-      "url": "https://www.samsung.com/fr/memory-storage/nvme-ssd/990-pro-2tb-nvme-pcie-gen-4-mz-v9p2t0bw/",
-      "detectedAt": "2026-12-05T13:30:40Z",
-      "oldHash": "458caa61230deeeaf7d193918359bcb7afb932db2821f0e995aa5ea5341d5544",
-      "newHash": "adea9fa73c49e07fb871ad464bb25884a05afac51f9aaa9bc9035bb41d7bb474",
-      "title": "SSD 990 PRO NVMe M.2 PCIe 4.0 - 2 To (MZ-V9P2T0BW) | Samsung FR"
-    },
-    {
-      "id": "PC-COMPACT-03",
-      "url": "https://rog.asus.com/fr/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/",
-      "detectedAt": "2026-12-05T13:30:41Z",
-      "oldHash": "e42ad1f010e33bebd1a6325a7e24bd0b82f5462fe1f1174bee96b11650cb7078",
-      "newHash": "8245b024be61e0f17f22fdf8981ed2c2c5f10ad0acf4edbb095a3f727ea1f2d5",
-      "title": "ROG STRIX B850-I GAMING WIFI | ROG Strix | Gaming Cartes mères｜ROG - Republic of Gamers｜ROG France"
-    },
-    {
-      "id": "PC-COMPACT-04",
-      "url": "https://www.gskill.com/",
-      "detectedAt": "2026-12-05T13:30:40Z",
-      "oldHash": "c27d8779c5ce88765b5dbea9a8699a8d907538e7a19aa42975c7d0ae96621eec",
-      "newHash": "c5a20a5a190bb72a70e8ee575f455ff6cd3f7c50a6223c63bc7b071cbb4ea6f2",
-      "title": ""
-    },
-    {
-      "id": "PC-COMPACT-08",
-      "url": "https://www.fractal-design.com/products/cases/terra/",
-      "detectedAt": "2026-12-05T13:30:40Z",
-      "oldHash": "cad6bebca093f6e46e431b461e6054199e24b6801ad9f7b0d82bea27837a5bc9",
-      "newHash": "d1b5f43774d061f5fe2c489da2ff961d541e4ab0aefc7af908e960d853339192",
-      "title": "Cases | Fractal Design"
-    },
-    {
-      "id": "TECH-PC-PROCESSEUR-POLYVALENT-BEST",
-      "url": "https://newsroom.intel.com/client-computing/intel-announces-new-intel-core-ultra-200s-plus-series-desktop-processors",
-      "detectedAt": "2026-12-05T13:30:42Z",
-      "oldHash": "10916a23460499feb4b5905aa12ee8024c8948c1f381f1a4bfe9f4fd5e2e421c",
-      "newHash": "e9f15f6f8987059de75569a2141b345bb88bfac769d2e3f3754d4104fcc3a9e1",
-      "title": "Intel Announces New Intel Core Ultra 200S Plus Series Desktop..."
-    },
-    {
-      "id": "TECH-PC-CARTE-MERE-AM5-Q-P-BEST",
-      "url": "https://www.asus.com/fr/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/",
-      "detectedAt": "2026-12-05T13:30:43Z",
-      "oldHash": "1df13e6f0356ec4c0dc820ccc847220ededd1b9885c7a7c9b96d609139b6a6a9",
-      "newHash": "cc67d95f226e489c5426428194965bdf8e38fb8e2bcbe3fbd0e9915fa8da0052",
-      "title": "TUF GAMING X870E-PLUS WIFI7｜Cartes mères｜ASUS France"
-    },
-    {
-      "id": "TECH-PC-MEMOIRE-GAMING-VALUE",
-      "url": "https://www.crucial.fr/memory/ddr5/cp2k16g60c36u5b",
-      "detectedAt": "2026-12-05T13:30:41Z",
-      "oldHash": "626b88c1ea80e381b0e32bd9c4b9a52abcd5d5f6afa6de240192a90715b9099b",
-      "newHash": "143a3a866409fe0cfcf7b363c466eb43a3837b81a7abf1960891da4e6781162b",
-      "title": "Request Rejected"
-    },
-    {
-      "id": "TECH-PC-ALIMENTATION-Q-P-BEST",
-      "url": "https://seasonic.com/vertex-gx/",
-      "detectedAt": "2026-12-05T13:30:41Z",
-      "oldHash": "1bfd2170a23797ee9bc0e9acd351b7f3d9bc6cbc049041f1a236dbac114636f3",
-      "newHash": "3f63378c9b46af46eb76f451a96615c7410c89927f6cafc2370e9e6c22882712",
-      "title": "VERTEX GX ATX 3.1 - Seasonic High Quality Power Supplies"
-    },
-    {
-      "id": "TECH-PC-REFROIDISSEMENT-LIQUIDE-VALUE",
-      "url": "https://www.arctic.de/en/Liquid-Freezer-III-Pro-360/",
-      "detectedAt": "2026-12-05T13:30:49Z",
-      "oldHash": "fbe91209fddf4cc28d2ba2786d9670b8901ba7e2995a8db06b813d16c5eaae29",
-      "newHash": "e87d650a3e5c43a1619eebd561fe1d554bb7bed97f904efb953b947e1aa5f191",
-      "title": "Liquid Freezer III Pro 360 A-RGB | Multi Compatible All-in-One CPU Water Cooler with A-RGB | ARCTIC"
-    },
-    {
-      "id": "TECH-PC-BOITIER-PREMIUM-VALUE",
-      "url": "https://lian-li.com/product/lancool-217/",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "d3692f0b19f50eacde2bfc85f802214bb1fff5dc16a7fb8427ea7d122514970b",
-      "newHash": "25bf324a05f32ac77bd7bc4fa421a7bea04a5632b421c35267694c93b528da46",
-      "title": "LANCOOL 217 - LIAN LI is a Leading Provider of PC Cases | Computer Cases"
-    },
-    {
-      "id": "TECH-PC-BOITIER-Q-P-BEST",
-      "url": "https://lian-li.com/product/lancool-207-digital/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "ccc07b88ffce4f93d6dbef0db66562bbbe3b49b7efd23a5decbe47a339474535",
-      "newHash": "106299b3e9d5c9a6263ef73ae26b3dbe7da3a1dfa3d35be5d996389f6689d1d2",
-      "title": "LANCOOL 207 DIGITAL - LIAN LI is a Leading Provider of PC Cases | Computer Cases"
-    },
-    {
-      "id": "TECH-PC-PATE-THERMIQUE-BEST",
-      "url": "https://www.thermal-grizzly.com/en/kryonaut-extreme/s-tg-ke",
-      "detectedAt": "2026-12-05T13:30:44Z",
-      "oldHash": "db586bff5e4bc8be7fe7f973e029d47b00968a0a5bb49fd2cbceb8af120708ec",
-      "newHash": "b84f5e2ff0a892de53d89cbe5c8467a97fbc319c24b64099685dedfab38489a4",
-      "title": "Thermal Grizzly Kryonaut Extreme Thermal Paste"
-    },
-    {
-      "id": "TECH-PC-PATE-THERMIQUE-VALUE",
-      "url": "https://www.arctic.de/en/MX-6/",
-      "detectedAt": "2026-12-05T13:30:50Z",
-      "oldHash": "1bf67c99dc2f858bd01617158141025b55c92c747912100e1aae001de23d3680",
-      "newHash": "865fb126d24a09ef95c8ad896cee1a4af511839b7325d7e5619457629ac079e5",
-      "title": "MX-6 | ULTIMATE Performance Thermal Paste | ACTCP00079A | ARCTIC"
-    },
-    {
-      "id": "TECH-PC-CARTE-SON-DAC-BEST",
-      "url": "https://rme-audio.de/adi-2-dac.html",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "a90f32ab2fc06b5072091732650922ac3fb685353242d11994fb8f1fb9f6d36e",
-      "newHash": "47ca586ca67fcd096ef74c5ed93c4a34212b0d4214933fd4b9a08099a775bd4d",
-      "title": "ADI-2-DAC FS - RME Audio Interfaces | Format Converters | Preamps | Network Audio & MADI Solutions"
-    },
-    {
-      "id": "TECH-PC-CARTE-SON-DAC-VALUE",
-      "url": "https://www.fiio.com/k7",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "62f3917684d5589eef3ecf304f6c2a7f2dee3855b55ecaba17e0ae1d1392312c",
-      "newHash": "dfe8184ea38ebc49f4d80d8d95cf5bad3c47f810186aab0d95a6439cb0d5aaa9",
-      "title": "Desktop DAC and Amplifier K7/K7 BT"
-    },
-    {
-      "id": "TECH-PC-CARTE-DE-CAPTURE-BEST",
-      "url": "https://www.elgato.com/fr/fr/p/game-capture-4k-pro",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "c1f7bf2efdb4ca5313801e4ff16ece3825c44f84ad826d3ff00197b6df7f2b2c",
-      "newHash": "eee5e67a667ef2d303c0de8074caff949298d6ec84618b80e08e8a5051d14d7f",
-      "title": "Game Capture 4K Pro | Elgato"
-    },
-    {
-      "id": "TECH-PC-CARTE-DE-CAPTURE-VALUE",
-      "url": "https://www.elgato.com/fr/fr/p/game-capture-4k-x",
-      "detectedAt": "2026-12-05T13:30:45Z",
-      "oldHash": "5d13b4d38821c6c96866e982d833b3d0778c587006a9898e34b557a1c7d3f4e4",
-      "newHash": "11a636ad285131baac5cf007e5a0bac05353bb13575bf9838aaebdba9ca65c80",
-      "title": "Game Capture 4K X | Elgato"
-    },
-    {
-      "id": "TECH-PC-CARTE-RESEAU-BEST",
-      "url": "https://www.asus.com/fr/networking-iot-servers/wired-networking/all-series/xg-c100c-v2/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "0a805097bc29accd4210be4a6f648fada803df7ec613cc5e271c56f2d0c7f0c9",
-      "newHash": "b68c6b883af2333829cbb3f5d618674dba26fd4b3a91495d62733889778e8940",
-      "title": "ASUS France"
-    },
-    {
-      "id": "TECH-PC-LECTEUR-OPTIQUE-ARCHIVAGE-VALUE",
-      "url": "https://www.asus.com/fr/motherboards-components/optical-drives/external-blu-ray-drive/bw16d1hu-pro/",
-      "detectedAt": "2026-12-05T13:30:50Z",
-      "oldHash": "1261f5c1eb048fd6d11012287d52ff395eeb8643ca8ad56d8be79527ab642a53",
-      "newHash": "44882008f5b2326b62a6c00ca55eeb4ba854dc4008d66b15971eb3b118a284f0",
-      "title": "External Blu-ray Drive｜Lecteurs optiques et graveurs｜ASUS France"
-    },
-    {
-      "id": "TECH-PC-CONTROLEUR-HUB-INTERNE-BEST",
-      "url": "https://www.corsair.com/fr/fr/s/icue-link",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "a0f26530a068cc457098a282c8b8e0e6d05734266fe71e30b307faaf67fafac0",
-      "newHash": "96f6f415f93d7a179cc7ce4d17ddf6e16fe2a6785aa678afa449650536a3efb3",
-      "title": "CORSAIR iCUE LINK Smart Component Technology"
-    },
-    {
-      "id": "TECH-PC-CONTROLEUR-HUB-INTERNE-VALUE",
-      "url": "https://nzxt.com/product/internal-usb-hub-gen-3",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "0c7036e80c066dde9385fb7a860039700605e32f56ca6399c114a3216f24c0c0",
-      "newHash": "d204ba0b23c75c7c304daab51b9119c796d000f2017804a617b1e6cfbe3aae9d",
-      "title": "NZXT | Internal USB Hub | 4-Port USB 2.0 Expansion"
-    },
-    {
-      "id": "TECH-AUTO-F3468EA93AA3",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-wardogs/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "8fe1c51d2228c6426d2db900533af91e05dadec0db68bb317646ff9d63413838",
-      "newHash": "a15145793db59a6e2d14b9979ba4c3dd489c3adb6e88868f638a84b345a65986",
-      "title": "GFN Thursday: ‘WARDOGS’ on GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-838B591AEB10",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-september-2026-games-list/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "6d0bc8383fa1d62cd2f705735610e8e374382d47492a2143874f9aff2b6f9c28",
-      "newHash": "927dd0c0d90d12bfc96f06a5d2aad34b6042ad5db82f4130dab3c6dc82206ce8",
-      "title": "GFN Thursday: DLSS 5 and September Games | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-04812389539E",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-aniimo/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "d3a42b95249554e26816bc0ce6e905b2faa75c9ac2a26d3d540545ddcebccd27",
-      "newHash": "1b20330252270523eb79b5813620bdc8174999c2b97dfd83272da566c72cc138",
-      "title": "GFN Thursday: ‘Aniimo’ on GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-7A97EF45EF5F",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-control-resonant/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "674314e7b98eb82d662b0a7fcd92de3cec79ad5d6dde03b91a52f9102261eead",
-      "newHash": "69e015eb25cdaa05cf18830921ca88dac27d001c05f756d34b7dcb41132b306d",
-      "title": "GFN Thursday: 'CONTROL Resonant' | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-77852FB24237",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-october-2026-games-list/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "c9bf0d9cfddafff54c35c9e85f905e5491563920268ae92184aeadc9e8a05bae",
-      "newHash": "eacaba38a6f713e10c67a65f3d2c33a183d59fd8bce3591fc52bdb0a3028e582",
-      "title": "GFN Thursday: GeForce NOW October Games | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-22621A26CA48",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-gears-of-war-e-day/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "29434faa952d551379cb83d4d41afe54fcccea9b7fdf59854abe5f38d25749db",
-      "newHash": "000bcf7def1a271ce416a269e5fc9ee0abe1465c6f3ebe8bb91d0e3ff0905403",
-      "title": "GFN Thursday: 'Gears of War: E-Day' GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-F52687297C33",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero/",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "ccb4113c152fb0cc3cceb85b00e430ad68bbbaa216a42635165da9191937c773",
-      "newHash": "6b0c6a698c4f1da77df5b97665a471307bcd10b4c6729947eec01eada0b4cab7",
-      "title": "GFN Thursday: ‘Phantom Blade Zero’ GeForce NOW | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-AUTO-42899CB2010A",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
-      "detectedAt": "2026-12-05T13:30:46Z",
-      "oldHash": "fe1738e6365700380c72f64ee7ca3fa5cb223255a78914bd9355dd49963237fe",
-      "newHash": "bca14d0963244b7fcac5f0d5c489f64be12c70285198f0038802f6d9c3417974",
-      "title": "GFN Thursday: ‘Dawn of War IV’ Is Coming | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-COMPUTERS-ULTRAPORTABLE-WINDOWS-VALUE",
-      "url": "https://www.asus.com/fr/blog/first-look-new-asus-laptops-at-ces-2026/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "3eeddf004bd6c3e07974875a352fb9e59477f72342d1653d37b474691edff239",
-      "newHash": "212d1049265ed686f4628fc564ee5965408ebf12981add858da4c50f56188a4f",
-      "title": "Nouveaux PC ASUS au CES 2026 : aperçu complet｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-ULTRAPORTABLE-MAC-BEST",
-      "url": "https://www.apple.com/fr/mac/",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "bc9ad0d787d4b1e845c75646b1bc616ad6fd43d4b1650cf146d02cdb57ff5516",
-      "newHash": "42e95b08ae47c586bb2307dd09b761244a498809f7e4466b338b56f2981f58d4",
-      "title": "Mac - Apple (FR)"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-PREMIUM-VALUE",
-      "url": "https://www.lenovo.com/fr/fr/yoga/",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "d88967a93e99530262cdaed53c7a321173e8102c3cb92dd0f40a84bff49a458c",
-      "newHash": "c1cedd34054866cb13aebd48d7c854f00bb5e4e14529619561973c8a51287ed8",
-      "title": "Série Lenovo Yoga | Yoga Book, Pro, Slim, AIO, portables et PC 2-en-1 | Lenovo France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-GAMING-ULTIME-VALUE",
-      "url": "https://www.lenovo.com/fr/fr/legion/",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "fe25480135404ad92e3093499f3b486dfbdf732f431e4ca34769043591b766f5",
-      "newHash": "03c4dea8fab82849a98a8e2019653b175bb297f5c9b63a0b48864f436791117b",
-      "title": "Lenovo Legion : PC Gaming Haute Performance | Lenovo France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-GAMING-FIN-VALUE",
-      "url": "https://www.asus.com/fr/laptops/for-gaming/tuf-gaming/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "7bfa882a07456282dc1037a76f7c6157407f76a5d3e1aad1eb5a0d1aff6e6ac4",
-      "newHash": "916c889308d05e0d22adeeb41a1376da3d5db703e4318aedb9fa11c28bfb66e4",
-      "title": "TUF Gaming｜PC portables｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-CREATEUR-VALUE",
-      "url": "https://www.asus.com/fr/laptops/for-creators/proart/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "9ef5794a7c32b1c689555690be7bff07da5d54e3538f9329635250ebb385e708",
-      "newHash": "321ac60c8666347fbbf3f581541c241ed5a824f10b183ea33102e4ebe076bb63",
-      "title": "ProArt PC portable pour créateur ｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PORTABLE-REPARABLE-VALUE",
-      "url": "https://frame.work/fr/fr/products/laptop13-diy-intel-ultra-1",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "c620a27e25e032e9baa5f8d144a346b19c0cd59c51644ed3772956e0c3a4ff5d",
-      "newHash": "8cf99927e084374f104a6fb796cef810696b9393afde722f2173a1b5801e2bac",
-      "title": "Framework | Configure Framework Laptop 13 DIY Edition (Intel® Core™"
-    },
-    {
-      "id": "TECH-COMPUTERS-STATION-DE-TRAVAIL-MOBILE-BEST",
-      "url": "https://www.lenovo.com/fr/fr/c/laptops/thinkpad/thinkpadp/",
-      "detectedAt": "2026-12-05T13:30:47Z",
-      "oldHash": "c56232b033a96bd44b02f8b961d84ec76c845c445061c641b1b63cc430ea7bc1",
-      "newHash": "9cfe104548fd9ca6e90245454d4549f629e0ea54388e6f89b2f04928640cec32",
-      "title": "ThinkPad P : stations de travail mobiles certifiées ISV | Lenovo France"
-    },
-    {
-      "id": "TECH-COMPUTERS-STATION-DE-TRAVAIL-MOBILE-VALUE",
-      "url": "https://www.dell.com/fr-fr/shop/ordinateurs-portables-dell/scr/laptops/appref=precision-product-line",
-      "detectedAt": "2026-12-05T13:30:48Z",
-      "oldHash": "34d48a733516aede96f19ed8c7c65469b36210321a805c120092e29e9c6ce0b8",
-      "newHash": "f3803370a8f158e5dc9010845a8ba5201d835f90020d1e889097b148571279a1",
-      "title": "Dell Pro Precision & Dell Pro Max Ordinateurs portables et 2‑en‑1 | Dell France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PC-DE-BUREAU-COMPACT-VALUE",
-      "url": "https://store.minisforum.com/collections/amd-series",
-      "detectedAt": "2026-12-05T13:30:48Z",
-      "oldHash": "ea460295bfbb6ffe75067c5d5ddefe7e38fabc6ab5a9093099581af7476edae9",
-      "newHash": "c967a230374e4f4524e6d153ca385f1d45e86b57da3732e7bdbaae4d27a06938",
-      "title": "MINISFORUM AMD Ryzen Series | AI Mini PCs & Workstations"
-    },
-    {
-      "id": "TECH-COMPUTERS-CHROMEBOOK-VALUE",
-      "url": "https://www.asus.com/fr/laptops/for-home/chromebook/",
-      "detectedAt": "2026-12-05T13:30:53Z",
-      "oldHash": "8c47ca1c03049225124fb4cd6b8aaf1497becbd298b05fa4bdcadfcab811c25b",
-      "newHash": "0b0b25707686089d8e9f9d3cfffd9626d0ab3f3bc841ddecb1cd9e41783ee129",
-      "title": "Chromebook｜PC portables Pour la maison｜ASUS France"
-    },
-    {
-      "id": "TECH-COMPUTERS-PC-FAMILIAL-VALUE",
-      "url": "https://www.lenovo.com/fr/fr/c/laptops/ideapad/",
-      "detectedAt": "2026-12-05T13:30:49Z",
-      "oldHash": "095a91bbaf356a06ee2be3ee426c0e0c94b2374e71e93bdf624dcf2469245861",
-      "newHash": "14927372442bfc040c720a173a210d89d62e822cf0aa87c4c21dea7a99ac5cbc",
-      "title": "Lenovo IdeaPad : PC Portables pour Tous les Besoins | Lenovo France"
-    },
-    {
-      "id": "TECH-AUTO-E5359E13B550",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/",
-      "detectedAt": "2026-12-05T13:30:50Z",
-      "oldHash": "eee89724fa441a50959716df519232eba1aafb7163110ad58612b96fc7e78855",
-      "newHash": "b3e55e81bcef6ef53bddb02185eab3cec227b88eef60862322c70cf0d27e25f4",
-      "title": "Sharpen your study routine with new Gemini Notebook tools"
-    },
-    {
-      "id": "TECH-AUTO-1D19CC772A0D",
-      "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "4bda51e52a849186903570ec8dba428b32676d65a5a353b47055c1cfefb1fcde",
-      "newHash": "4fd5a93f7ffa305a07d8e3450ef6907d0ac0239e9301d2656079d3c7040a0ba7",
-      "title": "Apple unveils groundbreaking MacBook Pro with PROLED XDR Display - Apple"
-    },
-    {
-      "id": "TECH-AUTO-2952348BE6C4",
-      "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/",
-      "detectedAt": "2026-12-05T13:30:50Z",
-      "oldHash": "4a857f50e314bcaae457f9e2f7527af990833242e8e26d24c7fcee59ca259bc4",
-      "newHash": "7bf287d03c9185085c6f94b435b3e9b9b161248f4315e89edb8ef8cd57df2b6b",
-      "title": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games | NVIDIA Blog"
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-ABSOLU-VALUE",
-      "url": "https://www.samsung.com/fr/smartphones/galaxy-s26-ultra/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "304efdbbbcca291fc42197d034645544d94c136392ff7313531b0fc90f1ce147",
-      "newHash": "c1ca20b25db14ad51bd2ae5dcc51e254908d1a9073b86e092905bdac8ca3cac9",
-      "title": "Galaxy S26 Ultra | Caractéristiques | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-PHOTO-BEST",
-      "url": "https://store.google.com/fr/product/pixel_10_pro?hl=fr",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "8db7e8cf2100fa9e010a0c67ff8c1237fa1893e1cda33bc6597c771c86e4a50a",
-      "newHash": "d9cb1659abce14f61b5003a5d156fd493d800aa96f1266d46f8afc632e6d70af",
-      "title": ""
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-Q-P-VALUE",
-      "url": "https://www.oneplus.com/fr/oneplus-nord-5",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "1b1cc1fcbf9e8db78d4e806894b6709682d8cf147b92e41c457bbfbd026055ab",
-      "newHash": "ecda61c962dd070482ca6a6684b682db7d91b1235b79e3b967d820650b413083",
-      "title": "OnePlus Nord 5 - OnePlus (France)"
-    },
-    {
-      "id": "TECH-MOBILE-SMARTPHONE-PLIANT-BEST",
-      "url": "https://store.google.com/fr/product/pixel_10_pro_fold?hl=fr",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "cc7da29bc053d5a74e8a989eb332bdfc89786bb131aaaf40b6d55c57c4910dcb",
-      "newHash": "4e78d995feea9339b599ea9153691e4755ea6ecef7c33c602cc306f4da83c781",
-      "title": ""
-    },
-    {
-      "id": "TECH-MOBILE-TELEPHONE-SIMPLE-BEST",
-      "url": "https://www.hmd.com/fr_fr/nokia-3210",
-      "detectedAt": "2026-12-05T13:31:09Z",
-      "oldHash": "eb5db1040c1d7b319063aec15046115530868b4e194c5a182fa65c709f5a0fe2",
-      "newHash": "5d3d5cc366e7dcb1ca0aec60e9e3da648e07563e71b171820e6fbec1b9f6a062",
-      "title": "HMD"
-    },
-    {
-      "id": "TECH-MOBILE-TELEPHONE-SIMPLE-VALUE",
-      "url": "https://www.hmd.com/fr_fr/feature-phones",
-      "detectedAt": "2026-12-05T13:30:53Z",
-      "oldHash": "7c1fb0d08dfed2207d27d661f9475d672381d63e8bf6267f8b522ee940d9b6fa",
-      "newHash": "4d9b8a753ac289d30c56174fa376f10a7c1bb8c7dd0625101e8084946e23ac30",
-      "title": "Feature Phones by HMD. Compare Basic Mobiles by Price"
-    },
-    {
-      "id": "TECH-MOBILE-TABLETTE-ANDROID-BEST",
-      "url": "https://www.samsung.com/fr/tablets/galaxy-tab-s/",
-      "detectedAt": "2026-12-05T13:30:51Z",
-      "oldHash": "dcae46362e14d77e4b2cfeda87611cece6ff1d581d1b60f161b38a6d50095934",
-      "newHash": "7d40642f8531921b84e6dfe1185bbd7e3b969eab73850292d94d5cb85d3d3cc6",
-      "title": "Tablettes Tactiles Samsung Galaxy Tab S | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-TABLETTE-ANDROID-VALUE",
-      "url": "https://www.samsung.com/fr/tablets/",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "7a47a8c719e94773f5198c68546ba340ffcdb628c138e08ffd1a8f4f46769d16",
-      "newHash": "25a379eb9e5110e316acc830c41666cd8709d80fc400b32ef29b656d0dd4f4dc",
-      "title": "Tablettes Tactiles Samsung Galaxy Tab Android | Samsung FR"
-    },
-    {
-      "id": "TECH-MOBILE-TABLETTE-FAMILIALE-VALUE",
-      "url": "https://www.mi.com/fr/pad/",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "7ce686fe60ecfc01f3d4f3c9dfb85a4dfa3064a4b2cfc0c90924a326e6cad3ad",
-      "newHash": "128f78aa802d7823e92aacb3d95c1983447405d1261f54c3e92f6bd178a15346",
-      "title": ""
-    },
-    {
-      "id": "TECH-MOBILE-LISEUSE-NOIR-ET-BLANC-BEST",
-      "url": "https://fr.kobobooks.com/collections/ereaders",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "681221e31e5e0fea30157adfbd2dac0e3b4f6deb2ed62f0ecfc0aebd454296d9",
-      "newHash": "d826b76b0459a91b6e6756ed60b228e2e9c2e7596bee01c2538f89074ec670b8",
-      "title": "Liseuses | Rakuten Kobo Boutique Liseuse France"
-    },
-    {
-      "id": "TECH-MOBILE-LISEUSE-NOIR-ET-BLANC-VALUE",
-      "url": "https://fr.kobobooks.com/products/kobo-clara-bw",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "9dc3d26d9ed1dc63259cc6c570b33b706916c4581087a2570f16cc8d9938d639",
-      "newHash": "b28049861fb89e8b7b8c73cd3dbd6fffe59129d242ac8a96dbb61df9fadd0809",
-      "title": "Kobo Clara BW | Rakuten Kobo Boutique Liseuse France"
-    },
-    {
-      "id": "TECH-MOBILE-LISEUSE-COULEUR-VALUE",
-      "url": "https://fr.kobobooks.com/products/kobo-libra-colour",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "21a957f7833038e033dacbf11ad85b6cc4e1ac4e842d6414a1501e5b634e5c64",
-      "newHash": "657a53d9adb0b0d17e93b3e64d1ce3a2a86b3d98dfb732e07e3dacb50c755870",
-      "title": "Kobo Libra Colour | Rakuten Kobo Boutique Liseuse France"
-    },
-    {
-      "id": "TECH-MOBILE-CARNET-NUMERIQUE-BEST",
-      "url": "https://remarkable.com/products/remarkable-paper/pro",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "b7140abbd8cea54abd0b0cfc3cac51dcaf1cab75b971824e69638646d2569707",
-      "newHash": "c2d3cf91216cf8e3198fa17aaa915a3d85c114d88cb5e93d64969447aac2e0fa",
-      "title": "reMarkable Paper Pro | reMarkable"
-    },
-    {
-      "id": "TECH-MOBILE-CARNET-NUMERIQUE-VALUE",
-      "url": "https://shop.boox.com/products/noteair5c",
-      "detectedAt": "2026-12-05T13:30:52Z",
-      "oldHash": "ddd9415bbe11d7afdcd3ea231b6744e3553ac6c1d5fdcc36162f3913247035f0",
-      "newHash": "e501c671dcfabfbb70f717b868cc3a5d9ddd1a8640e36c7052aa9c648e5cf6f3",
-      "title": "BOOX Note Air5 C — 10.3\" Color E-Ink Tablet with Android 15 | BOOX Store – The Official BOOX Store"
     }
   ]
 }
