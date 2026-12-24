@@ -1,20 +1,1294 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:15:45Z",
+  "updatedAt": "2026-12-24T11:56:32Z",
   "catalog": "activities",
   "count": 250,
   "records": [
     {
       "source": "OpenStreetMap / Overpass",
-      "area": "Saint-Cyprien",
+      "area": "Paris",
       "status": "source-error",
-      "reason": "https://overpass-api.de/api/interpreter: <urlopen error [Errno 101] Network is unreachable> ; https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)"
+      "reason": "https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway ; https://overpass.kumi.systems/api/interpreter: HTTP Error 504: Gateway Time-out"
     },
     {
-      "source": "OpenStreetMap / Overpass",
-      "area": "Boulouris",
-      "status": "source-error",
-      "reason": "https://overpass-api.de/api/interpreter: <urlopen error [Errno 101] Network is unreachable> ; https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)"
+      "id": "ACT-CABOURG-001",
+      "url": "https://www.cabourg.fr/",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "a6821085f607170db5ea92ee094f4260d1e2325775345d03519e4ee1bfca33c0",
+      "newHash": "b5617b9972e9f8799d49453edf9163019bc46c8d54232eb59dd9701f6a4e5a0a",
+      "title": "Accueil - Site officiel de Cabourg"
+    },
+    {
+      "id": "ACT-CABOURG-030",
+      "url": "https://www.normandie-cabourg-paysdauge-tourisme.fr/",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "9a635ff0da56ffac14438df4bd969c4ff88b9097e8cb1cd6cbd27eaae17bb3cf",
+      "newHash": "8eef962dc39d17398179ac38291adb673aa2521bd3f053df4d963ceb62a713a7",
+      "title": "Normandie Pays d'Auge, le site de tourisme du Calvados"
+    },
+    {
+      "id": "ACT-CABOURG-043",
+      "url": "https://www.normandie-tourisme.fr/preparer-son-sejour/a-voir-a-faire/",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "575d1ecf6c0ccaa971d494b26da88103540a9c35007b2412d58dfc2a3b9554b7",
+      "newHash": "5b9920849b4c2e5504cfb5722929921b65986f404a1d669e27145b0b506322fa",
+      "title": "Activités, musées et sites naturels à visiter - Normandie Tourisme"
+    },
+    {
+      "id": "ACT-CABOURG-047",
+      "url": "https://www.caenlamer-tourisme.fr/a-voir-a-faire/visites-et-activites/",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "1d63c9bb2d7a26c2fb0b25d90be1cd792a9dce0f4bb6b4a731a084c6d61b2f18",
+      "newHash": "410ed43e464bf7d60841c7ac363a1f3978162f955eac96d260e4ee32074dee46",
+      "title": "Visites et activités - Caen la mer Tourisme"
+    },
+    {
+      "id": "ACT-CAB-AUTO-190D8D915148",
+      "url": "https://www.openstreetmap.org/node/1785206379",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "5fc21ffd01af57c95840e7a3b4a92efe7596849fd8c3b20ce7de4aeb1a5465c2",
+      "newHash": "c4772017f5b0bf58e5681c75cdb4c8f65cbbae6d2a764b5763c763d84afb3aa7",
+      "title": "Node: ‪La Flamme‬ (‪1785206379‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-FE8ED91EB454",
+      "url": "https://mba.caen.fr/",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "309ec82f0e46b275551a59f0b6934955c204f3fe7ddd847fbd6a9968e21ca544",
+      "newHash": "dabb6eac766334c26f88c600228e4dd328e36973546adc032a7016393a79eb65",
+      "title": "Musée des Beaux Arts de Caen"
+    },
+    {
+      "id": "ACT-CAB-AUTO-878BF3139AEC",
+      "url": "https://www.openstreetmap.org/node/2046174410",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "ec05a3c31a786348d5a3481214bd99f0422f2242442b5eff57905838827ab290",
+      "newHash": "e1d9887d752171eb3b446989077a0dd562237397b3d4acf61a8c63a4ac7c67fb",
+      "title": "Node: ‪Louis XIV‬ (‪2046174410‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-96762E4C1AAD",
+      "url": "https://www.openstreetmap.org/node/4875713272",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "fd0f3e68247405cc23f311786a2d31076e6139734966633dbc34eda5e419f940",
+      "newHash": "4bf75906f61f39f4ca0382733c9c401eb4af6113bc8c011f6da41708e1bda1fa",
+      "title": "Node: ‪Haras de Varaville‬ (‪4875713272‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-755F4BE95095",
+      "url": "https://www.openstreetmap.org/node/1901784364",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "02b5cfb631e4199ff8f09f3e99b673c054e6f18225cc9c4ec8907d0f2ee247aa",
+      "newHash": "6b357e2ac8380052605a346d69d5528fb47c5e49d2f35639e685364ebf579106",
+      "title": "Node: ‪Méridien de Greenwich‬ (‪1901784364‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-2DF88B24F836",
+      "url": "https://www.openstreetmap.org/node/4856015936",
+      "detectedAt": "2026-12-24T11:56:06Z",
+      "oldHash": "de619cbdda8fc3873230c18af19e7be43f87117a5722845fdfdf205132f74c5b",
+      "newHash": "9ac21c61fb4edecf8e0703a499b8e8745d486e35655e78c392e460c186593290",
+      "title": "Node: ‪Manoir de Tourpes‬ (‪4856015936‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-64D8C7342758",
+      "url": "https://www.openstreetmap.org/node/2806371031",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "dc6017894e22913caad0099dbcfb1672954bf8a9c7405665678cc25150c92690",
+      "newHash": "1e99081b98bd467fe73b6b95564055d5088f6a6e02225255460b0a55ec7a0e89",
+      "title": "Node: ‪Monty Montgomery‬ (‪2806371031‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-7141AFF8EA9A",
+      "url": "https://www.openstreetmap.org/node/4859842923",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "5a2abc7ee8f648c2cb6a5cd8fe68df5759a98215789661b48af69abdc4f4678a",
+      "newHash": "17c594e7291a62eeeca692ac855261ab4de7ee855ca056accc0020df47752141",
+      "title": "Node: ‪Site archéologique de la maison forte du Ham‬ (‪4859842923‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-EA3A5BF4CE73",
+      "url": "https://www.openstreetmap.org/node/2610724778",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "da16be4fdd45d9ef6eb3e82c910274064d4c80dd68f454e125843fb25e1155ea",
+      "newHash": "6edd136cac4aaaa50b956c30543c4b81552c4273753ebe386b5b452544eaacbf",
+      "title": "Node: ‪Château du Heaume‬ (‪2610724778‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-DF3B60646150",
+      "url": "https://www.openstreetmap.org/node/7666880832",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "644329f2745268dcfb6379466b0f0dccf26bd2e504e717163b0bdb64b1070fd5",
+      "newHash": "c823669f8186d8b77cc4c5e7cd862012761f50bb1ae4423fac318dfb3e9bd215",
+      "title": "Node: ‪Monument Signal‬ (‪7666880832‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-CE8A8722D28D",
+      "url": "https://www.openstreetmap.org/node/2610724865",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "fa7fac4f1b153ce3f926ab5a2ffe9b9c08e0def0f6156f18514f8d69125351eb",
+      "newHash": "b92c288004fcfd546a3a2008bb94e2f6a83133a2801a16840e9b13eb98bc2e5b",
+      "title": "Node: ‪Château de Guernon-Ranville‬ (‪2610724865‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-50419094E269",
+      "url": "https://www.openstreetmap.org/node/4451922842",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "014643d3ca4da1fea2f3dd85115cff810f11366d32899d93e7f358c46f076f11",
+      "newHash": "2995209f9f100810033ed6a0918125183fd907debefb3264c53324787c468ad7",
+      "title": "Node: ‪Motte féodale d'Annebault‬ (‪4451922842‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-1859C096A4AC",
+      "url": "https://www.openstreetmap.org/node/4875713290",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "51895ac42fa0d5c75bb03863921867ed4e3238c762be4374e68c2943edfb1126",
+      "newHash": "47fbf6a267a45cb902d3a28a614a054fd609d8efec4fce9699ad2c5b8713b07b",
+      "title": "Node: ‪Villa Sayer‬ (‪4875713290‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-FEE512597AB0",
+      "url": "https://www.openstreetmap.org/node/4859354338",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "72218de1b96eb03f6280bac869b9fa54cb3cb7d4909a69a3462e028ed49cd522",
+      "newHash": "a5291cfc220e375da8bc6832e3e1a39084d0fcd587cfdda42be9daf57269a639",
+      "title": "Node: ‪Manoir de Prébois‬ (‪4859354338‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-7622E953941A",
+      "url": "https://www.openstreetmap.org/node/4859842926",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "6faf08256296b73dc82266cd5b28a6ac9d2cbe9d79c722de81515156f1b279c1",
+      "newHash": "0558f9cd9ff8687e50274bb8b6966ea19187147ad4773d2619b2d8d6b65507e8",
+      "title": "Node: ‪Motte castrale de la Cour des Domaines‬ (‪4859842926‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-A3F0414E8E92",
+      "url": "https://www.openstreetmap.org/node/4859354337",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "78a2304595f23661e5ae1a369ec02fe2d072cb60842811322e76533fe2ae50d2",
+      "newHash": "d610583acc8c12045a915b84cdddefc613121807947693c0c203358e701d902c",
+      "title": "Node: ‪Manoir Le Lieu Calice‬ (‪4859354337‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-44E800D0B623",
+      "url": "https://www.openstreetmap.org/node/4859449314",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "21fd27584598d11deeeddb2a1950d5b43418b4efd931bff7180427e0bafd3abc",
+      "newHash": "5f81f7689eb02ef1d81f71208d6ddc0e3d0378c0fdc40293f140873231941668",
+      "title": "Node: ‪Manoir des Groisilliers‬ (‪4859449314‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-D90226C096D1",
+      "url": "https://www.openstreetmap.org/node/4856015937",
+      "detectedAt": "2026-12-24T11:56:07Z",
+      "oldHash": "83cbb5d54a635cdb03d3f888936d0f44bd4261f2e4753d98481ab13aa373d32b",
+      "newHash": "7f03970a87a6d85534534d664a3cd7af0882167a084884be9e45236f1e3f3778",
+      "title": "Node: ‪Manoir de Glatigny‬ (‪4856015937‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-3F80EB15D820",
+      "url": "https://www.openstreetmap.org/node/4875713280",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "1a8d8ff5a02e8381a69ec4bf61e181c80d5045ecfeb8a8b35259bba2d39d3a18",
+      "newHash": "6bd61ad689b9fb983f274de585b971b5c1e9166bd812588ec36ed341c6fb51e1",
+      "title": "Node: ‪Ancien prieuré‬ (‪4875713280‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-0F3E4FA635F7",
+      "url": "https://www.openstreetmap.org/node/9634497749",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "9da95271681b51badbbfe5788f28d542ddcbf735f2289b6b64f7b778406332c7",
+      "newHash": "8e3199340c8450bec2c7d65df110463a1eff232e61b050e9666f2ec2a4d0fbed",
+      "title": "Node: ‪Les Pierres Branlantes‬ (‪9634497749‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-7A5BD8767C7F",
+      "url": "https://www.openstreetmap.org/node/1912464484",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "642b8b0ed579af9a11fb4390d273d9851cd265dbff5de607a52365281fa5951f",
+      "newHash": "dd623f883b6b078a9324f9df19abf59fd6899aa6cda4af3268de3f12e7bfb7fe",
+      "title": "Node: ‪Manoir d'Émiéville‬ (‪1912464484‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-72D42F70EB86",
+      "url": "https://www.openstreetmap.org/node/4859842936",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "050a77a86c488d6728330b16de3833210155fc2fa351091a121d2f811f88ef9c",
+      "newHash": "a7fdf4c00a1dab210c06a907113f78c2d4b56b24d677bf6fe6355806675f2a7a",
+      "title": "Node: ‪Ferme de la Vallée‬ (‪4859842936‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-32BC73CDA26E",
+      "url": "https://www.openstreetmap.org/node/4859449304",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "b51ede9fff226ee3caaceb618e6ff410a1c21161db9e67e538b79f2613012a5f",
+      "newHash": "d34788b4cf61cc80868dac9e71419b6297f615fdb717a017b2293736a14aca5f",
+      "title": "Node: ‪Manoir‬ (‪4859449304‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-5FF349DD07C4",
+      "url": "https://www.openstreetmap.org/node/4853753706",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "7ac7510ef1655ce3f695dc939b91e1d4ea4c07a6ad7ad37c1dcc3863eeddada0",
+      "newHash": "81c4113c466920accbdebfe2397c0450499a27680be1c434c5695ccaf01057f6",
+      "title": "Node: ‪Restes du château de Guillaume le Conquérant‬ (‪4853753706‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-091FA8F44A7C",
+      "url": "https://www.openstreetmap.org/node/6439426930",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "e976b3e0e83ec65b30258508d3bd03428f7ccf5864390e0f7242a33003204f53",
+      "newHash": "943daebd63a2bb2fabee3bcd8b501cf864e7e6107d474500741eda33625848af",
+      "title": "Node: ‪Pierre de Luc‬ (‪6439426930‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-FB437036F57C",
+      "url": "https://www.openstreetmap.org/node/4859354349",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "9a7b82b7643e93e9199d803e131f4a34e087b43bd9993ecec0eb1b258cff6c48",
+      "newHash": "87bd9f7f355eaa72ab5b40292f0c5ffc6804065c8848879db25b3aab15a42240",
+      "title": "Node: ‪Manoir du Bais‬ (‪4859354349‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-ABD9ED8FE44B",
+      "url": "https://www.openstreetmap.org/node/4859354350",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "4f88379c71c2eb8168dd79d6ac87ae40d5d581161da943d911abdc0752f5b5d6",
+      "newHash": "89150f99f1f155f045c76821e8919d097c9a8b84097c58872942cc497d7849f7",
+      "title": "Node: ‪Manoir Le Montargy‬ (‪4859354350‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-BE723690AD00",
+      "url": "https://www.openstreetmap.org/node/4859354348",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "7e5148dc5d988ebaca3532aba1ab8abce12cfe40123c8dd731d8828ea22450d3",
+      "newHash": "110c75486e9ece57d7068eef3e8f43ba23020b753b45df85990d255c37f9f766",
+      "title": "Node: ‪Manoir des Evêques de Lisieux‬ (‪4859354348‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-CAB-AUTO-1B5133818BC2",
+      "url": "https://www.openstreetmap.org/node/9469113431",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "6130b7adadd41c1a4006e815f5bd5b7d7f950b129eaff529a89e143a8df7e351",
+      "newHash": "1ff5be895ad94ef943acdc9a2771cf1c50758f4fd3096121e35e4f3e5e228605",
+      "title": "Node: ‪Stèle de 1841‬ (‪9469113431‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-013",
+      "url": "https://www.louvre.fr/",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "2b14f53a287ddf5e3eb4014e72688fe3ef6c73960bccae91c2c24a2b65f6f198",
+      "newHash": "1c6b1beb8875d1adb0c61eb9e461847cc8f07792ac0762bd62ca9c58e7351373",
+      "title": "Site officiel du musée du Louvre"
+    },
+    {
+      "id": "ACT-PARIS-085",
+      "url": "https://www.chateauversailles.fr/",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "259cf1c7d70c6590f674f23a98476fda36a81e50814260bf3c15bda2c909907e",
+      "newHash": "493ef0d9eb8306cece12a2adfd9fc5405f68e27305e6fe9ad08cdfb4d6a9b589",
+      "title": "Château de Versailles | Site officiel"
+    },
+    {
+      "id": "ACT-PARIS-094",
+      "url": "https://www.chateaudefontainebleau.fr/",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "ed85a3e65a6653207d07b4a27812992e8858095674d71574a679448804aa8465",
+      "newHash": "8738d659d90129aee0642ad82eddb43c699aeea89b3d092e03bdebedc35dff7f",
+      "title": "Château de Fontainebleau | Site officiel"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-9E62F42354C9",
+      "url": "https://www.openstreetmap.org/node/191031796",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "56eb516abff96a4e8816bf39ae1328f6d45ffe39b0253fa9f27b19e59cb3a61f",
+      "newHash": "4bb748d99c3a5b9a0b0b508f135efbed51b3b20a7b1adabd02814eda6b8451e2",
+      "title": "Node: ‪Point zéro des Routes de France‬ (‪191031796‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-F58D7D0DA0D3",
+      "url": "https://www.mep-fr.org/",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "ce50981835a68071f3903a34433dfe62cb20338aa1ae5d68a6f45f1f020d22a7",
+      "newHash": "fe1fc08d945c8725dfe5d7c4af7d64e8e0fa961e872d496416cbd8e0bb50c7df",
+      "title": "La MEP"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-A5052F4C11D8",
+      "url": "https://www.petitbouillonpharamond.com/",
+      "detectedAt": "2026-12-24T11:56:08Z",
+      "oldHash": "bd00d51890a2831ca49f1b402cabe81c01f740a232310a4dad1e92263fd223dc",
+      "newHash": "21c713514ebb080810f899106f1d54941c6ca4010a1dd56fd4bc4e8924dd636e",
+      "title": "Le Petit Bouillon Pharamond"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-ED4C032A4DA8",
+      "url": "https://www.maisonsvictorhugo.paris.fr/paris",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "c1343f0a722a4d0f5f298b98acd93ee5c5124f5be340a05d9d9309752e3a79e2",
+      "newHash": "188f106944529417b1bafa5e7653cc93694285ff1d875cebac0c1f6d870d0805",
+      "title": "Maisons Victor Hugo | Paris"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-EE3CD1FE04A5",
+      "url": "https://www.bofingerparis.com/",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "b9345f178c0af9e6589389b5433e52c45e5576195791c628cdc98fe677709c22",
+      "newHash": "7d89171818ab93e004bc089ccab1f36b5974a2631299a3e37e6d6cce7a2f4bc2",
+      "title": "Bofinger / BRASSERIE – FRUITS DE MER A EMPORTER / Paris"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-64B8926199CA",
+      "url": "https://www.openstreetmap.org/node/530585154",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "d1ce0a1c92f762273c6f0523fd3d4ab3afed84a2c3da6bd635ab3c01adb80234",
+      "newHash": "2b145e82954f791f34f2585aa801e65cfa94779ec6b89d034e058bded2872b26",
+      "title": "Node: ‪Fontaine Cuvier‬ (‪530585154‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-74229B0E9D2A",
+      "url": "https://www.daliparis.com",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "de66ec73756588ecb652e2a22ddb252a2fb36ed8d85d9d55db7797911b69c93d",
+      "newHash": "a671a4ae9615b780d53cdd656913cbc5303848a9a6059a8cd00b4afd934efc2b",
+      "title": "Dalí Paris - Musée dédié au surréaliste catalan • Dali Paris"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-5A5D647208A2",
+      "url": "https://www.boulognebillancourt.com/loisirs/culture/les-musees/musee-des-annees-trente-1",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "93929df95342dc603a5f3ff565716f6577ed53d7263eeedd52358c10878a79a6",
+      "newHash": "28ae6b3494140e0a03884f876ee3fbf083d1ccd3085a34160ac8e74eb792e334",
+      "title": ""
+    },
+    {
+      "id": "ACT-PARIS-AUTO-BC9DE207DA96",
+      "url": "https://www.openstreetmap.org/node/517719949",
+      "detectedAt": "2026-12-24T11:56:09Z",
+      "oldHash": "fb4099cc1c28b45544327090fc1dd9474654c75e8a6e854fddda0155c6bd012a",
+      "newHash": "07c505cd80827672823f3cf27b2126e467e9a1c5f2e9902796cb68f74a2bbd1b",
+      "title": "Node: ‪Obélisque‬ (‪517719949‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-283A0D58EB51",
+      "url": "https://www.openstreetmap.org/node/326372977",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "557459f210e35eb7327db2724f6df9f4f79997183232305535ac774a8df50fe8",
+      "newHash": "2e8988335cbabad14e1cb2d6d05314c644a192b6e766a4e8e5ba460bf8a9ca5a",
+      "title": "Node: ‪Robinier du square René Viviani‬ (‪326372977‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-1D26DCD28BD8",
+      "url": "https://www.openstreetmap.org/node/428054194",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "604e8cdcd16a425eb13102eb092b82ceca929d091487bc61244d266227e2cf60",
+      "newHash": "27b9b3733ab02a4d473de02a5593b0b8ef0ef38ff28af7e36421c719e07e7831",
+      "title": "Node: ‪Folie Titon‬ (‪428054194‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-4CB0644B5491",
+      "url": "https://musee-moreau.fr",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "c9742f9297e1f53145ac0de53dbbe9bf75f4f79d2e663eaf9cca22d2eee06930",
+      "newHash": "3e16f09765e177ab55eb1270c5d0ba82c29e30e2a8f9f2cd9dca2a96edb2692c",
+      "title": "Page d'accueil | Musée Gustave Moreau"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-D269E2C2BFFD",
+      "url": "https://www.openstreetmap.org/node/918240892",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "32aa81c4a447671c79391df5cbecda1cbc5ab6a12c8b53154a6a1f7ad2209d97",
+      "newHash": "1c046c9f58744b80c64775d06ed1eda4a333e123a89b2ce137046e37a09ceb3d",
+      "title": "Node: ‪Jacques Cartier‬ (‪918240892‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-42450D9BAA5F",
+      "url": "https://www.openstreetmap.org/node/918240758",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "b93413722b2a498e7eaf045cee60f7cbe353f6a781689d97db0408d2e7487aaa",
+      "newHash": "7220bae9ede7234dd2fb5ba607a59d6405372eb003a68a7c0ce05fb792b9a404",
+      "title": "Node: ‪Samuel Champlain‬ (‪918240758‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-838E26B05933",
+      "url": "https://www.openstreetmap.org/node/570349020",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "dff67bd741f91783a9da1991e5f3fa781dca534ec20624d1bd65e1b53ea95c68",
+      "newHash": "00a50e6ec3974a56638c8067a341e8a56f77b43fc5b157a6a1aae83172af4b1d",
+      "title": "Node: ‪Statue de George Washington‬ (‪570349020‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-64FA2BD87A93",
+      "url": "http://museeduvinparis.com",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "0f5449ae02e15d370a010c240f96fe187f0288c7ebeb490ba08aa04e88e9bcdc",
+      "newHash": "9d9bbb9b63e3b8a767974328397e71c62ba2a3c368a09a4654aee7fb6cca8930",
+      "title": ""
+    },
+    {
+      "id": "ACT-PARIS-AUTO-7D3A3D3C83EE",
+      "url": "https://www.openstreetmap.org/node/260279489",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "209f75b8cdac51959a9d809671a3762b21393f24ccff0b2b1a0f9356ea4bbb0d",
+      "newHash": "6913fda1b299f8f76ffd572054f16683a126f9761de990c3833bc09063045041",
+      "title": "Node: ‪Mémorial du génocide arménien d'Issy-les-Moulineaux‬ (‪260279489‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-1A6CC1119751",
+      "url": "https://www.openstreetmap.org/node/457509221",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "5669b35b9ee58a5663afab27f11c38f736a60f7280faefec0fddca56825c6832",
+      "newHash": "d13a59342e26ae54262a55a300df74e40e0637441c34cff2529c383458ff85a8",
+      "title": "Node: ‪Monument de Buzenval‬ (‪457509221‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-49E2423D7D35",
+      "url": "https://www.openstreetmap.org/node/611912940",
+      "detectedAt": "2026-12-24T11:56:10Z",
+      "oldHash": "31d2ce9bfe51b10f8850e882f1982bba380c5abb8d01a7d4bd56dbbad1c73aac",
+      "newHash": "e923915c532f4f155d39280e947cf4fa1f1086a33e1cab086e62dc24ee856b72",
+      "title": "Node: ‪Château du Rancy‬ (‪611912940‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-9530D51AAB1C",
+      "url": "https://www.openstreetmap.org/node/848963621",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "ae4975cd7a013ce20f9ef000fa99181868b238c0360dc8a2aa7bcf18996e37a5",
+      "newHash": "4997e077a9fd7a872b2e0acf301e85ba9ff0c9b8d066f5f91d252f4ef08c8e80",
+      "title": "Node: ‪Niveau de la crue de 1910‬ (‪848963621‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-2A61264A6CE5",
+      "url": "https://www.openstreetmap.org/node/961586210",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "eff0e0c1ef87f5405fb88f80f24296a585b86db1211c371b1297801d194d8e5c",
+      "newHash": "950f738387a0ccdb1fc1f8d9fcf58210b9c762ded9f8da9eb3177668a268fbc6",
+      "title": "Node: ‪Ancien hôtel-Dieu‬ (‪961586210‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-6B9EE82C6C0C",
+      "url": "https://www.openstreetmap.org/node/305305619",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "6e23fd01f3067747787987cf3ff93616499d7c4a0e6aba438fadf079ee305117",
+      "newHash": "ea4899f441c9b0dc7874db12309db5667ae7cc82319d54fb3ac0c2eb13e337b8",
+      "title": "Node: ‪Monument aux morts‬ (‪305305619‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-PARIS-AUTO-A0582F5608AF",
+      "url": "https://www.openstreetmap.org/node/878453850",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "b42a89b20e60e9d8c12567840d1dccdba73ef5336d1f6d2c1029f48917eb3ecb",
+      "newHash": "4118114fe9d53b2c51d127923e7ec00d100f5f9f32a32784201e6ebdfe5b69ea",
+      "title": "Node: ‪Monument aux morts 1914-18‬ (‪878453850‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-ORSAY-001",
+      "url": "https://www.destination-paris-saclay.com/fr/",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "97ab225f3409e4ec79c0fc6d5507c00f907281ce632727b73b45498412a5b739",
+      "newHash": "a12b70ae98c3ccca15fcbc54b60aff30ff81c3b276aed5e5c6f8cca3ca0368df",
+      "title": "Destination Paris-Saclay"
+    },
+    {
+      "id": "ACT-ORSAY-035",
+      "url": "https://www.parc-naturel-chevreuse.fr/",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "882937a91c82c41fcb0d0cc3be47c61958ff5ddaaf23888868aa8f649e0d50b2",
+      "newHash": "e3506b9e2604077a9cd10fc53c969749935029e4887078816cb1d4fd74c85d8f",
+      "title": "Parc naturel régional de la Haute Vallée de Chevreuse | Parc Naturel de la Haute Vallée de Chevreuse"
+    },
+    {
+      "id": "ACT-ORSAY-049",
+      "url": "https://www.rambouillet-tourisme.fr/",
+      "detectedAt": "2026-12-24T11:56:12Z",
+      "oldHash": "fd6d4c89fb95f0cf08626b1dbfe725ce745d71bb191ff6af4f2f80084c9cad1c",
+      "newHash": "569541319752def4446eacfb061a3a0930c9846f4ae70a82375f20cdb9b83fd6",
+      "title": "Rambouillet Tourisme | Site officiel de l'Office de tourisme"
+    },
+    {
+      "id": "ACT-ORS-AUTO-23E0CF86C3F9",
+      "url": "https://www.paris-conciergerie.fr",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "fa73911758083c90e1d9aa89b126436e4efcf058e93b70ae87fab3dd76c3ccda",
+      "newHash": "5c1a928539a0d14b2aae920a8aa93005472d66d8045614e5832d2cbc57d32f37",
+      "title": "Conciergerie"
+    },
+    {
+      "id": "ACT-ORS-AUTO-5CD2D07B8C7E",
+      "url": "https://www.openstreetmap.org/node/247410298",
+      "detectedAt": "2026-12-24T11:56:11Z",
+      "oldHash": "4ec00e893f762b98a0fde1f09649eea7308d04938700247c95b6c7084dedb815",
+      "newHash": "6a8f207a59081503f526c2985421cb251a15ffacf1ad7922f396dd765d4ef697",
+      "title": "Node: ‪Château de la Madeleine‬ (‪247410298‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-ORS-AUTO-204702FBAAF9",
+      "url": "https://www.port-royal-des-champs.eu",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "d00dfef3b5fa29074e7be6d08387cf66bebccf0c032255278a21b43cfd37ab91",
+      "newHash": "49ae9f5278e451a3d77d4e08250897ef16cae1d53e9a6afbb96d38cdaafc2976",
+      "title": "Port-Royal des Champs - Musée national Port-Royal des Champs"
+    },
+    {
+      "id": "ACT-ORS-AUTO-CD3CA3C0BA8E",
+      "url": "https://www.museedelaposte.fr",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "97f8a881dc311eb8048662664c30c830d1cf375eaaa772893e8bb753a34552a7",
+      "newHash": "3e25ed5b72a580b88d66c51a31b0764ec45f92b5b843845a76e97c14650b9e0a",
+      "title": "Accueil | Musée Postal"
+    },
+    {
+      "id": "ACT-ORS-AUTO-0E65B3F8C536",
+      "url": "http://www.musee-armee.fr/",
+      "detectedAt": "2026-12-24T11:56:12Z",
+      "oldHash": "3afff8bb907429ea42e92a116f151c8ff66e94727092e0a4a0ff6fbccb8f31c3",
+      "newHash": "ccf9ec95b8cdaecfe5aec41f1a759ce928aef3dbc779fc84d7c04bc9fa86f146",
+      "title": "Accueil"
+    },
+    {
+      "id": "ACT-ORS-AUTO-5E5534105E66",
+      "url": "https://www.arts-et-metiers.net",
+      "detectedAt": "2026-12-24T11:56:12Z",
+      "oldHash": "301c87bece4d668ce63725ce59fedb709feb34ca4175a5cc965c9d17231a62bd",
+      "newHash": "9412ee580937eb4cbaf10805e98d7a5566b0466905fa702989ae052f896a5bff",
+      "title": "Bienvenue à l'accueil du MuAM | MuAM - Musée des Arts et Métiers"
+    },
+    {
+      "id": "ACT-ORS-AUTO-005EA2E088F2",
+      "url": "https://www.grevin.com/",
+      "detectedAt": "2026-12-24T11:56:12Z",
+      "oldHash": "45d02fd9280793691e254afe6cd19f9d3e4162eb6d89fc37dd2465f038d1a416",
+      "newHash": "e629ce3f2a5bda10a81b42b3fcbe77d79e7624eae7f826ebd8bf1e35199413da",
+      "title": "Bienvenue à Grévin : un musée de cire à Paris | Musée Grévin"
+    },
+    {
+      "id": "ACT-ORS-AUTO-6DA32725D288",
+      "url": "https://www.openstreetmap.org/node/670631779",
+      "detectedAt": "2026-12-24T11:56:12Z",
+      "oldHash": "b87cafd208961a8ebf542083c0e57734a01ad700a1444a9e928b87e149198751",
+      "newHash": "60dda5905acc71c6272329dee6e51d0668925994aa440194d67c0199020e22b3",
+      "title": "Node: 670631779 | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MENDE-001",
+      "url": "https://www.mende-coeur-lozere.fr/",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "ed2c9683d10f564e31f29c675421f86512683bd7d9ab2cc67df17e9820105c82",
+      "newHash": "4ede5ad90919bec0b3531fff714455059a9a64bbbbfa585c1a4ee8e790516847",
+      "title": "Office de tourisme Mende Cœur Lozère. Vacances Nature Massif central"
+    },
+    {
+      "id": "ACT-MENDE-020",
+      "url": "https://www.lozere-tourisme.com/",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "879e0cbaf43e048e6cef561152049e5e38dd6c14962c04bed1449e6aa8df7e08",
+      "newHash": "56fcba12640568845507e01d69b494d778240f4cf0c9f550a57de1098c1e4e4c",
+      "title": "Lozère Tourisme : votre destination nature en Cévennes, Gorges du Tarn, Aubrac..."
+    },
+    {
+      "id": "ACT-MENDE-044",
+      "url": "https://www.cevennes-parcnational.fr/fr",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "bca5b3fb919341ecd6f69c1d2d38fbec7c5f996283e8bf5e9d417ef5ff6471b9",
+      "newHash": "a62903442eedb8a4c5ca9ac4bafd0b04148b56bb145a092a75f47133170ebe8e",
+      "title": "Parc national des Cévennes"
+    },
+    {
+      "id": "ACT-MEN-AUTO-1A1044ED1E61",
+      "url": "https://www.openstreetmap.org/node/1915115944",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "578f113ec521ec8968c48f6f5bd162285e5deb3022ff5842b61584c75ed9a2dc",
+      "newHash": "94f7b151ead1a972286be4341d8c3bc617f46e35ffef9c6c5c0efca7999c69d4",
+      "title": "Node: ‪Château du Tournel‬ (‪1915115944‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-A1C29488E8D1",
+      "url": "https://www.openstreetmap.org/node/3767890514",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "4ae38521fe258f300b9d50e7c5c3fd18f85cf44751eef1c06a7dcff29d2f0a34",
+      "newHash": "d717f9e8f643eaa8b56b073869a413786f2a3ae17d4a52d84fb22242a65eacc1",
+      "title": "Node: ‪Poilu Mourant‬ (‪3767890514‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-E58DF9D3C43B",
+      "url": "https://www.openstreetmap.org/node/2941786685",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "4226d7af12873bc4e4050a96229e620db2cd9fecc00670277e3572409e93af99",
+      "newHash": "0a89a54ec3e48dbd452f8afd88dba2b3b5a9abc82348afd5866c7af080c61d62",
+      "title": "Node: ‪Dolmen de Changefège‬ (‪2941786685‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-2A51B80C58A3",
+      "url": "https://www.openstreetmap.org/node/4288224973",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "8be400cc342889a9f3255e48e3859e973fe56f25b714f3a32d7268fb26913cfa",
+      "newHash": "44d951d3b77602856bd09e7fb739c17220590e5de6dd05c5aec2d4cdaea33928",
+      "title": "Node: ‪Monument aux morts‬ (‪4288224973‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-6C5BEC0EE399",
+      "url": "https://www.openstreetmap.org/node/1636441214",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "c5ebc8774de6346e135f67102d547f6298df0daff932b8a755cb27e07be39f96",
+      "newHash": "246be85764fbd38695a6d58220871e257f550f1348cff3bab4aac3c2fe54036f",
+      "title": "Node: ‪Ferme Fortifiée du Choizal‬ (‪1636441214‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-5AB9CA4E4465",
+      "url": "https://www.openstreetmap.org/node/2183330347",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "147af53fd83164da4a70e0dd6cd8a0703235d79c12675e5ae040c0b39bbe14a0",
+      "newHash": "dcbbe5c2cb329d604f997184adc787b54dc09588f4d57b1ce16cbb06fa5becba",
+      "title": "Node: ‪Château de Grèzes‬ (‪2183330347‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-7A70DEE31B23",
+      "url": "https://www.openstreetmap.org/node/3395360897",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "17a73f12ecaff6306ec1504a08b4e0eb2cdcaafdd2be1049f081da6534981107",
+      "newHash": "2ddf998512edaeebb37bed24a137a279ec94f831b24306078dfe1b640fd8b9c3",
+      "title": "Node: ‪Dolmen des Ayguières‬ (‪3395360897‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-9FB9E65CB2A8",
+      "url": "https://www.openstreetmap.org/node/3387750857",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "1abab2d393aa6bc3e111128da241a80f580cec9d89e58427e73755d487c59a56",
+      "newHash": "3a9bb21a6d52daab922c69c1f20bc0a1cd5395cede5b03e368851b58ebdb9d36",
+      "title": "Node: ‪Dolmen de Laumède‬ (‪3387750857‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-7A38E96373EC",
+      "url": "https://www.openstreetmap.org/node/1864194502",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "8f14fb949e5c622e7f172f011ac2886adc4710d64f556d821083851177adf866",
+      "newHash": "79513d8f3c94cff96900c0cd90446d04a2ddb5f56f2fada438b51af510f2b484",
+      "title": "Node: ‪Dolmen de La Cham‬ (‪1864194502‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-81599F35F43D",
+      "url": "https://www.openstreetmap.org/node/3859255187",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "480f87d22c73c0501935a1dd498c0ec24313460473db2fac748e9ca48e09473c",
+      "newHash": "0d9edfe35719c25a1d504110788720e8d99a8d9145d833530e5119d7a1828ce4",
+      "title": "Node: ‪Château de Ressouches‬ (‪3859255187‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-64C0206C52CC",
+      "url": "https://www.openstreetmap.org/node/1864409148",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "863f3a6f7c6cbb17e553a5025d4dd1d0d2e035ed35b39c2179b99849b38c2bab",
+      "newHash": "29eb47f45ae1c7168555f69c16e1f04d5da965e8c059e94631e890e27ce09d52",
+      "title": "Node: ‪Menhir du Bac‬ (‪1864409148‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-3EA91D7DD5AF",
+      "url": "https://www.openstreetmap.org/node/3395365426",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "abe25f25db971cfd8289710bcc9db9612e0d00786a8bf355c19ae6a045173752",
+      "newHash": "51127b649b4d408778bb896e91ea96bc8e98df8f52b9a5285c2e0fbf008c4fa0",
+      "title": "Node: ‪Dolmen de Dignas‬ (‪3395365426‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-C67D9C2068C9",
+      "url": "https://www.openstreetmap.org/node/3378102616",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "e0000512816c68d16c8dcfc203cfd24483bfd21b6fa801c9a3d45f0cc7b6925c",
+      "newHash": "c152517c7e032bfd8caae60b84b13b6394f3a700f8785d8ea5ccd8ec21a06cdc",
+      "title": "Node: ‪Dolmen de la Baume‬ (‪3378102616‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-CE23510C9C2D",
+      "url": "https://www.openstreetmap.org/node/4177112797",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "c2189cd5ceddb23b924c08afcb34eeb52f48668b58938ae84b5267db7df3be5e",
+      "newHash": "4ecbaae5b24c7335f93b7b59012d075fe993188f713d1746aa652390fc40b66a",
+      "title": "Node: ‪Menhirs de la Can d'Issanges‬ (‪4177112797‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-01ED03D959A8",
+      "url": "https://www.openstreetmap.org/node/4810195469",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "673be30a6d425fcaaa5f83261471b3ccd208d203b438838de358b362e6683af5",
+      "newHash": "cd58db226dd7d7c84fbed45a4da199950b51f7062cfc45ab38a570823e943751",
+      "title": "Node: ‪Domaine de Grandlac‬ (‪4810195469‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-5CB20464A4D9",
+      "url": "https://www.openstreetmap.org/node/1864621765",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "f095663d3d1d92bb763fff3af40a426d1f4289b2913c22b9e0adf7c7b60927bd",
+      "newHash": "a41b80f1a8b9b3094e6fbb6590eb4826445f1b34be3c573483b53bc322053e18",
+      "title": "Node: ‪Dolmen du Buisson‬ (‪1864621765‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-068FCE11E119",
+      "url": "https://www.openstreetmap.org/node/481162634",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "da0010d56e413550b71cc1d3147311cd8bef5765a81cbb7cb0613ff0b01fe436",
+      "newHash": "83189b1fa43d5d87a17a2cf146e9be46b3cd1bd6c1c1175d6c10ca0c36220591",
+      "title": "Node: ‪Roc de Peyre‬ (‪481162634‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-619AE4952208",
+      "url": "https://www.openstreetmap.org/node/4810195471",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "d1594506d6469ae2a340246d553e7affed2236675f1d054accd24ae2859e758e",
+      "newHash": "0cae1230b866fc02be0d2187280e9eb3ada339ac89def59b8b5de3d5d7d05af9",
+      "title": "Node: ‪Cité antique‬ (‪4810195471‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-00D65414CCE7",
+      "url": "https://www.openstreetmap.org/node/3392530670",
+      "detectedAt": "2026-12-24T11:56:13Z",
+      "oldHash": "31f585694e78989cf46b1b7fe3327d4a81eeb0ef586f54175b90d2c15fd8e3c0",
+      "newHash": "772d1171deb072310a57c71881fd45de7a44fa2e785e2564d9244b6e4a1de2a1",
+      "title": "Node: ‪Château de Montferrand‬ (‪3392530670‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-E071C60E4F34",
+      "url": "https://www.openstreetmap.org/node/760604718",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "b5bd15853320d256e1271eda683e88ce51b0f491b7a44215695244b28a37f83e",
+      "newHash": "ae300ef81f26d0cc133f545f621e0a210fe5be7d4387fddbb91dd800690fffd0",
+      "title": "Node: ‪Le Point Sublime‬ (‪760604718‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-5D14FF9C331A",
+      "url": "https://www.openstreetmap.org/node/762589707",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "a6412972de9c3df3cdda63161f17adde150e2bbd57c86d3183cd1302f64faf99",
+      "newHash": "618050e42af60ffe4d488ef552136d9ac2ec35cd39d57fa1b882c37d8d4b5306",
+      "title": "Node: ‪Nimes le Vieux‬ (‪762589707‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-485B6ECFFECA",
+      "url": "https://www.openstreetmap.org/node/476548491",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "674e05b513586d6a219f0b4caf00a54690e668d72ca29cbd4b9c88e0a53c2dec",
+      "newHash": "0c8095f17de3231cf9aa7f6d432ff47116b89f352d0318df899eb55909c78218",
+      "title": "Node: ‪Château de Luc‬ (‪476548491‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-1E8F1D5A8841",
+      "url": "https://www.openstreetmap.org/node/486615179",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "6ac70c3312010159bc91732ed243f051ffa1fccbaf7681aac7b68e9695a5bae0",
+      "newHash": "c4e65f5d906005f13ab50a95b6c01f0f30700078de61f70d3a21f849dc150a6a",
+      "title": "Node: ‪Cascade du Déroc‬ (‪486615179‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-AB3EB2C47401",
+      "url": "https://www.openstreetmap.org/node/417796553",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "efffbfb53119e832c5d53da3b4329ba9f0dceda47d12b1ab341567040753735f",
+      "newHash": "0aba262022141bfcfcc84925cb8874ec0fda3411401bb9e552a9d658805127ab",
+      "title": "Node: ‪Grotte de Dargilan‬ (‪417796553‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-D9AEC115AF7F",
+      "url": "https://www.openstreetmap.org/node/3602873970",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "2f8e6adadf0efd9b89fb3519a5e213206de6388a23dec003997c765e4f983192",
+      "newHash": "9cceb35454af57708ce03056ff65aa38c19f51aa46a9097f5b91730ace4554bb",
+      "title": "Node: ‪Station Romaine \"Ad Silanum\"‬ (‪3602873970‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-E8CE52B5F0FF",
+      "url": "https://www.openstreetmap.org/node/2560215315",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "4378f0d2aac8a03f2d850ba6f5f44db445c412622f0cc958fa16d5de54862201",
+      "newHash": "12585bcfc75e7d43af8d563b4bcd8a3289b2e3a25d16a0705c2f264d2d09b4e2",
+      "title": "Node: ‪Roc de Campiels‬ (‪2560215315‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-MEN-AUTO-DF1C75F6CFEB",
+      "url": "https://www.openstreetmap.org/node/2331073816",
+      "detectedAt": "2026-12-24T11:56:14Z",
+      "oldHash": "71b75b08ccf49cfbd59d2dc6e91a0789982130628917caa4256a93fd321737f4",
+      "newHash": "9f7052bdbc1621f4e09a9bd23e37158347691efff6c8271b177d014db6f29b6e",
+      "title": "Node: ‪Cascade de Runes‬ (‪2331073816‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-SAINTCYPRIEN-001",
+      "url": "https://www.tourisme-saint-cyprien.com/",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "58348cc8c7990a95e3484d5282dcba7ea4dda01b283018ce632496514aa176c3",
+      "newHash": "1c18aad91b264cd80a38af5233c99656bf40bde9d6c56a5e8c1c3608253623de",
+      "title": "Office de Tourisme de Saint-Cyprien | Pyrénées-Orientales"
+    },
+    {
+      "id": "ACT-SAINTCYPRIEN-039",
+      "url": "https://www.tourisme-pyreneesorientales.com/",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "208fd9c5d43affc1fd49d4bec8e056f9cab6910d2cf40f82c2ce9c29413e6b07",
+      "newHash": "13691386a16fb95cb68f2dee0cd98372f8098a5d4f2ba3720d8ab7bb743b551f",
+      "title": "Tourisme Pyrénées-Orientales"
+    },
+    {
+      "id": "ACT-STC-AUTO-D81D71201B3B",
+      "url": "https://www.collioure.com/decouvrir/les-incontournables/le-chateau-royal",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "b9d1b1dbcbcd64d8b640a5eaab8d0325f44d01d95d38dcb65ca16e35e2ef4822",
+      "newHash": "c8313daee3d1710fc6d6692d4676b242556d957a3d84353433b292b6ef535b00",
+      "title": "Le Château Royal - Collioure Tourisme"
+    },
+    {
+      "id": "ACT-STC-AUTO-5BEE560E59CE",
+      "url": "https://www.openstreetmap.org/node/1657298085",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "9d4e0036a50b3e1411e97891d7559d0f840e3e59eb18dd039ee2e3e98d6fa2bb",
+      "newHash": "38ec5ba2064043e38610831dce31bdb61cc9f73ff7bbd8e2d726c050069f3e60",
+      "title": "Node: ‪Fort de Bellegarde‬ (‪1657298085‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-094EC4A79C5F",
+      "url": "https://www.openstreetmap.org/node/1657298078",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "342fda0034235b89885368969b8c2f7d524cfcdceddd360ff8a9ced9cd91abba",
+      "newHash": "a9402024fb6a69852a4be035f6b23b4ffb7394e097f64a49f8e4f75fe9e2f91a",
+      "title": "Node: ‪Dolmen de la Siureda‬ (‪1657298078‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-31254AAD022C",
+      "url": "https://music-ceret.com/",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "8891fc0e6630c3460ad7febda97d0aade330465e97b2b9b21a304e8fdc847dd2",
+      "newHash": "59f9c162bffb9bd2a01dea5fcf5d042bf2971893d906dfb6ee7d8befc0c4797c",
+      "title": "Musée de la musique - CIMP Centre Internacional de Música Popular - Céret"
+    },
+    {
+      "id": "ACT-STC-AUTO-9E61402367F5",
+      "url": "https://www.openstreetmap.org/node/5071940040",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "463777b228081d209b73834746002ae1d0699f176a72d1b7b9b0c0ad7dbe0bce",
+      "newHash": "1737a3030c1048ca35d605d32c63229753f57a61acbe5985a505c0aac521e790",
+      "title": "Node: ‪Château de Pujols‬ (‪5071940040‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-51F082C74572",
+      "url": "https://www.openstreetmap.org/node/4336898946",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "2b0ef028528b55cf65ca140b0da479bf2ba843e3bd29745db72766a0f26149da",
+      "newHash": "1a791041cce5d9315f7120fd58cecbd361ae164c4a5aac34663867cfff9454d6",
+      "title": "Node: ‪Monument aux Morts départemental 1870-1871‬ (‪4336898946‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-C6492933C9B8",
+      "url": "https://www.openstreetmap.org/node/972815821",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "40678064f669189a695baca4137d1205b18ac88f58cd8bd924153edc4e85f2d2",
+      "newHash": "133da77691cc634d6b099b7d0b915375f27bcf66882442ebdac1817ee11463e3",
+      "title": "Node: ‪Dolmen de la Balma del Moro‬ (‪972815821‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-AE12D98614DD",
+      "url": "https://www.openstreetmap.org/node/3179816572",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "77989fd46195ad63689e6beaec7387f5ecc08da7357032e88396596fc5c0f34a",
+      "newHash": "b269868a658e5b27bc494c455a1a175c8540a8fa11a5a4d9628126bd9790a52b",
+      "title": "Node: ‪Dolmen de la Cova dels Alarbs‬ (‪3179816572‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-481990AE8E8E",
+      "url": "https://www.openstreetmap.org/node/6217229848",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "24c1167d3bee665bbf59c334b03c38212119862b6131e989c297dd7e00909c34",
+      "newHash": "4e395474e50d2aedc4b4e0d523a53321d1844131d95d04b6447155ee332d2a59",
+      "title": "Node: ‪Dolmen de Comes Llobes dels Pils‬ (‪6217229848‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-677AE4C83B11",
+      "url": "https://www.openstreetmap.org/node/2184301048",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "f073dc3be4da49a5fb43f1c5e75ddbcde0fe763ef34d2cd6ce728d3a9a0baaf0",
+      "newHash": "7ee97c609910f46ff252aca096de72c9accd12a85d79d5179a743ccfab18601a",
+      "title": "Node: ‪Dolmen del Coll de Medàs I‬ (‪2184301048‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-88C4E4D87DAD",
+      "url": "https://www.openstreetmap.org/node/5857040675",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "802e4cebfb6748db00ec97f5f1554dd044aa69e5b1bc0c2ac727a9d9344a6e50",
+      "newHash": "8ef114a84a1654cc68f8af48b4214d5fe2a1655f9dfbfbe3175196a6ca3cbc2e",
+      "title": "Node: ‪Dolmen del Coll de Medàs II‬ (‪5857040675‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-686C58C22C31",
+      "url": "https://www.openstreetmap.org/node/5857040676",
+      "detectedAt": "2026-12-24T11:56:15Z",
+      "oldHash": "6b8de0adef467c741e5c0347e87d156a6562517ad89a764c153da0d6fcefcfb5",
+      "newHash": "6ca6b3a7a0b2ba37f0ed71ea86fcdc3028fc1bbaf2e94795f5c78c366b5cdd0a",
+      "title": "Node: ‪Dolmen del Coll de Medàs III‬ (‪5857040676‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-2A3F25FBE02F",
+      "url": "https://www.openstreetmap.org/node/5550555735",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "f11494c968703eb9bffcc071606b768f4d0f14a81b7f25c4170a81f0a069d7f4",
+      "newHash": "416caa430314693a9e1b1d947822a25656f748af6ebcaa44ed2ba44719b41722",
+      "title": "Node: ‪Dolmen del Solà d'en Gibert‬ (‪5550555735‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-C7B2B4F8710D",
+      "url": "https://www.openstreetmap.org/node/4702619540",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "0fea97a60badb70a78416d393b0981cfb3a0e42012da81e9209e8fafa4e1c6ff",
+      "newHash": "ca66f55aeab66a2c33d4ba400ac25586d44d3413063c3d9b73b0f998ad9b1488",
+      "title": "Node: ‪Castell i Torre de Querroig‬ (‪4702619540‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-7E62D3F93C8A",
+      "url": "https://www.openstreetmap.org/node/1532549523",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "abacd7936f2cacf807f187231ac2163c69fead91b29d6e0571204382ecca845f",
+      "newHash": "736a7736606c752bfef3e75206244d5e150eb646415b0a2b0e0040da0955ab8e",
+      "title": "Node: ‪Dolmen del Mas Girarols II‬ (‪1532549523‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-E8933F0EBE9F",
+      "url": "https://www.openstreetmap.org/node/1532549528",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "d86b42eeac3a04026117e8ecd647b9d645f5c378ebedcd732cac1c9a31ebc204",
+      "newHash": "28117d8a48faf443a940e7b3f15f0b7d3145db012f9cd9c055f21bf432ab6e66",
+      "title": "Node: ‪Sepulcre del Corredor de Mas Girarols I‬ (‪1532549528‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-3A0E93C7EF5C",
+      "url": "https://www.openstreetmap.org/node/3179816574",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "8c6fb19020d459993742eeec7932733ea7ff0faedc86d855b0195a2dcc0d6383",
+      "newHash": "a48f3ddea51d453536bd4543c66fc7064283a49dde432fe6df92f8f245b56043",
+      "title": "Node: ‪Menhir de San Salvador‬ (‪3179816574‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-D39D241F5B85",
+      "url": "https://www.openstreetmap.org/node/6220655647",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "5b51d9ba4e1eb0114c3cb04980c12821db1d08b89af34a676f44205a93142296",
+      "newHash": "2f89ecc7c49e562a83a42ef957297e85c0680206e09f3fe66f8a915472167d84",
+      "title": "Node: ‪Dolmen del Barranc‬ (‪6220655647‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-C20B8136130A",
+      "url": "https://www.openstreetmap.org/node/3710611193",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "f98bd32461fd107f12e8b433401db0f773ee81b8b782faf1a9fc14c9eaba713d",
+      "newHash": "ebb8061bcba76a9df3c4625225b91c6d9908e407b8683b9d27d33542e7667e75",
+      "title": "Node: ‪Dolmen de Fontanilles‬ (‪3710611193‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-AFBA5B27A89D",
+      "url": "https://www.openstreetmap.org/node/3710698958",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "88d5cc5fb354c2b44f5a34f6d5bbce635fe996c76badbd6129c1fb5e5bdf03ee",
+      "newHash": "c87124138df531ed66cd1ad6848f275735af23e2cfa913c871210ea4c4a5b1bb",
+      "title": "Node: ‪Menhir de la Murtra‬ (‪3710698958‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-8B96EFEC07E5",
+      "url": "https://www.openstreetmap.org/node/3710732556",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "902c251dae4895c87476d6beaf345526aa8204bbf7f55b1ba7f2f222940c85dc",
+      "newHash": "a286844ee3975377f2b20eb74d504cf9e81c3bf87dd0c950c5425fc589bed34d",
+      "title": "Node: ‪Dolmen de la Gutina‬ (‪3710732556‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-2A666A970A4D",
+      "url": "https://www.openstreetmap.org/node/469134110",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "35c575eff5c8f673cf0b44a756111405b65ac806f1a0cc0288b8702ef93234a1",
+      "newHash": "83d4a60cf28e4a347dc4839990c1a7dce3b5791f29987d285a9f7192a64ea8f3",
+      "title": "Node: ‪Dolmen de Canadal‬ (‪469134110‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-5C8C204CDDEB",
+      "url": "https://www.openstreetmap.org/node/3710856916",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "6e3401c84991411ad3edf63f9a7d5b1531fbf856bccdcb207a603715005b1c39",
+      "newHash": "2c529e6751319996c235372721006464c05a9f6eb7cd242d8da2467a7aa7469c",
+      "title": "Node: ‪Dolmen del Puig de Pal‬ (‪3710856916‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-89C59A0E79E7",
+      "url": "https://www.openstreetmap.org/node/3710742116",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "eee27586ce619f8a4a902f0f7e93c4a13797225a3b0f40bc442d19a2ce45fadd",
+      "newHash": "90eb9efcca6d66829d5f71abf61f1000338e5521ccc5f1fcc929ff86a2fd3a72",
+      "title": "Node: ‪Dolmen de Tires Llargues‬ (‪3710742116‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-006CD5914EF4",
+      "url": "https://www.openstreetmap.org/node/3710789562",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "b562f9b68a276efeb6f73e3cf01313816dbf3db348030cace0a8a5abb53e2042",
+      "newHash": "15fa379966eb4b253eb8d07eaf81581c7e11c5d5db631028bc5d79a31f451005",
+      "title": "Node: ‪Dolmen del Prat Tancat‬ (‪3710789562‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-STC-AUTO-2BA939E2CA69",
+      "url": "https://www.musee-ceret.com/",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "9b21b90417d21dcc5eae770462844c28f0bb498ece50802b78eae0d047695cec",
+      "newHash": "1dcd02008e9dbd17c543cd691b705975f12fe52cdfb96fe4a36c40d8fd0b14dc",
+      "title": "Musée d'art moderne Céret – Musée d'Art moderne de Céret Musée de Céret"
+    },
+    {
+      "id": "ACT-STC-AUTO-CB98D4D91B9A",
+      "url": "https://www.openstreetmap.org/node/3710810551",
+      "detectedAt": "2026-12-24T11:56:16Z",
+      "oldHash": "7afb0a5182932197ecc82c3cb49347fccb608be907b2087209554c87c2de3fa7",
+      "newHash": "430419cc13040813229c779d6a8831da5d156c86439536497bd6ba2361cd49ec",
+      "title": "Node: ‪Dolmen de la Cabana Arqueta‬ (‪3710810551‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOULOURIS-001",
+      "url": "https://www.esterel-cotedazur.com/",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "5dba3fd30b630d7130ea0cea3f41022296568e463847cd1d5ef844b6b51587e7",
+      "newHash": "7277db2d7f3d27954a01f8b01b468d03511eb6d53518c10f1c3862658d4a093a",
+      "title": "Page d’accueil - Estérel Côte d'Azur"
+    },
+    {
+      "id": "ACT-BOULOURIS-046",
+      "url": "https://circuits.esterel-cotedazur.com/",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "016d669d5c84ff4f2c81ca4dce534870e89c73c28b166c206f75f0a73b3085e6",
+      "newHash": "2a271f3011ff8e6b4bda25883babf5227f5b313aec2ead81974a33f3f0d3ec67",
+      "title": "Site officiel des circuits rando & VTT dans l'Estérel (Côte d'Azur)"
+    },
+    {
+      "id": "ACT-BOULOURIS-072",
+      "url": "https://www.cannes-france.com/",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "41d6454d72029e7aff96bcb75c5d70131b57c8fcbff641543d5a3fe2a5f7589c",
+      "newHash": "f4ab8f403433528aa78d1c900b981294c9c9f6e8476eb4b03953a9500bd7f986",
+      "title": "Cannes France – Site officiel de l’Office de Tourisme | Cannes Tourisme"
+    },
+    {
+      "id": "ACT-BOULOURIS-077",
+      "url": "https://www.visitvar.fr/",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "ef4f95d263a48ed9e3ad10507cc12f32f5e63311846bc81cf30f659dd8d5816a",
+      "newHash": "49af8b411b567ed0c06bc1916421a688d93851a1b89c3ecb2bd0751830d351d1",
+      "title": "Le Var - Site officiel du Tourisme dans Le Var"
+    },
+    {
+      "id": "ACT-BOU-AUTO-7D1C5FB60211",
+      "url": "https://www.openstreetmap.org/node/3075087739",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "d56d42fc9b0413c5a355746c8ac38ea9e435da5687e057c8fa46261c2c7180e5",
+      "newHash": "2241c9db458afee14d11f951786f39b85cfaecc95d01947e86730fd0b0fff375",
+      "title": "Node: ‪Khatchkar‬ (‪3075087739‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-F89F3BD6DF81",
+      "url": "https://www.openstreetmap.org/node/1718052671",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "61d7839e89f910df937c60bca51abf0701fd3a10de3ea1db68b3e443f04313bf",
+      "newHash": "6dd9c34644d5d97f4ef0e440b5302033b8a448ed0fd665e04d9e87d4e977a003",
+      "title": "Node: ‪Mont Vinaigre‬ (‪1718052671‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-CBD500E9267D",
+      "url": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal/a-voir-au-musee.html",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "7cb809e3c02733d3c5f00cc3f664bfec331feedaa018655cf9d7be514da5c310",
+      "newHash": "585f6081d46deb6b90fcc7af450f02ac034deecac93f682dcf9fcfb626fd749f",
+      "title": "À voir au musée"
+    },
+    {
+      "id": "ACT-BOU-AUTO-9314F4C7B5A5",
+      "url": "https://www.openstreetmap.org/node/2855617946",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "1eb4b0b0ff87a1ac4a3d8b5aee2d68632a6987e4bb57cfd0d64cc52d5c909e50",
+      "newHash": "60ffa30d9b26f4963f375214a84fc909a14afef044f0699c941ba53445289798",
+      "title": "Node: ‪Château de Vallauris‬ (‪2855617946‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-0B5423AF0DFA",
+      "url": "https://www.openstreetmap.org/node/2927541286",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "9caa0e3b14cb1b7e644b6045812407a68844d225e2bed161d6bf607b890bddf8",
+      "newHash": "78a0e3cd7fe8ae983edb15d1e91449ee0524ab03ff8f7783da056f83d6ad8a02",
+      "title": "Node: ‪Colonne commémorative du débarquement de Napoléon‬ (‪2927541286‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-9F36B21CF8B1",
+      "url": "https://www.openstreetmap.org/node/527875869",
+      "detectedAt": "2026-12-24T11:56:17Z",
+      "oldHash": "0c0d2048fd34ce9ce6040d3dfebf3853debebd0ed5f9f312619a0d02eac71c7a",
+      "newHash": "225d0eaba6d0aea694822c183c80e8fae088dcbf5c8a5f3d72ffd97a5a4bb2db",
+      "title": "Node: ‪Oppidum les Encourdoules (Cordula)‬ (‪527875869‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-3103A039D665",
+      "url": "https://www.openstreetmap.org/node/2826673998",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "253da4cc44a965aa6197a571917735eda55161974bd125d14b86cad0a8894a2d",
+      "newHash": "a408390bc669cbb8f2268737f6df3d55c6b17f137cf0d27078bc6c942baa8c4b",
+      "title": "Node: ‪Monument aux Morts‬ (‪2826673998‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-BD263707E11C",
+      "url": "https://www.openstreetmap.org/node/2281179859",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "a7c5f24f579a2a704070ac2f24fa12f068a8bbc744fa0c700fb2a832d7cfbf8d",
+      "newHash": "b10625521bbc5eba74bc7eb46011cfe1dfaa1ef68a67bcb8ed1854ddbf2e7b5d",
+      "title": "Node: ‪Dolmen de Verdoline‬ (‪2281179859‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-47CF9337C69C",
+      "url": "https://www.openstreetmap.org/node/3830657551",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "ffec258008333a4b3944b984588cbfc93d7d829c3614dc93ca49b48c5748bd53",
+      "newHash": "52263ba086343b94e8ae5bf980e677124e13abbee767a6dc00a75daf353626bf",
+      "title": "Node: ‪Bat'Ski‬ (‪3830657551‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-E2402AB46332",
+      "url": "https://www.openstreetmap.org/node/3748359909",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "583ff433d04a19ce7a3ebc4a806ff6d73bfbffa78c0cdd45e106c436b004163f",
+      "newHash": "e4766d731eb9cfa8cdbaab197aa56d0138bf8ab6caacc2d465a217faaafd43b7",
+      "title": "Node: ‪Complexe Sportif Croix Mallet‬ (‪3748359909‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-F63CA7AA102A",
+      "url": "https://www.openstreetmap.org/node/3748359912",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "cacd108a55020b3d5952988bd8b07532ad3287ff3429a9c79d1f9662a5152f9a",
+      "newHash": "3996dc52cc1c2d42d71bdd93b05170bbb92b39a2f30d4d636ddd41d397d047e1",
+      "title": "Node: ‪Société Nautique‬ (‪3748359912‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-3BE6B0E9F7A5",
+      "url": "https://www.openstreetmap.org/node/3748412949",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "14c0c0860ecc18550c2e3639db91f8b3ad492658f107da04524b5a1c37053c1b",
+      "newHash": "75e45ec3805822a24845e8721dc9eb3269424324bff199ff246065a199c4e495",
+      "title": "Node: ‪Tennis Club Beauvallon‬ (‪3748412949‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-1333158989FA",
+      "url": "https://www.openstreetmap.org/node/3195527033",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "fa257ea1301c2034e78655905a30e194282914b2d3226c3e01f3cda00aadc3d8",
+      "newHash": "aea82ca7e402fc2c62027f72d8acb2aea9dda2ba7a988376ba03dd1862293019",
+      "title": "Node: ‪Keep Cool Callian‬ (‪3195527033‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-15C86DD62410",
+      "url": "https://www.openstreetmap.org/node/4270475130",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "ab3d7edbfd27dd45ee3136df84978807c9f5b8ad167257d2375597f5501b753c",
+      "newHash": "93e2afef6a0640134130604dd6d65630b2e0312128ded38cc43589e44345987a",
+      "title": "Node: ‪Château de la Ferrage‬ (‪4270475130‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-95C1EC837A96",
+      "url": "https://www.openstreetmap.org/node/2965600879",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "ffa081d45957516d9040c735f59a09e971d6368132db43b6e9354abd05315aa4",
+      "newHash": "240ba2b7274eb21f3a89c50a646ec7529afc386b5a1ee2e15ac2edffc6e51f40",
+      "title": "Node: ‪Association Yacht Club de Cannes‬ (‪2965600879‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-4E7B5F1594AA",
+      "url": "https://www.openstreetmap.org/node/2965600880",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "9ee93065710e3f407dfaf0da029d24c5895d9247cfe2b281b7116d9374eb6daf",
+      "newHash": "280d21760e7ee2a406c0f2701e395bdc70ae92dbd7912725357b2874faeac21b",
+      "title": "Node: ‪Club nautique de la Croisette‬ (‪2965600880‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-E1367D1F8447",
+      "url": "https://www.openstreetmap.org/node/2965613343",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "f9ade9085854b2f7d8af6909898b8281b978fa2b88f46a8e37be2fcaf87111e3",
+      "newHash": "867e074da3f8538808116fb03df14ddf0dc0fb7778ae0499d4daf541d941a5d9",
+      "title": "Node: ‪Base nautique du Moure Rouge‬ (‪2965613343‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-DF865DF5D5D8",
+      "url": "https://www.openstreetmap.org/node/1149504457",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "5b37958f6cf1af1a22846ae2f3117aaedaadcc61beb62fa09444d7dc1502e0a5",
+      "newHash": "f4441c2ef0d9e387362d9d9682c3850c7e0750a1f71ea3a64ffcf96d5c5472d6",
+      "title": "Node: ‪Ferme Equestre Lou Recampado‬ (‪1149504457‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-8B53047FA40B",
+      "url": "https://www.openstreetmap.org/node/3748370493",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "7d295d1b32a972ead0aa419fe5212503e13702aefc8ba6513fc89514185a1215",
+      "newHash": "8303ef785588f2dcdff94196725fef9a9d5261b979d3daaff3f1f63d9e6c090c",
+      "title": "Node: ‪École de Voile‬ (‪3748370493‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-4D20DEE8D92D",
+      "url": "https://www.openstreetmap.org/node/447770137",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "2002871ce1e768c12af0a81056c425bd12ebd0b92ff921af2f713779a0a5c752",
+      "newHash": "321db0de059131067c2aa0b62ec464dea19e35c7439369a4afd3ca7abe1ccfba",
+      "title": "Node: ‪Port Grimaud‬ (‪447770137‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-EB6C023C28AC",
+      "url": "https://www.openstreetmap.org/node/1699520701",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "cbabbdf08ac694fe5cad83cb7c8d5f589a5268e64460fc6d59a39c09807069a4",
+      "newHash": "5ea3af7b090c59117551ec404124043b93163a5e9f6c74c9c766614e506569af",
+      "title": "Node: ‪Stade Montauroux‬ (‪1699520701‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-97C26D6B0F7C",
+      "url": "https://www.espacedelartconcret.fr/",
+      "detectedAt": "2026-12-24T11:56:18Z",
+      "oldHash": "51b95c1f687f89800b0ec655e2660598f56d332c630a1d5931f9ff16ddd4f8cb",
+      "newHash": "46a44882042e36d802b89edcb8ad35399a3c3a6f7be7080ef0f4bbddfba897ee",
+      "title": "Espace de l'Art Concret – Centre d'art à Mouans-Sartoux"
+    },
+    {
+      "id": "ACT-BOU-AUTO-862E93C9E265",
+      "url": "https://www.openstreetmap.org/node/2965613345",
+      "detectedAt": "2026-12-24T11:56:19Z",
+      "oldHash": "61d4ead5da12ce36568b9a268681964cf226e86270402e86cf8d195568d30f27",
+      "newHash": "1039414b21881f581a5c2ccbc6c1270ce4caeac7fc7adf7101734a1e38e20249",
+      "title": "Node: ‪Club Nautique de Golfe Juan‬ (‪2965613345‬) | OpenStreetMap"
+    },
+    {
+      "id": "ACT-BOU-AUTO-8E841EC06ACF",
+      "url": "https://www.universaltraining.fr/",
+      "detectedAt": "2026-12-24T11:56:19Z",
+      "oldHash": "5d788f2f61cb8d512c5be1be6be338c9715e9847d63f1e10addf0b7e12c9dabd",
+      "newHash": "dc1666d107054b450c9b4ff6bea8528c4eab6ab923a138b60e18374c0db3a2c8",
+      "title": "Salle de sport - Fitness et bien-être à Cannes/Mougins"
+    },
+    {
+      "id": "ACT-BOU-AUTO-BE65D9F54E12",
+      "url": "https://www.seillans.fr/points-d-interet/maison-waldberg-musee-max-ernst-dorothea-tanning-et-stan-appenzeller/",
+      "detectedAt": "2026-12-24T11:56:20Z",
+      "oldHash": "d0d970a40ef3bb84eb1669b35f37db849bc537570df68adb48a8c4f96c98ae3a",
+      "newHash": "14f42c510990bc175c527440debc5f0abad233c2e890742b6d6fa24a1f964ecd",
+      "title": "Maison Waldberg - Donation Max Ernst - Commune de Seillans"
+    },
+    {
+      "id": "ACT-BOU-AUTO-68DCD2C1E7CC",
+      "url": "https://portsdesaintraphael.com/port-santa-lucia/",
+      "detectedAt": "2026-12-24T11:56:20Z",
+      "oldHash": "1f6643c63bd002f13f488bebd6e7d5c823439a401e3dcbf234089abd89e54276",
+      "newHash": "6c546cd188a0b0b9f438d98631c10b8ac8a6dbc629ee935a1587845fe9632c99",
+      "title": "Port Santa Lucia - Ports de Saint-Raphaël"
+    },
+    {
+      "id": "ACT-BOU-AUTO-E555BE235233",
+      "url": "https://www.cnsr.fr/",
+      "detectedAt": "2026-12-24T11:56:20Z",
+      "oldHash": "345a6e487be54d684fa0ce5f6e72db8d82f0d03472b973cae538903fdc52710a",
+      "newHash": "d62372a4f089ba8d1ae78aa9c1c2559d5361030433531fd210ff1b0087a53a7a",
+      "title": "Club Nautique de Saint-Raphaël : école de voile, stages et régates depuis 1927"
     },
     {
       "id": "ACT-CABOURG-001",
@@ -727,1278 +2001,6 @@
       "oldHash": "38bd65fb49c315702cfb72f7df5806172359577574e9d79d7e2c79c595e1d111",
       "newHash": "673be30a6d425fcaaa5f83261471b3ccd208d203b438838de358b362e6683af5",
       "title": "Node: ‪Domaine de Grandlac‬ (‪4810195469‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-5CB20464A4D9",
-      "url": "https://www.openstreetmap.org/node/1864621765",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "624dd653f1a267ca4541ae2de57cf9e061fa4b9c3ee62b021c5dd95b6db0438e",
-      "newHash": "f095663d3d1d92bb763fff3af40a426d1f4289b2913c22b9e0adf7c7b60927bd",
-      "title": "Node: ‪Dolmen du Buisson‬ (‪1864621765‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-068FCE11E119",
-      "url": "https://www.openstreetmap.org/node/481162634",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "255e73c9ecc9d50cea199428978b8b06f788d0fbeb0a4732d10035ec04daecf0",
-      "newHash": "da0010d56e413550b71cc1d3147311cd8bef5765a81cbb7cb0613ff0b01fe436",
-      "title": "Node: ‪Roc de Peyre‬ (‪481162634‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-619AE4952208",
-      "url": "https://www.openstreetmap.org/node/4810195471",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "4a4c8307873b77425a1042cb80cfbcc9022d66b2f6ad72c9a07d9c4e65f924e0",
-      "newHash": "d1594506d6469ae2a340246d553e7affed2236675f1d054accd24ae2859e758e",
-      "title": "Node: ‪Cité antique‬ (‪4810195471‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-00D65414CCE7",
-      "url": "https://www.openstreetmap.org/node/3392530670",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "4eaaa79138e5aabf1b51cfa8b006a0d43e34bb4b5bb4428c6c49a5ed6ab6344e",
-      "newHash": "31f585694e78989cf46b1b7fe3327d4a81eeb0ef586f54175b90d2c15fd8e3c0",
-      "title": "Node: ‪Château de Montferrand‬ (‪3392530670‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-E071C60E4F34",
-      "url": "https://www.openstreetmap.org/node/760604718",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "376d159d29fa9382a2ea170feeea42aa02b8213892d4639f3d51e1112716c112",
-      "newHash": "b5bd15853320d256e1271eda683e88ce51b0f491b7a44215695244b28a37f83e",
-      "title": "Node: ‪Le Point Sublime‬ (‪760604718‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-5D14FF9C331A",
-      "url": "https://www.openstreetmap.org/node/762589707",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "70390019288dc582c7709d8abb70254a5a886d627c57ff018c14de7a0a742809",
-      "newHash": "a6412972de9c3df3cdda63161f17adde150e2bbd57c86d3183cd1302f64faf99",
-      "title": "Node: ‪Nimes le Vieux‬ (‪762589707‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-485B6ECFFECA",
-      "url": "https://www.openstreetmap.org/node/476548491",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "854281e716ff3554d9b5da7f649ab30fc67576e7064f881bc261181813f599c4",
-      "newHash": "674e05b513586d6a219f0b4caf00a54690e668d72ca29cbd4b9c88e0a53c2dec",
-      "title": "Node: ‪Château de Luc‬ (‪476548491‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-1E8F1D5A8841",
-      "url": "https://www.openstreetmap.org/node/486615179",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "b748d43a60488fbc5e482a8e05469ac1fc3a4a01dfeef6d16559fb1d71d302a5",
-      "newHash": "6ac70c3312010159bc91732ed243f051ffa1fccbaf7681aac7b68e9695a5bae0",
-      "title": "Node: ‪Cascade du Déroc‬ (‪486615179‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-AB3EB2C47401",
-      "url": "https://www.openstreetmap.org/node/417796553",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "975db9a49fbc4dcdf1ebc816d9a2daae88f64d74cd8cea1453c45a5ec0f4f7da",
-      "newHash": "efffbfb53119e832c5d53da3b4329ba9f0dceda47d12b1ab341567040753735f",
-      "title": "Node: ‪Grotte de Dargilan‬ (‪417796553‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-D9AEC115AF7F",
-      "url": "https://www.openstreetmap.org/node/3602873970",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "45b711a797152a64d0aa12d41b1cbe3bc416309bc6f3b61c396baa72b5522738",
-      "newHash": "2f8e6adadf0efd9b89fb3519a5e213206de6388a23dec003997c765e4f983192",
-      "title": "Node: ‪Station Romaine \"Ad Silanum\"‬ (‪3602873970‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-E8CE52B5F0FF",
-      "url": "https://www.openstreetmap.org/node/2560215315",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "880d28ac3965e32649fa91a1450f514d4454a1eaca0a96e8a0af4c3033a608c5",
-      "newHash": "4378f0d2aac8a03f2d850ba6f5f44db445c412622f0cc958fa16d5de54862201",
-      "title": "Node: ‪Roc de Campiels‬ (‪2560215315‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-DF1C75F6CFEB",
-      "url": "https://www.openstreetmap.org/node/2331073816",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "5c5f33323257e1bc20b6fb0774b783150210ef2f0b28a61eeb86d3d3ffcb0dfb",
-      "newHash": "71b75b08ccf49cfbd59d2dc6e91a0789982130628917caa4256a93fd321737f4",
-      "title": "Node: ‪Cascade de Runes‬ (‪2331073816‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-FC7E55B5D3C1",
-      "url": "https://www.accrobranches.com/",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "653dc5b5f2ce53dbc172085a1c9aec3bededdbb169ff5b0d787b803c8255b080",
-      "newHash": "1a76d050d3f6fa68d7b16f91591117350222312f1c8271a7a6daa8f55eb4adb7",
-      "title": "BECEKWIN: Link Bandar Slot Gacor Terbaru Tahun Ini 2027 Mudah Jackpot Mantap"
-    },
-    {
-      "id": "ACT-SAINTCYPRIEN-001",
-      "url": "https://www.tourisme-saint-cyprien.com/",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "44a0e1206109b706334ca4b80a460d784674852966beb424605bea5e19e70459",
-      "newHash": "58348cc8c7990a95e3484d5282dcba7ea4dda01b283018ce632496514aa176c3",
-      "title": "Office de Tourisme de Saint-Cyprien | Pyrénées-Orientales"
-    },
-    {
-      "id": "ACT-SAINTCYPRIEN-039",
-      "url": "https://www.tourisme-pyreneesorientales.com/",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "42d9c53a372eecc5242d4fcee3b4c6d88fe08c9cc2f1d75dfbfcbfbb7ce134b2",
-      "newHash": "208fd9c5d43affc1fd49d4bec8e056f9cab6910d2cf40f82c2ce9c29413e6b07",
-      "title": "Tourisme Pyrénées-Orientales"
-    },
-    {
-      "id": "ACT-SAINTCYPRIEN-065",
-      "url": "https://www.perpignantourisme.com/",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "d15d62b1043aca6d3648f1592ef0ffa9a7e50863988862ab9d05f659a95c320e",
-      "newHash": "653017ceb6fc464b49ec620925f407a063ee812cb8e3591f1c1cf1d0c43869fd",
-      "title": "Bienvenue à Perpignan ! - Perpignan"
-    },
-    {
-      "id": "ACT-STC-AUTO-D81D71201B3B",
-      "url": "https://www.collioure.com/decouvrir/les-incontournables/le-chateau-royal",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "daf13ed68ab3b6869ca8b8e5be3709964d37d267fadeab5e2a3904082c7b7113",
-      "newHash": "b9d1b1dbcbcd64d8b640a5eaab8d0325f44d01d95d38dcb65ca16e35e2ef4822",
-      "title": "Le Château Royal - Collioure Tourisme"
-    },
-    {
-      "id": "ACT-STC-AUTO-5BEE560E59CE",
-      "url": "https://www.openstreetmap.org/node/1657298085",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "1ebf60b36ae348f08c603b6b3e97e0b67bbc5f64e8d9a491c10a5704e91c3821",
-      "newHash": "9d4e0036a50b3e1411e97891d7559d0f840e3e59eb18dd039ee2e3e98d6fa2bb",
-      "title": "Node: ‪Fort de Bellegarde‬ (‪1657298085‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-094EC4A79C5F",
-      "url": "https://www.openstreetmap.org/node/1657298078",
-      "detectedAt": "2026-12-17T11:15:27Z",
-      "oldHash": "23ed7d06da7a56d7160dba0c2b1f3047c61f15835f306fb0be39acbc8f02108f",
-      "newHash": "342fda0034235b89885368969b8c2f7d524cfcdceddd360ff8a9ced9cd91abba",
-      "title": "Node: ‪Dolmen de la Siureda‬ (‪1657298078‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-31254AAD022C",
-      "url": "https://music-ceret.com/",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "1c04f638616e76726828d48b32a8dbe0591ee4fa598aaeb49c887561f77f5f51",
-      "newHash": "8891fc0e6630c3460ad7febda97d0aade330465e97b2b9b21a304e8fdc847dd2",
-      "title": "Musée de la musique - CIMP Centre Internacional de Música Popular - Céret"
-    },
-    {
-      "id": "ACT-STC-AUTO-9E61402367F5",
-      "url": "https://www.openstreetmap.org/node/5071940040",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "a87f06498517961b2720fd9f974a532c09a5e33789a62a4ba298bb8a25046e69",
-      "newHash": "463777b228081d209b73834746002ae1d0699f176a72d1b7b9b0c0ad7dbe0bce",
-      "title": "Node: ‪Château de Pujols‬ (‪5071940040‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-51F082C74572",
-      "url": "https://www.openstreetmap.org/node/4336898946",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "3f55dee971cbeb5c9dd2e6d69ed68cbc3f92b0e0982967fe3340f7b4ec5894ac",
-      "newHash": "2b0ef028528b55cf65ca140b0da479bf2ba843e3bd29745db72766a0f26149da",
-      "title": "Node: ‪Monument aux Morts départemental 1870-1871‬ (‪4336898946‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-C6492933C9B8",
-      "url": "https://www.openstreetmap.org/node/972815821",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "7ef768ef1a8bd1570cbdf6b614bbd94f75b77f932d6575e6a30a7e936fe1a693",
-      "newHash": "40678064f669189a695baca4137d1205b18ac88f58cd8bd924153edc4e85f2d2",
-      "title": "Node: ‪Dolmen de la Balma del Moro‬ (‪972815821‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-AE12D98614DD",
-      "url": "https://www.openstreetmap.org/node/3179816572",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "623cb70f969a365f76783c3207a23da858bded39ba0058dd90c3566f075f077d",
-      "newHash": "77989fd46195ad63689e6beaec7387f5ecc08da7357032e88396596fc5c0f34a",
-      "title": "Node: ‪Dolmen de la Cova dels Alarbs‬ (‪3179816572‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-481990AE8E8E",
-      "url": "https://www.openstreetmap.org/node/6217229848",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "ce1a81ea28f6d94a6ca79fe94b21babc848eb1bf5bb648a16b3b1fdb4f8126af",
-      "newHash": "24c1167d3bee665bbf59c334b03c38212119862b6131e989c297dd7e00909c34",
-      "title": "Node: ‪Dolmen de Comes Llobes dels Pils‬ (‪6217229848‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-677AE4C83B11",
-      "url": "https://www.openstreetmap.org/node/2184301048",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "e20fe7c811e15f90326fd09ec848f60332fc9e8d476c790ab5c6298a26608c51",
-      "newHash": "f073dc3be4da49a5fb43f1c5e75ddbcde0fe763ef34d2cd6ce728d3a9a0baaf0",
-      "title": "Node: ‪Dolmen del Coll de Medàs I‬ (‪2184301048‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-88C4E4D87DAD",
-      "url": "https://www.openstreetmap.org/node/5857040675",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "135b162fdd55e63dca7add38c538caad93e45c43882b18867baf2b4539650d5e",
-      "newHash": "802e4cebfb6748db00ec97f5f1554dd044aa69e5b1bc0c2ac727a9d9344a6e50",
-      "title": "Node: ‪Dolmen del Coll de Medàs II‬ (‪5857040675‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-686C58C22C31",
-      "url": "https://www.openstreetmap.org/node/5857040676",
-      "detectedAt": "2026-12-17T11:15:28Z",
-      "oldHash": "d301645039a416a97019440de2de3e938b9d55ca816f70d7c9c60cfa7daff2a1",
-      "newHash": "6b8de0adef467c741e5c0347e87d156a6562517ad89a764c153da0d6fcefcfb5",
-      "title": "Node: ‪Dolmen del Coll de Medàs III‬ (‪5857040676‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-2A3F25FBE02F",
-      "url": "https://www.openstreetmap.org/node/5550555735",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "44e9972ab561a3acbe09520392a769d9772e23899af92bd9fe9fad3ccca16a4d",
-      "newHash": "f11494c968703eb9bffcc071606b768f4d0f14a81b7f25c4170a81f0a069d7f4",
-      "title": "Node: ‪Dolmen del Solà d'en Gibert‬ (‪5550555735‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-C7B2B4F8710D",
-      "url": "https://www.openstreetmap.org/node/4702619540",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "b9259590cd0c0a7ba2087f0fbedcd4998411fccad3643b8d9e4db760c5ccfcbf",
-      "newHash": "0fea97a60badb70a78416d393b0981cfb3a0e42012da81e9209e8fafa4e1c6ff",
-      "title": "Node: ‪Castell i Torre de Querroig‬ (‪4702619540‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-7E62D3F93C8A",
-      "url": "https://www.openstreetmap.org/node/1532549523",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "a059f371f647ac75fd6813a3cec989f64eb72c0f6313aa371ea92fe7c1a68e59",
-      "newHash": "abacd7936f2cacf807f187231ac2163c69fead91b29d6e0571204382ecca845f",
-      "title": "Node: ‪Dolmen del Mas Girarols II‬ (‪1532549523‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-E8933F0EBE9F",
-      "url": "https://www.openstreetmap.org/node/1532549528",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "895029315ff25e0bad64971e8a4edb11eef1d692d29135e94f34ebe1032697fc",
-      "newHash": "d86b42eeac3a04026117e8ecd647b9d645f5c378ebedcd732cac1c9a31ebc204",
-      "title": "Node: ‪Sepulcre del Corredor de Mas Girarols I‬ (‪1532549528‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-3A0E93C7EF5C",
-      "url": "https://www.openstreetmap.org/node/3179816574",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "dfa5daf447975c501036a6b1a2b3a1a4deb542f0424408e42f7c74d1b3abc441",
-      "newHash": "8c6fb19020d459993742eeec7932733ea7ff0faedc86d855b0195a2dcc0d6383",
-      "title": "Node: ‪Menhir de San Salvador‬ (‪3179816574‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-D39D241F5B85",
-      "url": "https://www.openstreetmap.org/node/6220655647",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "fa567a11e36c129c6407a521b0f074ee4b076e781e9586646bda946ee3a6e052",
-      "newHash": "5b51d9ba4e1eb0114c3cb04980c12821db1d08b89af34a676f44205a93142296",
-      "title": "Node: ‪Dolmen del Barranc‬ (‪6220655647‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-C20B8136130A",
-      "url": "https://www.openstreetmap.org/node/3710611193",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "c4fb3529357d234f3e143c3a54ecb74aaa1c6641d407d4a861ff0c4b659999e8",
-      "newHash": "f98bd32461fd107f12e8b433401db0f773ee81b8b782faf1a9fc14c9eaba713d",
-      "title": "Node: ‪Dolmen de Fontanilles‬ (‪3710611193‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-AFBA5B27A89D",
-      "url": "https://www.openstreetmap.org/node/3710698958",
-      "detectedAt": "2026-12-17T11:15:29Z",
-      "oldHash": "4db2a2319f6dff08d43eef346bdec8c7dda5b8ec1389368ec616b49fd3b65439",
-      "newHash": "88d5cc5fb354c2b44f5a34f6d5bbce635fe996c76badbd6129c1fb5e5bdf03ee",
-      "title": "Node: ‪Menhir de la Murtra‬ (‪3710698958‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-8B96EFEC07E5",
-      "url": "https://www.openstreetmap.org/node/3710732556",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "12d093bc05f403fa351af531c62d20ecb6b5508422400935bb4de96ea4fd84dd",
-      "newHash": "902c251dae4895c87476d6beaf345526aa8204bbf7f55b1ba7f2f222940c85dc",
-      "title": "Node: ‪Dolmen de la Gutina‬ (‪3710732556‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-2A666A970A4D",
-      "url": "https://www.openstreetmap.org/node/469134110",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "5ce3ef8025ff9fdc990903459024cb13db8d8eb440ad061c00240a396fd37d50",
-      "newHash": "35c575eff5c8f673cf0b44a756111405b65ac806f1a0cc0288b8702ef93234a1",
-      "title": "Node: ‪Dolmen de Canadal‬ (‪469134110‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-5C8C204CDDEB",
-      "url": "https://www.openstreetmap.org/node/3710856916",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "f3ecaab54969f91c5348c0d3b25dc9cfa6059a9032afea4bed87231180734aa3",
-      "newHash": "6e3401c84991411ad3edf63f9a7d5b1531fbf856bccdcb207a603715005b1c39",
-      "title": "Node: ‪Dolmen del Puig de Pal‬ (‪3710856916‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-89C59A0E79E7",
-      "url": "https://www.openstreetmap.org/node/3710742116",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "4464d3c3b84ca7ee59c549f06e59e9cde4e2f452d0fe179a3e48a139572f82ed",
-      "newHash": "eee27586ce619f8a4a902f0f7e93c4a13797225a3b0f40bc442d19a2ce45fadd",
-      "title": "Node: ‪Dolmen de Tires Llargues‬ (‪3710742116‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-006CD5914EF4",
-      "url": "https://www.openstreetmap.org/node/3710789562",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "88f7b0a2560b1daf171eba2d66e7a3614c9c723a5d2c08ced8aabf064af9a151",
-      "newHash": "b562f9b68a276efeb6f73e3cf01313816dbf3db348030cace0a8a5abb53e2042",
-      "title": "Node: ‪Dolmen del Prat Tancat‬ (‪3710789562‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-STC-AUTO-2BA939E2CA69",
-      "url": "https://www.musee-ceret.com/",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "8a7fba46b11a937b10af13c409bdf0294b4aa77525ec94ce938cd6559b19be08",
-      "newHash": "9b21b90417d21dcc5eae770462844c28f0bb498ece50802b78eae0d047695cec",
-      "title": "Musée d'art moderne Céret – Musée d'Art moderne de Céret Musée de Céret"
-    },
-    {
-      "id": "ACT-STC-AUTO-CB98D4D91B9A",
-      "url": "https://www.openstreetmap.org/node/3710810551",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "9ad2d63d272d1deae48f4c5616445e676519d497a8197e2eea3c8ec6f16f369c",
-      "newHash": "7afb0a5182932197ecc82c3cb49347fccb608be907b2087209554c87c2de3fa7",
-      "title": "Node: ‪Dolmen de la Cabana Arqueta‬ (‪3710810551‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOULOURIS-001",
-      "url": "https://www.esterel-cotedazur.com/",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "f472662b0ce2512b59ae4ddb9dbbe8f3bffd958fd183900bbae0ee306521d083",
-      "newHash": "5dba3fd30b630d7130ea0cea3f41022296568e463847cd1d5ef844b6b51587e7",
-      "title": "Page d’accueil - Estérel Côte d'Azur"
-    },
-    {
-      "id": "ACT-BOULOURIS-046",
-      "url": "https://circuits.esterel-cotedazur.com/",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "6048d8d4631dbdbe54cad8f9d5099fc8934e47ea391cfdc7d0d71f68517f286d",
-      "newHash": "016d669d5c84ff4f2c81ca4dce534870e89c73c28b166c206f75f0a73b3085e6",
-      "title": "Site officiel des circuits rando & VTT dans l'Estérel (Côte d'Azur)"
-    },
-    {
-      "id": "ACT-BOULOURIS-072",
-      "url": "https://www.cannes-france.com/",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "e39c3cf189bb0cfae1c901bc80d6fd961c577fb66deccd9792ace700d2045d0f",
-      "newHash": "41d6454d72029e7aff96bcb75c5d70131b57c8fcbff641543d5a3fe2a5f7589c",
-      "title": "Cannes France – Site officiel de l’Office de Tourisme | Cannes Tourisme"
-    },
-    {
-      "id": "ACT-BOULOURIS-077",
-      "url": "https://www.visitvar.fr/",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "dc7af87b3c47edeca4de931e5d98a82024011582e50e64bf232660d28759ff59",
-      "newHash": "ef4f95d263a48ed9e3ad10507cc12f32f5e63311846bc81cf30f659dd8d5816a",
-      "title": "Le Var - Site officiel du Tourisme dans Le Var"
-    },
-    {
-      "id": "ACT-BOU-AUTO-7D1C5FB60211",
-      "url": "https://www.openstreetmap.org/node/3075087739",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "48631ba7c7be54aa2edc501b9974a9739e4ab210f3cff2b5c9fce975e227ec12",
-      "newHash": "d56d42fc9b0413c5a355746c8ac38ea9e435da5687e057c8fa46261c2c7180e5",
-      "title": "Node: ‪Khatchkar‬ (‪3075087739‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-F89F3BD6DF81",
-      "url": "https://www.openstreetmap.org/node/1718052671",
-      "detectedAt": "2026-12-17T11:15:30Z",
-      "oldHash": "722fcfd3c1a607c950228530cc68272a9db8281d19f9b670bb668b0f7007ca44",
-      "newHash": "61d7839e89f910df937c60bca51abf0701fd3a10de3ea1db68b3e443f04313bf",
-      "title": "Node: ‪Mont Vinaigre‬ (‪1718052671‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-CBD500E9267D",
-      "url": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal/a-voir-au-musee.html",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "7b994434aa12ee5a98a6bb235400d463f26cfe6a7e3c459bf48cd8b2e92a050f",
-      "newHash": "7cb809e3c02733d3c5f00cc3f664bfec331feedaa018655cf9d7be514da5c310",
-      "title": "À voir au musée"
-    },
-    {
-      "id": "ACT-BOU-AUTO-9314F4C7B5A5",
-      "url": "https://www.openstreetmap.org/node/2855617946",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "377e83c64b78f078c05671694b9facb61d903b9b65c44ef7cc82d451d66a59d7",
-      "newHash": "1eb4b0b0ff87a1ac4a3d8b5aee2d68632a6987e4bb57cfd0d64cc52d5c909e50",
-      "title": "Node: ‪Château de Vallauris‬ (‪2855617946‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-0B5423AF0DFA",
-      "url": "https://www.openstreetmap.org/node/2927541286",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "14de95f1b1ac8f44bec74dc2ebdfcdb39275dc7f9f8b088fd9e5a8cf869aecee",
-      "newHash": "9caa0e3b14cb1b7e644b6045812407a68844d225e2bed161d6bf607b890bddf8",
-      "title": "Node: ‪Colonne commémorative du débarquement de Napoléon‬ (‪2927541286‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-9F36B21CF8B1",
-      "url": "https://www.openstreetmap.org/node/527875869",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "1bf67bbefa9f34925ac42fdc3017d70f8b1662c480f83e40e05dfa8c94e6da4a",
-      "newHash": "0c0d2048fd34ce9ce6040d3dfebf3853debebd0ed5f9f312619a0d02eac71c7a",
-      "title": "Node: ‪Oppidum les Encourdoules (Cordula)‬ (‪527875869‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-3103A039D665",
-      "url": "https://www.openstreetmap.org/node/2826673998",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "91ac377f1cbc50623df51f29dc1ccf0f9e6247038f33370ee17a3598fb5d1399",
-      "newHash": "253da4cc44a965aa6197a571917735eda55161974bd125d14b86cad0a8894a2d",
-      "title": "Node: ‪Monument aux Morts‬ (‪2826673998‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-BD263707E11C",
-      "url": "https://www.openstreetmap.org/node/2281179859",
-      "detectedAt": "2026-12-17T11:15:31Z",
-      "oldHash": "cde9e2f935ec2df2150d01a51013480f7b1a89c320d0d13b8eef501d0d294e78",
-      "newHash": "a7c5f24f579a2a704070ac2f24fa12f068a8bbc744fa0c700fb2a832d7cfbf8d",
-      "title": "Node: ‪Dolmen de Verdoline‬ (‪2281179859‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-47CF9337C69C",
-      "url": "https://www.openstreetmap.org/node/3830657551",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "57f987f96328d5c1d5c7761612749c6fe350262f890d89b8c691493ea41fa464",
-      "newHash": "ffec258008333a4b3944b984588cbfc93d7d829c3614dc93ca49b48c5748bd53",
-      "title": "Node: ‪Bat'Ski‬ (‪3830657551‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-E2402AB46332",
-      "url": "https://www.openstreetmap.org/node/3748359909",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "6bb462b7900601cc908566286e95fe23c27ec165f1e248c63165d226c4171b1b",
-      "newHash": "583ff433d04a19ce7a3ebc4a806ff6d73bfbffa78c0cdd45e106c436b004163f",
-      "title": "Node: ‪Complexe Sportif Croix Mallet‬ (‪3748359909‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-F63CA7AA102A",
-      "url": "https://www.openstreetmap.org/node/3748359912",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "4141fcdfec30522cade2a70824ed8afe5c63864263af6fb45cc5b31d5651d498",
-      "newHash": "cacd108a55020b3d5952988bd8b07532ad3287ff3429a9c79d1f9662a5152f9a",
-      "title": "Node: ‪Société Nautique‬ (‪3748359912‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-3BE6B0E9F7A5",
-      "url": "https://www.openstreetmap.org/node/3748412949",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "a470e9e4cc3b0ba1603ddaf9af39e7137ad8f6b0a5ffb60c470f29c607e07b56",
-      "newHash": "14c0c0860ecc18550c2e3639db91f8b3ad492658f107da04524b5a1c37053c1b",
-      "title": "Node: ‪Tennis Club Beauvallon‬ (‪3748412949‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-1333158989FA",
-      "url": "https://www.openstreetmap.org/node/3195527033",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "37c1e8d5e8fb12c4e4a50603d1a7e20a496fb0c16ca8058d77897dc5b6c9600e",
-      "newHash": "fa257ea1301c2034e78655905a30e194282914b2d3226c3e01f3cda00aadc3d8",
-      "title": "Node: ‪Keep Cool Callian‬ (‪3195527033‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-15C86DD62410",
-      "url": "https://www.openstreetmap.org/node/4270475130",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "a23bd1c8c3b7442a64619a23cb86ba8c168c99d49235b24ffc222079388e4934",
-      "newHash": "ab3d7edbfd27dd45ee3136df84978807c9f5b8ad167257d2375597f5501b753c",
-      "title": "Node: ‪Château de la Ferrage‬ (‪4270475130‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-95C1EC837A96",
-      "url": "https://www.openstreetmap.org/node/2965600879",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "8e2fea5c87df89e809bb914370af6e1e51134db8a6140db67c70100b861a9640",
-      "newHash": "ffa081d45957516d9040c735f59a09e971d6368132db43b6e9354abd05315aa4",
-      "title": "Node: ‪Association Yacht Club de Cannes‬ (‪2965600879‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-4E7B5F1594AA",
-      "url": "https://www.openstreetmap.org/node/2965600880",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "81a712818c5bd025126da3bafd743488632a82bcb130e320f45a3c2779001e6c",
-      "newHash": "9ee93065710e3f407dfaf0da029d24c5895d9247cfe2b281b7116d9374eb6daf",
-      "title": "Node: ‪Club nautique de la Croisette‬ (‪2965600880‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-E1367D1F8447",
-      "url": "https://www.openstreetmap.org/node/2965613343",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "755cd04280efdf95aee505f899de35918c1de27c56ad51c44b1bef51ccae7e4b",
-      "newHash": "f9ade9085854b2f7d8af6909898b8281b978fa2b88f46a8e37be2fcaf87111e3",
-      "title": "Node: ‪Base nautique du Moure Rouge‬ (‪2965613343‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-DF865DF5D5D8",
-      "url": "https://www.openstreetmap.org/node/1149504457",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "e3953386dcb5e8002883a3af3e8ed1393c6ec20faf49403fe93cec0cd5e4303b",
-      "newHash": "5b37958f6cf1af1a22846ae2f3117aaedaadcc61beb62fa09444d7dc1502e0a5",
-      "title": "Node: ‪Ferme Equestre Lou Recampado‬ (‪1149504457‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-8B53047FA40B",
-      "url": "https://www.openstreetmap.org/node/3748370493",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "d2966b70cade4261097a4bac3697ea86ab428820befa80e5e39b7334e4893bec",
-      "newHash": "7d295d1b32a972ead0aa419fe5212503e13702aefc8ba6513fc89514185a1215",
-      "title": "Node: ‪École de Voile‬ (‪3748370493‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-4D20DEE8D92D",
-      "url": "https://www.openstreetmap.org/node/447770137",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "9260e8102e40c5344bdb6259547df9c33ea7be6d6e2961a95fb032c5006450d7",
-      "newHash": "2002871ce1e768c12af0a81056c425bd12ebd0b92ff921af2f713779a0a5c752",
-      "title": "Node: ‪Port Grimaud‬ (‪447770137‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-EB6C023C28AC",
-      "url": "https://www.openstreetmap.org/node/1699520701",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "942970faa7e4e4cc6bdf0c88b76c1c3b97f15310d2d1582fc62a5e33b5b63819",
-      "newHash": "cbabbdf08ac694fe5cad83cb7c8d5f589a5268e64460fc6d59a39c09807069a4",
-      "title": "Node: ‪Stade Montauroux‬ (‪1699520701‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-97C26D6B0F7C",
-      "url": "https://www.espacedelartconcret.fr/",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "8cec0169781949dc6f2a8971ee3719aebcefb3f0234cfc668edc8e179241c4ce",
-      "newHash": "51b95c1f687f89800b0ec655e2660598f56d332c630a1d5931f9ff16ddd4f8cb",
-      "title": "Espace de l'Art Concret – Centre d'art à Mouans-Sartoux"
-    },
-    {
-      "id": "ACT-BOU-AUTO-862E93C9E265",
-      "url": "https://www.openstreetmap.org/node/2965613345",
-      "detectedAt": "2026-12-17T11:15:32Z",
-      "oldHash": "02719ff4c577f1b96c9023e070fb821f7febe1fd9ab3cd1691f49937fca18ec7",
-      "newHash": "61d4ead5da12ce36568b9a268681964cf226e86270402e86cf8d195568d30f27",
-      "title": "Node: ‪Club Nautique de Golfe Juan‬ (‪2965613345‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-BOU-AUTO-8E841EC06ACF",
-      "url": "https://www.universaltraining.fr/",
-      "detectedAt": "2026-12-17T11:15:33Z",
-      "oldHash": "8aac7886bd833d439d2f8ad023df1dc5348ca5e1b1960e020fb2c19f077e2b64",
-      "newHash": "5d788f2f61cb8d512c5be1be6be338c9715e9847d63f1e10addf0b7e12c9dabd",
-      "title": "Salle de sport - Fitness et bien-être à Cannes/Mougins"
-    },
-    {
-      "id": "ACT-BOU-AUTO-BE65D9F54E12",
-      "url": "https://www.seillans.fr/points-d-interet/maison-waldberg-musee-max-ernst-dorothea-tanning-et-stan-appenzeller/",
-      "detectedAt": "2026-12-17T11:15:34Z",
-      "oldHash": "e7b98bc0ca50d0ae041361c6d5670e8a8e199ca3a974cf20f2ecafc23aa845a6",
-      "newHash": "d0d970a40ef3bb84eb1669b35f37db849bc537570df68adb48a8c4f96c98ae3a",
-      "title": "Maison Waldberg - Donation Max Ernst - Commune de Seillans"
-    },
-    {
-      "id": "ACT-BOU-AUTO-68DCD2C1E7CC",
-      "url": "https://portsdesaintraphael.com/port-santa-lucia/",
-      "detectedAt": "2026-12-17T11:15:34Z",
-      "oldHash": "b837a2a53eee43a425f8ed47c9dbc59ac9114cca666b77beae93340741d21842",
-      "newHash": "1f6643c63bd002f13f488bebd6e7d5c823439a401e3dcbf234089abd89e54276",
-      "title": "Port Santa Lucia - Ports de Saint-Raphaël"
-    },
-    {
-      "id": "ACT-BOU-AUTO-E555BE235233",
-      "url": "https://www.cnsr.fr/",
-      "detectedAt": "2026-12-17T11:15:34Z",
-      "oldHash": "82affe1e859bc710a370a700aba4b47d1329314bdb74a673f912f79b21e52710",
-      "newHash": "345a6e487be54d684fa0ce5f6e72db8d82f0d03472b973cae538903fdc52710a",
-      "title": "Club Nautique de Saint-Raphaël : école de voile, stages et régates depuis 1927"
-    },
-    {
-      "id": "ACT-CABOURG-001",
-      "url": "https://www.cabourg.fr/",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "582a494a3555d96e8a7ca24f54e95d51c2b2168645ade9e8f4aaed4bc4f6f57f",
-      "newHash": "cc4b7bf0fd738b8a02357e24b7b2a109838e4608c5d492f0df4fa31be6d3295a",
-      "title": "Accueil - Site officiel de Cabourg"
-    },
-    {
-      "id": "ACT-CABOURG-030",
-      "url": "https://www.normandie-cabourg-paysdauge-tourisme.fr/",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "e04845aa5b080db88d76ae8961b34c780f5249933c41d55df1301582da2ee9f1",
-      "newHash": "afa921226cbdc9848fd2a6e5a34dceabeb6f380162b07a834ca65fd551187457",
-      "title": "Normandie Pays d'Auge, le site de tourisme du Calvados"
-    },
-    {
-      "id": "ACT-CABOURG-043",
-      "url": "https://www.normandie-tourisme.fr/preparer-son-sejour/a-voir-a-faire/",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "a274cdd2706ad0cd0d76ddc0cab2a8b4ad498ef3d1817bd62dd3756d1441434a",
-      "newHash": "6a1334736760c3197c91a2576dd3c9de40e1d10f87347bca89b90578943132ce",
-      "title": "Activités, musées et sites naturels à visiter - Normandie Tourisme"
-    },
-    {
-      "id": "ACT-CABOURG-047",
-      "url": "https://www.caenlamer-tourisme.fr/a-voir-a-faire/visites-et-activites/",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "fa4413214ac7bc965ab9b33272cfbab741b4f1f6e00009517c477e16e7d5d17f",
-      "newHash": "4f337fbfe47181a8b416f4288bb3ea2499fb5de9e402b7152da3e605be064fa3",
-      "title": "Visites et activités - Caen la mer Tourisme"
-    },
-    {
-      "id": "ACT-CAB-AUTO-190D8D915148",
-      "url": "https://www.openstreetmap.org/node/1785206379",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "be160d79f9efc12b81a3fc4d3b7284a57c9884fc945e4827a65e9907a9df6c7e",
-      "newHash": "f94f5b5b48e9f0b1d794f1636988c4a1f15f705a25943a4a236eb1a48e4b92ca",
-      "title": "Node: ‪La Flamme‬ (‪1785206379‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-FE8ED91EB454",
-      "url": "https://mba.caen.fr/",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "0a2cb4aca5092154bb097dc2d58cc089a76b0073af58ae73d83050919b24596b",
-      "newHash": "8216ef43c515a8b5b97e7f900dd5f363ce9ce75838f6eef3d8a7d2e4c94dae0e",
-      "title": "Musée des Beaux Arts de Caen"
-    },
-    {
-      "id": "ACT-CAB-AUTO-878BF3139AEC",
-      "url": "https://www.openstreetmap.org/node/2046174410",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "c8ed953d16784dd05315994ade7da65c4793f8da21710a95899e89526c68147c",
-      "newHash": "e9f6308df9857869e8ee4073619618d0677c33b37848ad844f0181d12929234f",
-      "title": "Node: ‪Louis XIV‬ (‪2046174410‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-96762E4C1AAD",
-      "url": "https://www.openstreetmap.org/node/4875713272",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "fb75af9458cee48ef7ada31eb8ac2b75aae3a71935ac988eba07e3d5f3887cc7",
-      "newHash": "980241b7763c29b8c8e85f75b0e8f212b3292b9c95004385c670c4f117a3b832",
-      "title": "Node: ‪Haras de Varaville‬ (‪4875713272‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-755F4BE95095",
-      "url": "https://www.openstreetmap.org/node/1901784364",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "4929d4e5d466ac42e4814b57086fe9400254e1dbacd4410bab4a7f65004653bc",
-      "newHash": "986336db6009a141f7b584fdee6968a48de9a3d1b3d2a718b8871cef45801f0a",
-      "title": "Node: ‪Méridien de Greenwich‬ (‪1901784364‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-2DF88B24F836",
-      "url": "https://www.openstreetmap.org/node/4856015936",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "ae49593d7ba56f17cb5f754d58e0ffc3acfaeab57ea1e27e28461b7c0f8ce145",
-      "newHash": "5db9e79fd9a922f62cac962a0fc2348765bef1cd6ad886232ee342201edf9873",
-      "title": "Node: ‪Manoir de Tourpes‬ (‪4856015936‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-64D8C7342758",
-      "url": "https://www.openstreetmap.org/node/2806371031",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "0f969534ed1957bc517989781f7ffb11b887e40e777155cfd351146e48840d75",
-      "newHash": "63b51c5f2b2d0007d5c28c65d55aeac5c2efbd93e9bbbdd2970f271beebbc250",
-      "title": "Node: ‪Monty Montgomery‬ (‪2806371031‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-7141AFF8EA9A",
-      "url": "https://www.openstreetmap.org/node/4859842923",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "59800b37cc381a78413ea4430c389dd199e41394d0d5bf93b4a46c30a22a85b7",
-      "newHash": "d419361132d6e4f1fa9cd25f619ea134a5769904144a44e1bfe764d57fc4716e",
-      "title": "Node: ‪Site archéologique de la maison forte du Ham‬ (‪4859842923‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-EA3A5BF4CE73",
-      "url": "https://www.openstreetmap.org/node/2610724778",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "f387e6595172e7ac202d1887329ea6e6641e81ca17beb762227a1fd7a53b3dd9",
-      "newHash": "860d549495f79d74b07675396216df05f389f30f2ad8cb166c471c05c5b80669",
-      "title": "Node: ‪Château du Heaume‬ (‪2610724778‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-DF3B60646150",
-      "url": "https://www.openstreetmap.org/node/7666880832",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "8a197688c41384ed8db9d955c899157f89aeb3b475b1d4b6236ae23a1a5a0c21",
-      "newHash": "9e3b8df54a2626b129d0765712fa335c40a3b8cd97ac78b663fa85dc95b9fbeb",
-      "title": "Node: ‪Monument Signal‬ (‪7666880832‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-CE8A8722D28D",
-      "url": "https://www.openstreetmap.org/node/2610724865",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "d02777c165bdb99c6c9688d85dbde9f08e5b0cdd93c3dfc9777145db6c826078",
-      "newHash": "f37343c34c5bdf2d44b31c348f801969f52a165a34d75429c2b72b5710a8284b",
-      "title": "Node: ‪Château de Guernon-Ranville‬ (‪2610724865‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-50419094E269",
-      "url": "https://www.openstreetmap.org/node/4451922842",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "1c7f5b7e9ae875b0d1b7b8594480358fec95adcd77d8a8c62cc40acf80bdf354",
-      "newHash": "36941b083e90c8454bf00a1793e838b87b8c38f689f573d0f6aac240a1c2c312",
-      "title": "Node: ‪Motte féodale d'Annebault‬ (‪4451922842‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-1859C096A4AC",
-      "url": "https://www.openstreetmap.org/node/4875713290",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "8fed408893a7286fa0379dbd3c965976762cca870334fb16fa5cbc10a37e5d23",
-      "newHash": "ed8735f8d0d3b9107c9aac352e9df29521350950630b700ef480c8c440c39247",
-      "title": "Node: ‪Villa Sayer‬ (‪4875713290‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-FEE512597AB0",
-      "url": "https://www.openstreetmap.org/node/4859354338",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "b69b324be4aa7554edc56e5f92125b1c4cefc393791cbaa3492a2c9c3c93502b",
-      "newHash": "4728061f4a513e5ad5c9f69de45d60ace8d2b1e69d2987d4789b39bcab2d6229",
-      "title": "Node: ‪Manoir de Prébois‬ (‪4859354338‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-7622E953941A",
-      "url": "https://www.openstreetmap.org/node/4859842926",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "c54a31a3a964ad2aec1f3fe734a0abcb170bce5e150826d2f56bf9bd66da5bf4",
-      "newHash": "8230d3ef5f0494eeb0dd434f847046127b858fa480e62ed18c99326c59fb5f51",
-      "title": "Node: ‪Motte castrale de la Cour des Domaines‬ (‪4859842926‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-A3F0414E8E92",
-      "url": "https://www.openstreetmap.org/node/4859354337",
-      "detectedAt": "2026-12-10T20:11:46Z",
-      "oldHash": "395305059b4677e708ca4083920f537395737bda92114395bf2d49a971b57d5d",
-      "newHash": "6d94674605f3d6e11c0252d709dfaf418546b57afea8e2a3347c4715dc49c9f4",
-      "title": "Node: ‪Manoir Le Lieu Calice‬ (‪4859354337‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-44E800D0B623",
-      "url": "https://www.openstreetmap.org/node/4859449314",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "ee786f8cfe9ea4eb5971761e55cdd7042a39e8d4421475c99b05a709ccb493f6",
-      "newHash": "ff79eb661245570e64b409a17c18a7313ae370497515ff5a40a3882ed14cab5d",
-      "title": "Node: ‪Manoir des Groisilliers‬ (‪4859449314‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-D90226C096D1",
-      "url": "https://www.openstreetmap.org/node/4856015937",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "8933bc0018c93ecc513272d4433bf8f4ed1e4185c6f39ad896a66f63bb066c89",
-      "newHash": "dc480b9c2534344e363d7333e41bb170360ab6ca1878ed94b07445a11bab6525",
-      "title": "Node: ‪Manoir de Glatigny‬ (‪4856015937‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-3F80EB15D820",
-      "url": "https://www.openstreetmap.org/node/4875713280",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "1395fc52ca77fec1a464bcdafde90dec114bc97b3880d44a66110ca7b7dbfe8e",
-      "newHash": "ca03d5df1d5826b92145fba45ea4f6740eb66562525f043a2e07f4e10e1356b2",
-      "title": "Node: ‪Ancien prieuré‬ (‪4875713280‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-0F3E4FA635F7",
-      "url": "https://www.openstreetmap.org/node/9634497749",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "d9fdb2216293b7aca794485b633c98587e03c19c4962e9350a039d1a3e6e0e4d",
-      "newHash": "3f1756d8c4bc8fc8ad159a7fe08b7af3f717cf9a51238446d1ca810984bd9cef",
-      "title": "Node: ‪Les Pierres Branlantes‬ (‪9634497749‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-7A5BD8767C7F",
-      "url": "https://www.openstreetmap.org/node/1912464484",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "8462983fe889add390b5618dc460345dc50bef906a26904845de8c7bdbfcf0bd",
-      "newHash": "439e2ddff34815305074cf4d2fae390465ec13525bd12cba4e4f2d7ab25ebd4b",
-      "title": "Node: ‪Manoir d'Émiéville‬ (‪1912464484‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-72D42F70EB86",
-      "url": "https://www.openstreetmap.org/node/4859842936",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "cfd0dace0acdddb6a4812b9b0434e11583462fd7c0903ed86fd0e9224262c0f0",
-      "newHash": "38b2c357f2f0729bd0c1a5c7f348732b8d0c8f421f9e0a082540d2b607d84f7d",
-      "title": "Node: ‪Ferme de la Vallée‬ (‪4859842936‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-32BC73CDA26E",
-      "url": "https://www.openstreetmap.org/node/4859449304",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "bdc88b97f1eb68db208e55f1ae41089dbad05dd14fcf7e7bd96f03fd804b45ed",
-      "newHash": "a00d6f36cdc46e7cbe14a66875a6382c47de3374adcb509a7e02cb005e4568af",
-      "title": "Node: ‪Manoir‬ (‪4859449304‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-5FF349DD07C4",
-      "url": "https://www.openstreetmap.org/node/4853753706",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "0dc0f50528a55dfa5a04edebc6414343ad7f2cf5701f2623b665bab05e507cfe",
-      "newHash": "9a6cbf71669ac902f142ff4ae9fff1e5363f27b1202828ecbe95ed61bfb794d0",
-      "title": "Node: ‪Restes du château de Guillaume le Conquérant‬ (‪4853753706‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-091FA8F44A7C",
-      "url": "https://www.openstreetmap.org/node/6439426930",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "686dfc87faf950de8b975a0718901c48ed1771c5470ca5bdea41fd63eb91453a",
-      "newHash": "e0caa9f13facfbeb85e14a6d7a64c651f860de2263b1a7f3e96f71815e2c1f04",
-      "title": "Node: ‪Pierre de Luc‬ (‪6439426930‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-FB437036F57C",
-      "url": "https://www.openstreetmap.org/node/4859354349",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "ad00c18a5d2d51b0564d9803171a4cc5ed5cde2fceecc0a40f854481299eac1f",
-      "newHash": "824db6f6a568cd011592c6b41f63f4a8c2f33473f3215e9335c803924960abe4",
-      "title": "Node: ‪Manoir du Bais‬ (‪4859354349‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-ABD9ED8FE44B",
-      "url": "https://www.openstreetmap.org/node/4859354350",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "48e6e0e33360d141c62ad86af8a87369fe737ec69ff9cf6870469d32a6f6b06e",
-      "newHash": "5e481ef3a9344f537e40b969d730b11e350c15394e3bb41b4315cf071da90303",
-      "title": "Node: ‪Manoir Le Montargy‬ (‪4859354350‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-BE723690AD00",
-      "url": "https://www.openstreetmap.org/node/4859354348",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "8de062a0fe3fabd24ae3692cd053399a24e172ca0cd12ff88485ccebea8a67e4",
-      "newHash": "ba06e7f1cb4f34d7fe7fbbaa4593763e68b0629b3b4f560173f6154949c92275",
-      "title": "Node: ‪Manoir des Evêques de Lisieux‬ (‪4859354348‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-CAB-AUTO-1B5133818BC2",
-      "url": "https://www.openstreetmap.org/node/9469113431",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "7aa0fa019447ebf1ce94e06a9cf174dc17d50cf189c3f858a0e6619955021ee1",
-      "newHash": "7be0c3a7dd056749113b23af44a781499ac5484611d360981ff95c5a1a20b9d9",
-      "title": "Node: ‪Stèle de 1841‬ (‪9469113431‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-013",
-      "url": "https://www.louvre.fr/",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "adcaecafe90de637c706b51a8ca33f2be7562c5abc907ebe9d7e331cfd9e60d1",
-      "newHash": "d324fe646d6148da21063966c06330f5b4a6206de58890630c455538b7d76a82",
-      "title": "Site officiel du musée du Louvre"
-    },
-    {
-      "id": "ACT-PARIS-085",
-      "url": "https://www.chateauversailles.fr/",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "b03d5c27bf2946ae6af93bd172dad7a8a6284b6deee0a908517a9f3905988d39",
-      "newHash": "1a7218b390ffa9335236626866e53141989fb12b90aa8ab3ce9bc372e2a9bc80",
-      "title": "Château de Versailles | Site officiel"
-    },
-    {
-      "id": "ACT-PARIS-094",
-      "url": "https://www.chateaudefontainebleau.fr/",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "5ff84f749e48d3fc8472133b2ca2ca3177ccee3713d9633b18c399c9219eedca",
-      "newHash": "97a405a6f504ef2c6bf6188bdf361c9c8bf5ac950ef0b395505008b921982f48",
-      "title": "Château de Fontainebleau | Site officiel"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-9E62F42354C9",
-      "url": "https://www.openstreetmap.org/node/191031796",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "342afcc532515e0e231cef97a228c0dea86e7ad54e9ef4b9ae506259ea09a399",
-      "newHash": "23e0342dc57fa970252a2750eb6447695b60eca01e316513d37e8db41c992770",
-      "title": "Node: ‪Point zéro des Routes de France‬ (‪191031796‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-F58D7D0DA0D3",
-      "url": "https://www.mep-fr.org/",
-      "detectedAt": "2026-12-10T20:11:52Z",
-      "oldHash": "1e9b84581e2773ddc3d6badc090e174dcb3f79c0ec4654e71a0ca043b7c7610d",
-      "newHash": "b526ac3c239841d44b0bdf611a9971dd74a353594d2ac1a318830dbe731fb3d6",
-      "title": "La MEP"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-A5052F4C11D8",
-      "url": "https://www.petitbouillonpharamond.com/",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "4cabd7c7aa60bfdbc30c08171f7fd061ea86dcfd259657461d952923391b1dc8",
-      "newHash": "362d3f3a008766d608bfb168e9ddb0a6c00946972e65957330b1b8f7aa845323",
-      "title": "Le Petit Bouillon Pharamond"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-ED4C032A4DA8",
-      "url": "https://www.maisonsvictorhugo.paris.fr/paris",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "6db9db9f13a9ace8586c7876093bc803b212dcc3803578bb66a7aa9103ca1f6b",
-      "newHash": "e70765385a72915ae198b97060c06d38f580baf960cfc0cf5f83b83bd9af7dbd",
-      "title": "Maisons Victor Hugo | Paris"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-EE3CD1FE04A5",
-      "url": "https://www.bofingerparis.com/",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "d443dcc197c81d7a8fdbd623313662918f7fdabee23874ecc506aa09df339ea8",
-      "newHash": "ddc104c759388586d3022440aa9f6733bc6093ff2b1df579419381fea91bd6f0",
-      "title": "Bofinger / BRASSERIE – FRUITS DE MER A EMPORTER / Paris"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-64B8926199CA",
-      "url": "https://www.openstreetmap.org/node/530585154",
-      "detectedAt": "2026-12-10T20:11:47Z",
-      "oldHash": "08b2a24fdd308d7b7138255962e90af9d607ef4834dfc2aa6e7f19010aa436d0",
-      "newHash": "365d26776248749c14593f4bea7dbaa9f71c6e34eba6ac65a5c729fed997907f",
-      "title": "Node: ‪Fontaine Cuvier‬ (‪530585154‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-74229B0E9D2A",
-      "url": "https://www.daliparis.com",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "2bd60bf20a1fc79ee7eb1e58698e72444a7075f181cc47ada18f4b42c8412df1",
-      "newHash": "5ec2d63ebe089dc400f52097b683ef6d47a9f45ca2a9c9adf691efff41f1f494",
-      "title": "Dalí Paris - Musée dédié au surréaliste catalan • Dali Paris"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-EFAE8D21002C",
-      "url": "https://www.museecarteajouer.com/",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "3f2a4e3019149029010db69fb4835254a8f7f83df7433a549828ad0192536161",
-      "newHash": "cf1f8f3a0601b0b9ae1708ed7dc28a5e37937cb9331682ccfb107738547018d0",
-      "title": "Musée Français de la Carte à Jouer"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-5A5D647208A2",
-      "url": "https://www.boulognebillancourt.com/loisirs/culture/les-musees/musee-des-annees-trente-1",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "f521ba21bb5ee15e16af48406970f3b9fecc7a46a75796ba0efe6596b521623a",
-      "newHash": "266ab540559cd8677efe862f34cd264687b124c30d605d752a792ec0b1140bc6",
-      "title": ""
-    },
-    {
-      "id": "ACT-PARIS-AUTO-BC9DE207DA96",
-      "url": "https://www.openstreetmap.org/node/517719949",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "5825edb936556efb7adde2cc67377426d79416d23c5acabcf014b316a2bb061b",
-      "newHash": "ce5596c3a827d7f2c4ff3e428f00b2b20d7ff684e7c74025c3c3f48dd1be291a",
-      "title": "Node: ‪Obélisque‬ (‪517719949‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-283A0D58EB51",
-      "url": "https://www.openstreetmap.org/node/326372977",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "eca380d6ee2333d078341f54283bc924eb4dea2a3b2ea89ddb223a562b1a40db",
-      "newHash": "33d65cef61feb08746a699b57f8702bf98c6d7aa18bf9a8c52127b02664eefee",
-      "title": "Node: ‪Robinier du square René Viviani‬ (‪326372977‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-FCF7C95F3925",
-      "url": "https://www.paris.fr/lieux/gymnase-buffon-3188",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "14580f80c365ed2c3f52eea7a9bba74f6c072b2ad7c17c54560611de89369db5",
-      "newHash": "7b05eafb0ed42b28794cbcccff289036a395e76ac622ed769b4e8a06c5e05932",
-      "title": "Gymnase Buffon - Ville de Paris"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-1D26DCD28BD8",
-      "url": "https://www.openstreetmap.org/node/428054194",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "9441da6942989ebe7f80fc3c2c75c99a9af79cd7db4c7a906b4b3275475c46b8",
-      "newHash": "d978cbb9240414417cd374fe0878040d4b58ce835dfa1096eabca492e18cc587",
-      "title": "Node: ‪Folie Titon‬ (‪428054194‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-4CB0644B5491",
-      "url": "https://musee-moreau.fr",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "8aeb4a28cba16aab70abb4b42209b6efdb3562e09470355792d33bf9268d1ebe",
-      "newHash": "5749ce07d5d9b5cf5d71e65cc93121ea06ac6a2ebd3840be19b9492df3516a91",
-      "title": "Page d'accueil | Musée Gustave Moreau"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-D269E2C2BFFD",
-      "url": "https://www.openstreetmap.org/node/918240892",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "cfaa7ae6f5f9021dda55a69075bcc9dd381b54c11d50cc0034b1e9f7fe2d175d",
-      "newHash": "7620470c3d33a59faddea774ae7001cd6700e3ea0497da89786c2f6c438749d3",
-      "title": "Node: ‪Jacques Cartier‬ (‪918240892‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-42450D9BAA5F",
-      "url": "https://www.openstreetmap.org/node/918240758",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "6a7b7a3de2a41be7a75128b92a3c24a1832be84d9e6e7278a94d268594b4a060",
-      "newHash": "92d9f7220cfe55e6cb4b310c0090ecdbf90d8aa3bee68fc8b02fa18f2086e812",
-      "title": "Node: ‪Samuel Champlain‬ (‪918240758‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-838E26B05933",
-      "url": "https://www.openstreetmap.org/node/570349020",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "a78652c3cb55e3108040734991d53d8409d90c4d0e3509b0d47eafb0aa3d5662",
-      "newHash": "89fb2471e2e2a9b4f9137c700b1f896ff248ddd1fb24e5e1fdf7adeadf91efd4",
-      "title": "Node: ‪Statue de George Washington‬ (‪570349020‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-C2B493AE8B8E",
-      "url": "https://www.aphp.fr/musee",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "9c9928bebead0fbea2ded4e413feded86b89c589a466e1e0c91ac8ae9050e9a1",
-      "newHash": "0c2d40f7231f9da38061c6a5d8dce45565dfec989ca9ba43dde9040a157bd234",
-      "title": "Musée de l'AP-HP | APHP"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-7D3A3D3C83EE",
-      "url": "https://www.openstreetmap.org/node/260279489",
-      "detectedAt": "2026-12-10T20:11:48Z",
-      "oldHash": "4c63d9915ef67e5a9c6c54200b83a4c34de0dbd9336530783140a7b6d331b0a1",
-      "newHash": "5de6886ddc6322886aa0d01c6f0878a0f4d33123feb34b762509460b19e5106f",
-      "title": "Node: ‪Mémorial du génocide arménien d'Issy-les-Moulineaux‬ (‪260279489‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-1A6CC1119751",
-      "url": "https://www.openstreetmap.org/node/457509221",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "b5f080652a0c3082fa54bb5a0509f1ed76f97b8ef9896b93b287adc548c58d03",
-      "newHash": "d8426515ea94c46d2087d05c3e3826af989ae96d5d86c55e05f4136fe779c70b",
-      "title": "Node: ‪Monument de Buzenval‬ (‪457509221‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-49E2423D7D35",
-      "url": "https://www.openstreetmap.org/node/611912940",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "87d20683cde92ff7272ebdbcd7cadb3105a908f286bffa8fe851e9f5860b584e",
-      "newHash": "c1f2a0ee47ef31ca15681ac3a0a018f646d7dc9fe484ebf2933e59ee4faac729",
-      "title": "Node: ‪Château du Rancy‬ (‪611912940‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-9530D51AAB1C",
-      "url": "https://www.openstreetmap.org/node/848963621",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "931f3731305c52a7796d987684be0a7bca0c8fef991c81a845b32915dbdf667c",
-      "newHash": "39337374ce855fd67f6e73d5c8a8d404266ab78979bb77b3d7098c8496bd2fe8",
-      "title": "Node: ‪Niveau de la crue de 1910‬ (‪848963621‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-2A61264A6CE5",
-      "url": "https://www.openstreetmap.org/node/961586210",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "c8eff6e3060141186fbf8ef63562a9017548d7c49ff8fe46d7eaab2534116575",
-      "newHash": "202894d54859dcd6cebb27adf92e0aec592e4ae9fdf485265226598f3b2c79bc",
-      "title": "Node: ‪Ancien hôtel-Dieu‬ (‪961586210‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-6B9EE82C6C0C",
-      "url": "https://www.openstreetmap.org/node/305305619",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "c186410a662cf721138cbbb413e86f845bbdac782e13f16102794bfcaba484da",
-      "newHash": "dd9df3047f0695fe2cc27265f6be927e234e75568ede32ed58977d81afa6dbdc",
-      "title": "Node: ‪Monument aux morts‬ (‪305305619‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-PARIS-AUTO-A0582F5608AF",
-      "url": "https://www.openstreetmap.org/node/878453850",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "09917b0a1a71ad9d75a95b8f6d8fc0b8fade7665ffd0bb1ad99b9f5660bc3c73",
-      "newHash": "7eae1ac1c3dfc32c97559d047e5a1a4f740716402f0ed4ed27bff1b5509c3586",
-      "title": "Node: ‪Monument aux morts 1914-18‬ (‪878453850‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-ORSAY-001",
-      "url": "https://www.destination-paris-saclay.com/fr/",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "420b3ae2f6456870ae5d12e87843b571697d172bd2412a878ddb8b303f6161db",
-      "newHash": "9146a1d561c2f35eafa2bae836be408f6ebe5454ab34049bf6914b2b9270fe1d",
-      "title": "Destination Paris-Saclay"
-    },
-    {
-      "id": "ACT-ORSAY-035",
-      "url": "https://www.parc-naturel-chevreuse.fr/",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "354d3535288a18121f7e71e575ddabf22ce15f7564237b4d8e82a57ba0083eb6",
-      "newHash": "117130a52613de9550c91befd921c850dfc2666ee57a27ae35625d54f8a3b72d",
-      "title": "Parc naturel régional de la Haute Vallée de Chevreuse | Parc Naturel de la Haute Vallée de Chevreuse"
-    },
-    {
-      "id": "ACT-ORSAY-049",
-      "url": "https://www.rambouillet-tourisme.fr/",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "06183729977af9afb057c7f168f54b42fcd3e40f1944d9c486c2c55e2c60b4c2",
-      "newHash": "8b263092a458784e92f7fc6fa84346e86a33fdfbfbf6789e19d9d72a58c253c6",
-      "title": "Rambouillet Tourisme | Site officiel de l'Office de tourisme"
-    },
-    {
-      "id": "ACT-ORS-AUTO-23E0CF86C3F9",
-      "url": "https://www.paris-conciergerie.fr",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "34182c432cfee081bf796b894afca34bab73e987be0c57ed5ac9168940efd346",
-      "newHash": "087077d6acf7888d00986ff6dde85d9594d9f67a72b8f8efe5eda01b6b078eeb",
-      "title": "Conciergerie"
-    },
-    {
-      "id": "ACT-ORS-AUTO-5CD2D07B8C7E",
-      "url": "https://www.openstreetmap.org/node/247410298",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "6083c6adb1161959afff87bcf7763a784328f0448dcfe5fae3911e20c9268ad1",
-      "newHash": "e3745412517739b479cc4f4dbe50114e7817589f2032f19c1808c437db7de2d8",
-      "title": "Node: ‪Château de la Madeleine‬ (‪247410298‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-ORS-AUTO-204702FBAAF9",
-      "url": "https://www.port-royal-des-champs.eu",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "8a9e0cd37920be0edf2e17a51c24a7dc24f3cde23bc129597847c1fa48c5c65f",
-      "newHash": "0a1247c5c418c97e4cffe114a2a23b05b7b03f122f0554d75394c2e214344427",
-      "title": "Port-Royal des Champs - Musée national Port-Royal des Champs"
-    },
-    {
-      "id": "ACT-ORS-AUTO-497CC4FDDB24",
-      "url": "https://www.catacombes.paris.fr",
-      "detectedAt": "2026-12-10T20:11:49Z",
-      "oldHash": "14d269be22caecdf35723b3a568693a530aafba4a1cda362e3f60cb27477a6ee",
-      "newHash": "b0817409575db09208fbe92d4e4ca49555785de410491b50891791dc12b72d4b",
-      "title": "Les catacombes de Paris | Site officiel"
-    },
-    {
-      "id": "ACT-ORS-AUTO-CD3CA3C0BA8E",
-      "url": "https://www.museedelaposte.fr",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "b2bdcc96ef20561d880225172e2ebb858569d5794d73e3f579890ecbac1016f6",
-      "newHash": "a92b6b6183a6eee80c38b3ebe3ce6f535913e9f58d8d66182d4915e38c58616d",
-      "title": "Accueil | Musée Postal"
-    },
-    {
-      "id": "ACT-ORS-AUTO-0E65B3F8C536",
-      "url": "http://www.musee-armee.fr/",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "8b7d7b4163d585c9d86e8ce5d698af8a69595474bc9384ec04c4ec6bd380f064",
-      "newHash": "2b3f8dca3fbd6cdf47bc8a46aad1c9ba4038e5c865962505e6e484d6a2d6b608",
-      "title": "Accueil"
-    },
-    {
-      "id": "ACT-ORS-AUTO-5E5534105E66",
-      "url": "https://www.arts-et-metiers.net",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "963fd55c30e8a9590b2dc60193f20d5b72fb9a82947acd85ae1328296fbe0d79",
-      "newHash": "4087087518745ccbccae68b24e3a8390f7727254e4b291740b293567a098ef61",
-      "title": "Bienvenue à l'accueil du MuAM | MuAM - Musée des Arts et Métiers"
-    },
-    {
-      "id": "ACT-ORS-AUTO-005EA2E088F2",
-      "url": "https://www.grevin.com/",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "6656df5a5858e83f68611a9b062825d88253a9ee8bce2f4e081e41381ad828da",
-      "newHash": "6ad704f0dfd1fb6180220d642695f52435212e8acb9b67937012c10c6c6fb4d0",
-      "title": "Bienvenue à Grévin : un musée de cire à Paris | Musée Grévin"
-    },
-    {
-      "id": "ACT-ORS-AUTO-6DA32725D288",
-      "url": "https://www.openstreetmap.org/node/670631779",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "f20d1ce66d69ca765a690835b9fc684ae91e66e7d13faad65d81d269f3e4cd39",
-      "newHash": "9df23c67cd4a84edcd6920d8f5d146ae7b3ad901d056f5af9cb837418e1eba24",
-      "title": "Node: 670631779 | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MENDE-001",
-      "url": "https://www.mende-coeur-lozere.fr/",
-      "detectedAt": "2026-12-10T20:11:52Z",
-      "oldHash": "38ebc8303b6f4be9ad609d1df5d6c57566b9b0d50a7538895b3ccc675351389e",
-      "newHash": "785ca7319087d20a5d82fb79bb8be6ecfedbde6b2dc93c4d2dd517d12458a939",
-      "title": "Office de tourisme Mende Cœur Lozère. Vacances Nature Massif central"
-    },
-    {
-      "id": "ACT-MENDE-020",
-      "url": "https://www.lozere-tourisme.com/",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "17571e38c6301c876d646ea15fb945576d69f6f1d975ec8304e2ce0678995a27",
-      "newHash": "383ca85ad2163f33396e8e9a4cab3d98fe05c620889167694c839165dceba97d",
-      "title": "Lozère Tourisme : votre destination nature en Cévennes, Gorges du Tarn, Aubrac..."
-    },
-    {
-      "id": "ACT-MENDE-044",
-      "url": "https://www.cevennes-parcnational.fr/fr",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "97d23da4909da67d5ff86ffc2f0b34adc7b3b4577fbc2396a0ac63a69484f973",
-      "newHash": "bca5b3fb919341ecd6f69c1d2d38fbec7c5f996283e8bf5e9d417ef5ff6471b9",
-      "title": "Parc national des Cévennes"
-    },
-    {
-      "id": "ACT-MEN-AUTO-1A1044ED1E61",
-      "url": "https://www.openstreetmap.org/node/1915115944",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "d369f4b67cab3d8f9f5add03d4854224cda2c4127e5d130178786ba611865e1f",
-      "newHash": "4aa26fa84f9367f63a4d494208f11a162108dd7bdde2c7417185c088104a4c98",
-      "title": "Node: ‪Château du Tournel‬ (‪1915115944‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-A1C29488E8D1",
-      "url": "https://www.openstreetmap.org/node/3767890514",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "78d9ed6d85e0f444838c66a84980bd1bfc6f2db08625cc20fa61c8688528114e",
-      "newHash": "70afd3c340b56b01e519c602280d5cfb062d91718852f49e527dac999f6fd0f9",
-      "title": "Node: ‪Poilu Mourant‬ (‪3767890514‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-E58DF9D3C43B",
-      "url": "https://www.openstreetmap.org/node/2941786685",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "ddee06ba30812ff2ca578e2eeab2c7ffd84be395dc5820b5e13e9bddb918ae86",
-      "newHash": "8aa0307442a69b643e0023f4845076c759c3c29a47b1bc2ea1ea2ca435b5b4cd",
-      "title": "Node: ‪Dolmen de Changefège‬ (‪2941786685‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-2A51B80C58A3",
-      "url": "https://www.openstreetmap.org/node/4288224973",
-      "detectedAt": "2026-12-10T20:11:50Z",
-      "oldHash": "61e69e838e4f1fddd128f9c9184e021beb990a8a71cba130299e04a806ba42ad",
-      "newHash": "06fa4a9b8267010f6e4a030f2ec11f5caa043c16b31449268717fb32ae4da123",
-      "title": "Node: ‪Monument aux morts‬ (‪4288224973‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-6C5BEC0EE399",
-      "url": "https://www.openstreetmap.org/node/1636441214",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "49087aac8b5e8d4051942dd8a1de7442a629d9f4206596ecdee89509192565ea",
-      "newHash": "cc7638955b904516fe0529480e6b5997894ddce9a99593ea6bb8dacfbaede9f3",
-      "title": "Node: ‪Ferme Fortifiée du Choizal‬ (‪1636441214‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-5AB9CA4E4465",
-      "url": "https://www.openstreetmap.org/node/2183330347",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "f0516e4b299aa98abf6ecc1dbf66e80a11499632ac46baa779a921c6a4903a63",
-      "newHash": "03c8e4e4350efdcdd87360839257f874c06baea9e75d2cb8dc334c3a4da301c1",
-      "title": "Node: ‪Château de Grèzes‬ (‪2183330347‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-7A70DEE31B23",
-      "url": "https://www.openstreetmap.org/node/3395360897",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "609afa984f2876cb28c33fd17bc3ffc15242b97b21b66f0598ceb4b670031ff3",
-      "newHash": "c9fb3d6818c769f4b337c7ba7a17d311654313366abeda0c91e975d68a9eaf6d",
-      "title": "Node: ‪Dolmen des Ayguières‬ (‪3395360897‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-9FB9E65CB2A8",
-      "url": "https://www.openstreetmap.org/node/3387750857",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "73d294d45b5f76b4510f595ad8d6ed6843ebde29598f5f79f5f22e0a84547491",
-      "newHash": "27b98f040cca9608bfc197f0f132c3c6c5270cfd776b2fb804ebc134df1a7f56",
-      "title": "Node: ‪Dolmen de Laumède‬ (‪3387750857‬) | OpenStreetMap"
-    },
-    {
-      "id": "ACT-MEN-AUTO-7A38E96373EC",
-      "url": "https://www.openstreetmap.org/node/1864194502",
-      "detectedAt": "2026-12-10T20:11:51Z",
-      "oldHash": "a72bd44add45a1861f0359493c30f80ad9a88e99cbb317b367c8b271d7978fda",
-      "newHash": "d4cb9c2521800fd03c625a5e19aec63137289e8bff8c042dcf04b3cd1bc9d7fd",
-      "title": "Node: ‪Dolmen de La Cham‬ (‪1864194502‬) | OpenStreetMap"
     }
   ]
 }
