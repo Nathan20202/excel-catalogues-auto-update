@@ -921,7 +921,7 @@
           "sheet": "07 - Écrans & projection",
           "table": "TechDisplays",
           "file": "data/tech/ecrans-projection.json",
-          "recordCount": 31,
+          "recordCount": 32,
           "idColumn": "ID",
           "preserveColumns": [
             "Statut perso",
@@ -946,7 +946,7 @@
           "sheet": "08 - Audio",
           "table": "TechAudio",
           "file": "data/tech/audio.json",
-          "recordCount": 34,
+          "recordCount": 35,
           "idColumn": "ID",
           "preserveColumns": [
             "Statut perso",
@@ -1146,7 +1146,7 @@
           "sheet": "16 - Sources & méthode",
           "table": "TechSourceRegister",
           "file": "data/tech/sources.json",
-          "recordCount": 403,
+          "recordCount": 405,
           "idColumn": "ID",
           "preserveColumns": [],
           "formulaColumns": [],
