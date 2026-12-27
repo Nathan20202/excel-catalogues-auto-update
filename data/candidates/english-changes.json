@@ -1,9 +1,297 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:44:00Z",
+  "updatedAt": "2026-12-27T11:42:16Z",
   "catalog": "english",
   "count": 250,
   "records": [
+    {
+      "id": "RES-031",
+      "url": "https://csrc.nist.gov/glossary",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "b493bda4638b552a83b93726321416b6a7bc77848e2e4d43cf8340f025063fef",
+      "newHash": "840c6629302ca31fe69b352d9376c3b4d13eca457c879a596845f86fa8a664b5",
+      "title": "Glossary | CSRC"
+    },
+    {
+      "id": "RES-043",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "2b80ba370dde56ed16cb9a4809c0bc207b1ce423b65c8968c16889197a3dfc05",
+      "newHash": "b66799e8fc5a841a798efaca93eae00322bcfda0f79bf751fd2273f7e3ad5ebe",
+      "title": "Threat Modeling - OWASP Cheat Sheet Series"
+    },
+    {
+      "id": "RES-AUTO-B23E96A33235",
+      "url": "https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta/",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "55201b88511bf7a65af60f7de743b36b849bef234207861e82db4351e07776ea",
+      "newHash": "92c4305c4d2474e3f8a12b085f2c69fb3f9e2d634a1d8c18e68b341b9e78f06f",
+      "title": "Kubernetes v1.37: Native Histograms Graduates to Beta | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-E2763381898A",
+      "url": "https://kubernetes.io/blog/2026/09/10/kubernetes-v1-37-scheduler-preemption-for-in-place-pod-resize-alpha/",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "d1dbb40f94a5fd265f91aef04f2c3b0b7d887a693bc5c2b296e5f3e7b9225ec6",
+      "newHash": "2856974c4376708712027722c40434f81b4660744591d85617f3995d01d2c75c",
+      "title": "Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha) | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-06F4B9D8C79C",
+      "url": "https://kubernetes.io/blog/2026/09/09/kubernetes-v1-37-node-lifecycle-conditions/",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "a7a29cbe936777f5aec8b138a6940b2e0b88182db2103b23350eea2f301826ff",
+      "newHash": "4bf72e1ab12eed0251d5862512e15a7c6472cf97bc5e62f9ea5905e423da5627",
+      "title": "Kubernetes v1.37: Introducing Node Lifecycle Conditions | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-20F9C0303B71",
+      "url": "https://kubernetes.io/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling/",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "f67b0219f0aaf99b0d2de6de03be2a2dd083fadf5a885562eef228f70dc2fc55",
+      "newHash": "d11671ed22fcbbb4dbf9491be584b6ba719f7a9285ebbfc9df1e7a15931cdcc3",
+      "title": "Kubernetes v1.37: Advancing Workload-Aware Scheduling | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-1560F468B87F",
+      "url": "https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta/",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "40dccdf5a7255634e97da45ccf487a78446aa188cf3670a62cbdb96a8f100628",
+      "newHash": "659e2bff306021d03503a0306bbd9fd62bc1f26df2db16f4aafb2ce52045e62e",
+      "title": "Kubernetes v1.37: KubeletInUserNamespace (aka Rootless mode) Graduates to Beta | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-90B5EE36E2B9",
+      "url": "https://kubernetes.io/blog/2026/09/03/kubernetes-v1-37-dra-updates/",
+      "detectedAt": "2026-12-27T11:42:08Z",
+      "oldHash": "64678199d714ab81dc212493002efa575d0eb7fcbb12e45babbccdf6d452c3a9",
+      "newHash": "aca8da15b6a53f0f1d8d1941d83bbe8f1e952904f6bc7e503285adb840af7869",
+      "title": "Kubernetes v1.37: DRA Updates | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-6CDE82BB2202",
+      "url": "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
+      "detectedAt": "2026-12-27T11:42:09Z",
+      "oldHash": "b1aa6cd6288e29713cc515e401ea62cdb8d9751e9617bce9ae29247b7fd3eacb",
+      "newHash": "18d20664d9ec457c9a245450bd30dccbb865fc69a8e64456c1d559ea3461cf87",
+      "title": "Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-993E015BA316",
+      "url": "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
+      "detectedAt": "2026-12-27T11:42:09Z",
+      "oldHash": "3ad9443387eec41ef523e2afe22ee0995a6d7a55d88c2269902a85acae92fe29",
+      "newHash": "688ef8400d9c7c17e9005d0137ad3c2f781b6717d392f5a285e6ea495f699336",
+      "title": "Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-081539C8BE00",
+      "url": "https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/",
+      "detectedAt": "2026-12-27T11:42:09Z",
+      "oldHash": "f2387d00e8b15fddcb95caa725947c10c39c3e35f2bd86d779baa21c5a08d54b",
+      "newHash": "b4bddd2d68c8400ee6cf70cfc169d315a9669362c6eaae723c867fa6de198aee",
+      "title": "Kubernetes Changed Block Tracking API - Beta Differences | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-4B75B9864FA0",
+      "url": "https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/",
+      "detectedAt": "2026-12-27T11:42:09Z",
+      "oldHash": "78fc0497680b283d1a8abb125689f16340a81dbc8f36ea6c219dadff500ee825",
+      "newHash": "6825aa14c7e72ec1beb464168f30e97f0a556eb27bae39225c7a9f78e30f3b34",
+      "title": "Kubernetes v1.37: Memory QoS Graduates to Beta | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-BDC88DC4E212",
+      "url": "https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/",
+      "detectedAt": "2026-12-27T11:42:09Z",
+      "oldHash": "7eeda9893612323a3156f41be018cdad86f34086f5944c786a17f9abf1255094",
+      "newHash": "6203def4f4e0f27df1e4e2997e53a73093def8e085d2f5fa7cb4575a7129dae8",
+      "title": "Spotlight on SIG Apps | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-A668DC129D9D",
+      "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/",
+      "detectedAt": "2026-12-27T11:42:09Z",
+      "oldHash": "54514bf80d3f97efcc842444593d1f7dfb3c87709683678169519c662672ed83",
+      "newHash": "a326f0ffa1c5563d38e497a8cb230a17ed60c8d11ffe23e6513d9b25544b038d",
+      "title": "Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta) | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-FC4272A4D245",
+      "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/",
+      "detectedAt": "2026-12-27T11:42:10Z",
+      "oldHash": "70bcdb06da64948dd9fd42de90266b6c44d854b64969577ba513287789b152ee",
+      "newHash": "bd24c4f462a11e3a6a3656005201aa49e6efb490c07909ed5ad523040a303e32",
+      "title": "The Shift to cgroup v2 in Kubernetes: What You Need to Know | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-5AF07D1EA056",
+      "url": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/",
+      "detectedAt": "2026-12-27T11:42:10Z",
+      "oldHash": "b1508e67672558d3b431f3f75e49f6fa0203758225f8816f818da8ce38a23711",
+      "newHash": "32c4a0663a1864d405aad55ba7ab25e3710f1238adbdcba356f52111d5fa1806",
+      "title": "Scaling Kubernetes Workloads with Node Swap | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-8C274FDC33D2",
+      "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/",
+      "detectedAt": "2026-12-27T11:42:10Z",
+      "oldHash": "13f6baa443f96c540720be343ac0fbe9bc8573743b2db8636a4255e6580dacf9",
+      "newHash": "6d18fc952635ee81e637db8d4734702f87a7d2ab39d7269250db11cc37fa1f54",
+      "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-EACEB9188B83",
+      "url": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/",
+      "detectedAt": "2026-12-27T11:42:11Z",
+      "oldHash": "47e684bbc6db02b186fc0634c6834b089ad933fe943afa65881e288a1782348a",
+      "newHash": "f9a3d740ffe0cfadc7a2e6965f0851ef424b07e807fe2dc54681fc423410eab6",
+      "title": "From Working Group to SIG Architecture: spotlight on AI Conformance | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-72F530F5E4C9",
+      "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
+      "detectedAt": "2026-12-27T11:42:11Z",
+      "oldHash": "90137761d6522b045b98acbfd966515990fa1d0cfbf7960f72baa4782b27084f",
+      "newHash": "f7c8c914f8aafba361126f50e934b6028bba4576880d74b747fc51a819653ea3",
+      "title": "Announcing the Workload Conformance Working Group | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-CCC66EB25631",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/new-investments-to-reduce-on-premises-security-risk/4570381",
+      "detectedAt": "2026-12-27T11:42:15Z",
+      "oldHash": "6d9068718be8d1d1427fbcc9f2fc9850732cfcbd5f7011298c3b464ecad18fca",
+      "newHash": "bbab3a9f6f275be17b48f946987b405bdf0077c47570e782a6b036d9b7fefb8e",
+      "title": "New Investments to Reduce On-Premises Security Risk | Microsoft Community Hub"
+    },
+    {
+      "id": "RES-AUTO-7BD6D5785093",
+      "url": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
+      "detectedAt": "2026-12-27T11:42:12Z",
+      "oldHash": "2acee02ca7a826dbe32889dd3b048fbd7a645a2bc76bcab632adabf5757a115d",
+      "newHash": "c9d7476de29285f69e23403d8f065439ddb6072a1884c88bc0c4da0f9a0318aa",
+      "title": "Git security vulnerabilities announced - The GitHub Blog"
+    },
+    {
+      "id": "RES-AUTO-705577B57ECF",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+      "detectedAt": "2026-12-27T11:42:13Z",
+      "oldHash": "3d9db895c703b75e1acee26b85c1fe403df7aa4837cdc77c94d9bf84d7ff4af0",
+      "newHash": "5c4adc9a31d5ba7946de05ba567b7ac7c9bae7c130b9f80f992a194ad5d4ea70",
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM | Microsoft Security Blog"
+    },
+    {
+      "id": "RES-AUTO-2D69F72D1326",
+      "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
+      "detectedAt": "2026-12-27T11:42:12Z",
+      "oldHash": "9a03c47c9662869c8eb8a1317ca4ae45e28114a3055acb654c6243d7054a0805",
+      "newHash": "483646ae852451017ce24a79151a0dae2d10304c5b60a0bb2b27acc3eb6fbda2",
+      "title": "Scheduling the removal of the kube-proxy IPVS backend | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-2BC53AB48FAB",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+      "detectedAt": "2026-12-27T11:42:13Z",
+      "oldHash": "2011a6e59ff3bac48541b5d944bd6645c20edfb78fdb4c1582e5d3f0cea665b5",
+      "newHash": "4bce5fcb94fc397d25d15bef36e165710ad1b55a315940d06cd0e07b8fd0624d",
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security | Microsoft Security Blog"
+    },
+    {
+      "id": "RES-AUTO-17C082550A2D",
+      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
+      "detectedAt": "2026-12-27T11:42:12Z",
+      "oldHash": "29ed139251eca411add775a528aabd71c2b5e11ec81c214cd1d10ff2eeffc13e",
+      "newHash": "faf7f12d25e05a2f8f11f60b40c42fac43b0bb02f5add9787e2b67f7ff43bbc8",
+      "title": "Kubernetes v1.38 Sneak Peek | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-9AB725D45D3E",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "detectedAt": "2026-12-27T11:42:13Z",
+      "oldHash": "9186ec078322360654687f0033438962e5fb9bb5d4ab784f2f499465c35bf130",
+      "newHash": "469aa7dcea28b22f6b6c4056bdcb9f80dfd50905207f97db435c12a46308cbc7",
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems | Microsoft Security Blog"
+    },
+    {
+      "id": "RES-AUTO-59564F37A7C5",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "detectedAt": "2026-12-27T11:42:13Z",
+      "oldHash": "f2e06d01565df9a504153e032d7e4192fc71515625b109dc88a4d3bfb2a8b026",
+      "newHash": "178331c100eb8d4542388bb20168f05d8980fc60646cc850cc77a99bb3172754",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-48AED1F145D6",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "detectedAt": "2026-12-27T11:42:14Z",
+      "oldHash": "ff6665d93791210001bc9b3506fd10614bba2355c7db3e1faf87c48d3d1348b0",
+      "newHash": "54ebed33e5f7eefbda279cce625b18676a239b0b6955075dd8393ce23a068482",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX | Microsoft Security Blog"
+    },
+    {
+      "id": "RES-AUTO-901AA98DF3C5",
+      "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "detectedAt": "2026-12-27T11:42:16Z",
+      "oldHash": "7c2cbea59fb6be52c2d7ddddd059979f54bb73093d37008bc7f770f9e72fbaf9",
+      "newHash": "1b10285ab3089085efcddf3c111e7440680a9c59bc4d69dedb8f7864a35f034d",
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception | Microsoft Community Hub"
+    },
+    {
+      "id": "RES-AUTO-C47852BC8E5C",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "detectedAt": "2026-12-27T11:42:13Z",
+      "oldHash": "52c254866c9e2f9c1cca4b665b4f2b251ff5e83d7dca577853fd009dbfbab32e",
+      "newHash": "3de0e750cbddc581f49bb42dfe26db574d40ba90165d009f7209664785e4eeb4",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-35C541611563",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "detectedAt": "2026-12-27T11:42:14Z",
+      "oldHash": "4a55731acb3caa49080cd049188a3091e858fdd800ffdcf905140e678b878c61",
+      "newHash": "4c0afa69a593e5d20942dd7fc864c3690d74b058c3524282ff27dff3f2fd195e",
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-691ED60D01A6",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "detectedAt": "2026-12-27T11:42:14Z",
+      "oldHash": "3198107ffc9db208725581dce6ef8ec4469cb1e6b479aadc83f6834c721c933e",
+      "newHash": "be8f929845d2ec496644159dd5854bd0f200de1fd92da7f031a34d955327bf91",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-995E10C33D73",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "detectedAt": "2026-12-27T11:42:14Z",
+      "oldHash": "30de29d61b882f2c6b9e298d7fd8717ee3579904a6eac97759d9db4cbbc7a100",
+      "newHash": "ebb2628b7ba43e58abd01f7d88d62e74a775bb012770839f631c146347c3d59c",
+      "title": "Kubernetes v1.38: The Lotus of the Heart | Kubernetes"
+    },
+    {
+      "id": "RES-AUTO-53D91107A6D7",
+      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+      "detectedAt": "2026-12-27T11:42:14Z",
+      "oldHash": "ccef21b556beb61c02af391bfdce3f4122510faa737f12de2014ca9ef011d609",
+      "newHash": "9170d5059a583a06ddac7aab8720d26355371a5a060875e413f17687e1382f35",
+      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures | Kubernetes"
+    },
+    {
+      "id": "SRC-011",
+      "url": "https://www.plainlanguage.gov/",
+      "detectedAt": "2026-12-27T11:42:15Z",
+      "oldHash": "d74ece4fb2c765200d0d206415dae6b4b7a910c5abecc3507365d81194ed2d26",
+      "newHash": "e77bd486ed9b4113e37aeba5a144ade0fc162a352045e91d1b83a95e1edbc2e2",
+      "title": "Plain language guide series | Digital.gov"
+    },
+    {
+      "id": "SRC-014",
+      "url": "https://niccs.cisa.gov/resources/glossary",
+      "detectedAt": "2026-12-27T11:42:14Z",
+      "oldHash": "15ac4dbec43243a0f2241a338d6b26d71a140a3ff58437bd20c8a3ba781ede70",
+      "newHash": "6f7375e75fdc3342cf72e63a8de032b9279753a8046a18223ada628f184cc5cd",
+      "title": "Glossary | NICCS"
+    },
     {
       "id": "RES-031",
       "url": "https://csrc.nist.gov/glossary",
@@ -1715,294 +2003,6 @@
       "oldHash": "42cc2889b78c85dae0b43e8a846e5326bbb78331f6112170e321a3149b887b46",
       "newHash": "cbf06823e31a8a02752a83d9a9e5b3eb285ea728efe232bcd9c3bddead8c3b64",
       "title": "Cloud Adoption Framework for Azure - Cloud Adoption Framework | Microsoft Learn"
-    },
-    {
-      "id": "RES-043",
-      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "39bb03c82bfc3aed6599e066f5da416cdd9e7de4031f885283ecde916b71b034",
-      "newHash": "1656b78f2ce99399ea600e0193c0c914201591d99dbdd42ba8dd035a6bb07ab2",
-      "title": "Threat Modeling - OWASP Cheat Sheet Series"
-    },
-    {
-      "id": "RES-AUTO-AE96F3D52726",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/10/protecting-organizations-ai-assisted-executive-impersonation-invoice-fraud/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "c252e5513c1b4523d4cdcbe31893e86cb9180e371b47af9a12c09874a28422ef",
-      "newHash": "14e821e0bbec7b9777a1486b160be1e5f38232745d6521413f3089368db09104",
-      "title": "Protecting organizations from AI-assisted executive impersonation and invoice fraud | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-6E6808F32610",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/10/detect-and-disrupt-ai-themed-attacks-with-microsoft-defender/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "92bd1384025eac55a34a01796065a9d81eb588e01078f4c23092f1884d9e41fb",
-      "newHash": "5363bb4fcd74ceb77d3d885b2d48225404cdd5d605c503d2d59999b6a73f0ff7",
-      "title": "Detect and disrupt AI-themed attacks with Microsoft Defender | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-107BEFD3B229",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/09/threat-matrix-mapping-threats-across-cloud-web-applications/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "2a3a5cc7042a652bb253126463f816bef23df332a798f97a281c4c1ed1c9e075",
-      "newHash": "9a5d673968a14ed02acfaffe66030f59ed335d472bc43b2967c578ce006659dd",
-      "title": "Threat matrix: Mapping threats across cloud web applications | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-E7045162419C",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/09/passkey-themed-social-engineering-leads-identity-cloud-compromise/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "ee86e736b41977af295b938c768b0608dfb9a5856943219ba45d6ef7ce57518f",
-      "newHash": "83a3573e32cc5b4c3ac7aa91e2fa454f447405200ce72457dd4c985ebf5aeac7",
-      "title": "Passkey-themed social engineering leads to identity and cloud compromise | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-1FC4315F397D",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/04/secure-edge-ai-customer-owned-environments/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "ccd5dd599d045b3b1cff9903414345bfede703bdda8c8bda8880fbf44d2d1dad",
-      "newHash": "9fd7049b7af501cd94275b45f49e1bdea6f9e4cb82b22d7047e6512233460dbe",
-      "title": "How to secure edge AI in customer-owned environments | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-CBFF196D0861",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/03/ascii-smuggling-crosses-over-from-ai-prompt-injection-to-phishing-evasion/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "467006f99edefde8c68c87ce61641747ae36ab6d50b83ee2a328fec76bbe8fec",
-      "newHash": "e0e3cf882f8f0e735cd4831910b9e78016a87077df474dd569a7df7a8c91edf0",
-      "title": "ASCII smuggling crosses over from AI prompt injection to phishing evasion | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-B23E96A33235",
-      "url": "https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "95b553d7492ec0c866f8706b88d7cd9a2cf750c183f4cd8659bd014c0c3a2165",
-      "newHash": "04b210bc0513051234c017baad83235dded50b256552f6db0d4d92674aef8545",
-      "title": "Kubernetes v1.37: Native Histograms Graduates to Beta | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-E2763381898A",
-      "url": "https://kubernetes.io/blog/2026/09/10/kubernetes-v1-37-scheduler-preemption-for-in-place-pod-resize-alpha/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "06b9946c9923bac36e91a3c7b53870565507752cb8a99489e025dc069712df14",
-      "newHash": "26311895319fccec8ead938e34f0818c46642d7c20cf3f58e1e406ac589849d3",
-      "title": "Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha) | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-06F4B9D8C79C",
-      "url": "https://kubernetes.io/blog/2026/09/09/kubernetes-v1-37-node-lifecycle-conditions/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "82336cc59565c42deb19847ffd13ea39933fb57aea582817372a75e4a89895fb",
-      "newHash": "bdf9fa972a2e81f5702d4e873952a7dc92b61e34f20ea347bffdda91a79e1bee",
-      "title": "Kubernetes v1.37: Introducing Node Lifecycle Conditions | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-20F9C0303B71",
-      "url": "https://kubernetes.io/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "39256dc3de90c86be7c3a6a1973f5645e5ecaa98edc509ec2a7cc94ffe22961b",
-      "newHash": "d1a385c74059452238a0edce92e3e94b927eb94d9fb0a1f89696eee9b41dba1c",
-      "title": "Kubernetes v1.37: Advancing Workload-Aware Scheduling | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-1560F468B87F",
-      "url": "https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "4e3802b4a91c1076572512f3dcdeb804f80987613de4063d65b5db472632a190",
-      "newHash": "b1383301628b6e7774e0851c4a33a836b6d8263e3c2cf05ecf59c0cb7adf18d5",
-      "title": "Kubernetes v1.37: KubeletInUserNamespace (aka Rootless mode) Graduates to Beta | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-90B5EE36E2B9",
-      "url": "https://kubernetes.io/blog/2026/09/03/kubernetes-v1-37-dra-updates/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "620e5f0a3e689ed2d8144e423bd04dac10b57f12e5ca63a9f58b283ac1a85ad1",
-      "newHash": "1a913866d3a69c1c6c964e7bc65aada38ecd9596c99cb0adddfdd1924bbe12e1",
-      "title": "Kubernetes v1.37: DRA Updates | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-471EA8BF94E6",
-      "url": "https://github.blog/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "ba777785470e460a92fecf61fe9b2d497ee4d4521320c357c0778ca24eea00b3",
-      "newHash": "95b190be61f3af2e63278a4d93f039f42fea0f51aab13f92d7e1f58b444ef927",
-      "title": "OpenClaw went viral. Meet the maintainers building and securing it. - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-B70411F0873D",
-      "url": "https://github.blog/open-source/maintainers/what-50-open-source-projects-taught-us-about-security-in-the-ai-era/",
-      "detectedAt": "2026-12-06T14:18:26Z",
-      "oldHash": "defc11474ff2adce22be7d902e7a5b8694f48a53cfde2d6b21af772b74836265",
-      "newHash": "89ef5c89fcd7b23a8f7927e6c1d2b2c4eb8f12f6f2ef88f11d57e9d5b717f58a",
-      "title": "What 50 open source projects taught us about security in the AI era - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-5805F2A62DA9",
-      "url": "https://github.blog/security/supply-chain-security/how-we-took-malware-advisories-beyond-npm/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "287ed30491d22b98b547140561ac07af2e37dc022cd8486dc917224308e90a62",
-      "newHash": "e152e5bc33746f30f40f7d29e0cab4d9cbac92d7bbcbd554dc3f461fe188bc58",
-      "title": "How we took malware advisories beyond npm - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-3216EA2AC56A",
-      "url": "https://github.blog/security/supply-chain-security/tame-dependabot-group-your-updates-slow-the-cadence-keep-security-fast/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "45c5ed79bafea927b1f6024b605ad107b0ebe07714346144b9d0e68aa8daef69",
-      "newHash": "caa082097ae3d764f21a232a8247d9193f11a40328488bfee9813a408c4f5870",
-      "title": "Tame Dependabot: Group your updates, slow the cadence, keep security fast - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-37C0E3E1926B",
-      "url": "https://github.blog/security/supply-chain-security/disrupting-supply-chain-attacks-on-npm-and-github-actions/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "2196b7bf8005d26e88b7bcfe314dd618d8dcabc01328c9c95f8bb2a0732619e0",
-      "newHash": "691d517fc58db33a57c3b36c6060cd9dee8967fe9000a255fc9da19933c4c9b5",
-      "title": "Disrupting supply chain attacks on npm and GitHub Actions - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-AB3C6B3534F0",
-      "url": "https://github.blog/security/supply-chain-security/the-case-for-a-cooldown-why-dependabot-now-waits-before-issuing-version-updates/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "fa5603dcaeaba4e921be5047f7b0f17ab4398e592376614430db94a6e821a663",
-      "newHash": "8110bc95ff782211c9740614fb873e8712ae5715a6d0c8e3b0145d5110f09581",
-      "title": "The case for a cooldown: Why Dependabot now waits before issuing version updates - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-78E86D0131D2",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/17/from-guidance-to-action-security-fundamentals-that-materially-reduce-risk/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "b82f57e9a61b1f1829878a6cb5ca463a8a4631dbdb7955a75c50acc2e0ea1292",
-      "newHash": "43c1fe3facfccd19191410bc4a4a27bc089e61e28890722d40f01045fea8cf60",
-      "title": "From guidance to action: Security fundamentals that materially reduce risk | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-30FBA790DF20",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/17/improving-email-security-outcomes-with-real-world-microsoft-defender-insights/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "30e9493ef9d4c4c40fabe1d1bfec06530d70aa6ccf2466839b62bbf205d61430",
-      "newHash": "9d9dca8beb6a96a3e5f0970558ac89f5ee71156b705d2423fa343b21e5d0b1a1",
-      "title": "Latest Microsoft Defender email security benchmarking insights | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-6CDE82BB2202",
-      "url": "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "987308d01184b064722febabcfd3644b7c2f7e2fad864c0ea1f589d7001f9e2e",
-      "newHash": "569052883aba40cf9fadb4f06911dac348b98d97be856ecb830ee2354e54243e",
-      "title": "Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-993E015BA316",
-      "url": "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "0305f3bd57af90e8e91ca1bc1e0bcb25ed5798ff128813201a1d5dd362555434",
-      "newHash": "14446ba8b25fe438ddcbc8e6ec672cc364f4e9c0569a3e3fe2b24bedba39a50f",
-      "title": "Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-081539C8BE00",
-      "url": "https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "f2293d34324e41e11fb5398afef587617199a277cab89e9405548fb93beb6ca6",
-      "newHash": "db5b4228413319222681545b379b112da1838459465ccd1568603d31a804b48c",
-      "title": "Kubernetes Changed Block Tracking API - Beta Differences | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-4B75B9864FA0",
-      "url": "https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "66bed40e3e154dbf639abe12a78e1169693291644945df73dda3b3905acdeea7",
-      "newHash": "45e5cad0855ff1cc40df2dd74477a09b40960bd4582200ba8ac1b5db40b34fed",
-      "title": "Kubernetes v1.37: Memory QoS Graduates to Beta | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-74AB0BC29886",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/25/storm-3168-agentic-driven-cloud-attacks-using-compromised-service-principals/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "49847288764a53b807274fb7e493923485f94bfb66ed47a7d1160ece1a9c901c",
-      "newHash": "6f2efafc42965e87d5f11d023e968cc0c5b32449fdd603f561d9aa3fc3e48043",
-      "title": "Storm-3168: Agentic-driven cloud attacks using compromised service principals | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-B0071DB721A9",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/24/beyond-ransomware-tracking-storm-2570-consistent-tradecraft-across-deployments/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "8a8e9f3505a35b8fb8a29e1abf267190eaab8bbfd2d6bf3467e46ba0fdec147e",
-      "newHash": "854c09d89e204bb352252ca7e6ebca20800fe0102c4a79e97ebac895b46e4b3a",
-      "title": "Beyond the ransomware: Tracking Storm-2570’s consistent tradecraft across deployments | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-A6F01A8ED6A8",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/24/whats-new-in-microsoft-security-september-2026/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "edf5d62dc3211e7cb178c8e6a13f26449c903f23608eeb8bbc2726838b5b868a",
-      "newHash": "c66862db4459faa74486aface47b2b42a9249f11c2e748b593dfb0a4814b4358",
-      "title": "​​​​​​​​What’s new in Microsoft Security: September 2026​​ | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-418EAB4B215A",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/23/reimagining-the-soc-for-the-agentic-era-in-microsoft-defender/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "1a7fbee4f2aeef3dfcef5ef99adf29996aecf6950db31b9826c5a54bf0ae7d78",
-      "newHash": "233a46afaa689f82aea65b05ae0ff424baafc1700a53b25cfb3a4e8b7acb4455",
-      "title": "Reimagining the SOC for the agentic era in Microsoft Defender | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-1BBC2C4488AF",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/22/unmasking-eviltokens-getting-to-the-root-of-device-code-phishing/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "07dd5adf00752df58689a36e3ce39a483c7c4920e5f9ce0672925f4a2e47d5b5",
-      "newHash": "4e6893794ca652f57ad7a8b3cf6da61bd701b936f9d805d0dccaf0391432ebeb",
-      "title": "Unmasking EvilTokens: Getting to the root of device code phishing | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-BDC88DC4E212",
-      "url": "https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "64f73eb2a0c8ce7b9777ce0e6c830b467f8641fce739fdaf0f5eeef8cdd14b49",
-      "newHash": "8f9ec48acadad789fe99d585db8cef1fac3628e3d00de404402f99757217b1b3",
-      "title": "Spotlight on SIG Apps | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-A668DC129D9D",
-      "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/",
-      "detectedAt": "2026-12-06T14:18:29Z",
-      "oldHash": "566f297f43d3ef71cb32281f9b975d0e37c5b7c60e368cd652f6fdc678e0dd32",
-      "newHash": "efc0d8e653675f2fd2d17a55159b13c44e867083a30e672de89403c42f54e2dd",
-      "title": "Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta) | Kubernetes"
-    },
-    {
-      "id": "RES-AUTO-5D810621A5E7",
-      "url": "https://github.blog/security/application-security/ai-powered-fuzzing-with-the-github-security-lab-taskflow-agent/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "48181ba6be3c1e04b59107286e7bc83c2ea8391e62c846a11c4b66f06f8bebfc",
-      "newHash": "ec8ecf93c78a8523f6f63e99cd20d045a6583fb095eb2967ff253dbc5167ce75",
-      "title": "AI-powered fuzzing with the GitHub Security Lab Taskflow Agent - The GitHub Blog"
-    },
-    {
-      "id": "RES-AUTO-03612A48C440",
-      "url": "https://blogs.microsoft.com/on-the-issues/2026/10/01/preparing-governments-for-an-era-of-interconnected-cyber-risk/",
-      "detectedAt": "2026-12-06T14:18:27Z",
-      "oldHash": "d3145b254d98c01a46580f6fa43b4ef19a1c8920c5fe2c99b8ffc32369a67dda",
-      "newHash": "fad88b52325a4d86c0b58175bd66ae7ae4fd58bb8f17dc7cf0c6a729b3a884d0",
-      "title": "Preparing governments for an era of interconnected cyber risk - Microsoft On the Issues"
-    },
-    {
-      "id": "RES-AUTO-143A7CCFF477",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/01/insights-from-the-2026-microsoft-digital-defense-report/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "5a5b91219ff3e1100e0dce679e38c958c4700bcce0d44809eb17ff70fcaa220b",
-      "newHash": "302fd31214bc30b705ed4838f7920db37d445588ec7d1e4f43af4532f712dd1e",
-      "title": "Insights from the 2026 Microsoft Digital Defense Report | Microsoft Security Blog"
-    },
-    {
-      "id": "RES-AUTO-786D26F6DD45",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/30/secure-whats-next-your-guide-to-microsoft-security-at-microsoft-ignite-2026/",
-      "detectedAt": "2026-12-06T14:18:28Z",
-      "oldHash": "01076c17496217ea806feb7389f70167b2a8007176a8416dd765db4846bb2b1e",
-      "newHash": "95e649c91330f3d5b98a9d54f1555881bb42c26aea86cb5901832bd96d490e36",
-      "title": "​​Secure what's next: Your guide to Microsoft Security at Microsoft Ignite 2026 | Microsoft Security Blog"
     }
   ]
 }
