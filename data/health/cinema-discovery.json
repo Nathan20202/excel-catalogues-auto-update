@@ -549,7 +549,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "1000000085": {
       "allocineId": "1000000085",
@@ -3514,7 +3514,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:52Z"
+      "checkedAt": "2026-12-31T13:11:27Z"
     },
     "314882": {
       "allocineId": "314882",
@@ -4679,7 +4679,7 @@
       ],
       "status": "rejected",
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:03Z"
     },
     "316136": {
       "allocineId": "316136",
@@ -5140,7 +5140,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:53Z"
+      "checkedAt": "2026-12-31T13:11:27Z"
     },
     "1000017474": {
       "allocineId": "1000017474",
@@ -5615,7 +5615,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:53Z"
+      "checkedAt": "2026-12-31T13:11:28Z"
     },
     "1000049002": {
       "allocineId": "1000049002",
@@ -5781,19 +5781,19 @@
       "genres": [],
       "director": "Gabriel Campina,",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "L'Ardèche se dévoile dans ses pierres, ses vallées encaissées, ses villages et ses gorges spectaculaires. Sur les routes de ce département montagneux, John et Gabriel partent à la",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:39Z"
+      "checkedAt": "2026-12-31T13:11:19Z"
     },
     "1000033620": {
       "allocineId": "1000033620",
@@ -6055,7 +6055,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:54Z"
+      "checkedAt": "2026-12-31T13:11:28Z"
     },
     "193": {
       "allocineId": "193",
@@ -6078,7 +6078,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:55Z"
+      "checkedAt": "2026-12-31T13:11:30Z"
     },
     "617": {
       "allocineId": "617",
@@ -6101,7 +6101,7 @@
       ],
       "status": "pending",
       "reason": "Moins de 3 critiques presse : attente d'un échantillon plus fiable.",
-      "checkedAt": "2026-12-24T12:31:55Z"
+      "checkedAt": "2026-12-31T13:11:30Z"
     },
     "1000053325": {
       "allocineId": "1000053325",
@@ -6189,7 +6189,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:46Z"
+      "checkedAt": "2026-12-31T13:11:31Z"
     },
     "1000041856": {
       "allocineId": "1000041856",
@@ -6210,7 +6210,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:57Z"
+      "checkedAt": "2026-12-31T13:11:32Z"
     },
     "323550": {
       "allocineId": "323550",
@@ -6296,7 +6296,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-04T06:00:21Z"
+      "checkedAt": "2026-12-31T13:11:32Z"
     },
     "1000014492": {
       "allocineId": "1000014492",
@@ -6466,7 +6466,7 @@
       "year": 2026,
       "duration": null,
       "genres": [],
-      "director": "Alexandre Heboyan",
+      "director": "Danny Boyle",
       "actors": [
         "Bang Chan"
       ],
@@ -6476,7 +6476,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:25Z"
+      "checkedAt": "2026-12-31T13:11:33Z"
     },
     "1000035928": {
       "allocineId": "1000035928",
@@ -6579,7 +6579,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:20Z"
+      "checkedAt": "2026-12-31T13:11:33Z"
     },
     "1000038090": {
       "allocineId": "1000038090",
@@ -6663,7 +6663,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-26T15:22:29Z"
+      "checkedAt": "2026-12-31T13:11:33Z"
     },
     "1000046255": {
       "allocineId": "1000046255",
@@ -6684,7 +6684,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-10-29T11:33:19Z"
+      "checkedAt": "2026-12-31T13:11:34Z"
     },
     "1000051422": {
       "allocineId": "1000051422",
@@ -6697,16 +6697,19 @@
       "genres": [],
       "director": "Ji-ae Kim,",
       "actors": [
-        "Joseph Zada",
-        "Whitney Peak"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "La nuit où une lune cramoisie se lève, les membres d’ENHYPEN se retrouvent face au destin qu’ils attendaient depuis si longtemps : ENGENE. Enfreignant les règles du monde des vampires, ils choisissent l’amour et s’enfuient, pour se heurter encore et encore au même destin cruel. Même alors que le danger se rapproche, aussi tranchant qu’un « Knife », les mots qu’ils échangent pour se réconforter mutuellement, « Big Girls Don’t Cry », les entraînent dans un amour interdit appelé « Criminal Love ». Quelle fin attend cet amour, scellé par le sang ? Votre histoire, face à un destin inéluctable, commence maintenant !",
       "pressScore": null,
       "pressReviews": 0,
-      "knownActors": [],
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-11-05T13:15:05Z"
+      "checkedAt": "2026-12-31T13:11:34Z"
     },
     "12579": {
       "allocineId": "12579",
@@ -6769,7 +6772,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-10-29T11:33:22Z"
+      "checkedAt": "2026-12-31T13:11:35Z"
     },
     "1000049344": {
       "allocineId": "1000049344",
@@ -6880,7 +6883,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:03Z"
     },
     "1000051707": {
       "allocineId": "1000051707",
@@ -6896,12 +6899,12 @@
         "Nathan Fielder"
       ],
       "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour av",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 4.3,
+      "pressReviews": 44,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:08Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:48Z"
     },
     "1000034007": {
       "allocineId": "1000034007",
@@ -6918,13 +6921,13 @@
       ],
       "synopsis": "Pour changer son futur, Scrooge va revivre son passé.",
       "pressScore": 2.4,
-      "pressReviews": 19,
+      "pressReviews": 20,
       "knownActors": [
         "Johnny Depp"
       ],
       "status": "rejected",
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "checkedAt": "2026-12-10T20:56:34Z"
+      "checkedAt": "2026-12-31T13:11:35Z"
     },
     "1000022995": {
       "allocineId": "1000022995",
@@ -8147,7 +8150,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:37Z"
+      "checkedAt": "2026-12-31T13:11:17Z"
     },
     "300613": {
       "allocineId": "300613",
@@ -8648,7 +8651,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "1000024810": {
       "allocineId": "1000024810",
@@ -8669,7 +8672,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:03Z"
     },
     "1000048062": {
       "allocineId": "1000048062",
@@ -8755,7 +8758,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:37Z"
+      "checkedAt": "2026-12-31T13:11:17Z"
     },
     "302095": {
       "allocineId": "302095",
@@ -8778,7 +8781,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:37Z"
+      "checkedAt": "2026-12-31T13:11:17Z"
     },
     "1000038378": {
       "allocineId": "1000038378",
@@ -8799,7 +8802,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:17Z"
     },
     "1000021740": {
       "allocineId": "1000021740",
@@ -8822,7 +8825,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:17Z"
     },
     "1000031015": {
       "allocineId": "1000031015",
@@ -8843,7 +8846,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:17Z"
     },
     "1791": {
       "allocineId": "1791",
@@ -8883,7 +8886,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:18Z"
     },
     "312651": {
       "allocineId": "312651",
@@ -8904,7 +8907,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:18Z"
     },
     "1000014166": {
       "allocineId": "1000014166",
@@ -8925,7 +8928,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:40Z"
+      "checkedAt": "2026-12-31T13:11:20Z"
     },
     "1000055612": {
       "allocineId": "1000055612",
@@ -8948,7 +8951,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:40Z"
+      "checkedAt": "2026-12-31T13:11:20Z"
     },
     "1000047295": {
       "allocineId": "1000047295",
@@ -8961,19 +8964,19 @@
       "genres": [],
       "director": "Dominique Thiel,",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre…",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:40Z"
+      "checkedAt": "2026-12-31T13:11:21Z"
     },
     "1000054484": {
       "allocineId": "1000054484",
@@ -9013,7 +9016,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:39Z"
+      "checkedAt": "2026-12-31T13:11:19Z"
     },
     "1000026311": {
       "allocineId": "1000026311",
@@ -9037,7 +9040,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:18Z"
     },
     "7312": {
       "allocineId": "7312",
@@ -9081,7 +9084,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:38Z"
+      "checkedAt": "2026-12-31T13:11:18Z"
     },
     "324538": {
       "allocineId": "324538",
@@ -9127,7 +9130,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:40Z"
+      "checkedAt": "2026-12-31T13:11:21Z"
     },
     "1000023399": {
       "allocineId": "1000023399",
@@ -9140,19 +9143,19 @@
       "genres": [],
       "director": "Irene Bailo Carramiñana",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "En 2015, Irene, tout juste arrivée d’Espagne, débarque au TDB, un squat toulousain occupé par des jeunes queer radicaux, refuge dans un monde hostile. Elle y filme et partage l’eup",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:42Z"
+      "checkedAt": "2026-12-31T13:11:24Z"
     },
     "1000054539": {
       "allocineId": "1000054539",
@@ -9194,7 +9197,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:43Z"
+      "checkedAt": "2026-12-31T13:11:22Z"
     },
     "1000043021": {
       "allocineId": "1000043021",
@@ -9215,7 +9218,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:44Z"
+      "checkedAt": "2026-12-31T13:11:25Z"
     },
     "1000037745": {
       "allocineId": "1000037745",
@@ -9236,7 +9239,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:44Z"
+      "checkedAt": "2026-12-31T13:11:23Z"
     },
     "309927": {
       "allocineId": "309927",
@@ -9257,7 +9260,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:42Z"
+      "checkedAt": "2026-12-31T13:11:23Z"
     },
     "1000027075": {
       "allocineId": "1000027075",
@@ -9444,7 +9447,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "1000033622": {
       "allocineId": "1000033622",
@@ -9467,7 +9470,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "229490": {
       "allocineId": "229490",
@@ -9490,7 +9493,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:08Z"
     },
     "58525": {
       "allocineId": "58525",
@@ -9532,7 +9535,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "1000043825": {
       "allocineId": "1000043825",
@@ -9553,7 +9556,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:29Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "1000044048": {
       "allocineId": "1000044048",
@@ -9574,7 +9577,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:30Z"
+      "checkedAt": "2026-12-31T13:11:09Z"
     },
     "1000016226": {
       "allocineId": "1000016226",
@@ -9597,7 +9600,7 @@
       ],
       "status": "rejected",
       "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
-      "checkedAt": "2026-12-24T12:31:32Z"
+      "checkedAt": "2026-12-31T13:11:11Z"
     },
     "1000012486": {
       "allocineId": "1000012486",
@@ -9618,7 +9621,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:31Z"
+      "checkedAt": "2026-12-31T13:11:10Z"
     },
     "1000046828": {
       "allocineId": "1000046828",
@@ -9639,7 +9642,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:33Z"
+      "checkedAt": "2026-12-31T13:11:12Z"
     },
     "2344": {
       "allocineId": "2344",
@@ -9685,7 +9688,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:33Z"
+      "checkedAt": "2026-12-31T13:11:13Z"
     },
     "1000055991": {
       "allocineId": "1000055991",
@@ -9706,7 +9709,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:34Z"
+      "checkedAt": "2026-12-31T13:11:12Z"
     },
     "195032": {
       "allocineId": "195032",
@@ -9727,7 +9730,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:33Z"
+      "checkedAt": "2026-12-31T13:11:11Z"
     },
     "29599": {
       "allocineId": "29599",
@@ -9817,7 +9820,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:34Z"
+      "checkedAt": "2026-12-31T13:11:13Z"
     },
     "1000025551": {
       "allocineId": "1000025551",
@@ -9838,7 +9841,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:34Z"
+      "checkedAt": "2026-12-31T13:11:13Z"
     },
     "1000056086": {
       "allocineId": "1000056086",
@@ -9861,7 +9864,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:35Z"
+      "checkedAt": "2026-12-31T13:11:15Z"
     },
     "146827": {
       "allocineId": "146827",
@@ -9882,7 +9885,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:37Z"
+      "checkedAt": "2026-12-31T13:11:16Z"
     },
     "1000055253": {
       "allocineId": "1000055253",
@@ -9927,7 +9930,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:36Z"
+      "checkedAt": "2026-12-31T13:11:16Z"
     },
     "297793": {
       "allocineId": "297793",
@@ -9972,7 +9975,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:36Z"
+      "checkedAt": "2026-12-31T13:11:16Z"
     },
     "274111": {
       "allocineId": "274111",
@@ -9993,9 +9996,9 @@
       "knownActors": [
         "Dwayne Johnson"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:17Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000002678": {
       "allocineId": "1000002678",
@@ -10016,9 +10019,9 @@
       "knownActors": [
         "Anthony Ippolito"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:16Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000022651": {
       "allocineId": "1000022651",
@@ -10062,7 +10065,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:41Z"
+      "checkedAt": "2026-12-31T13:11:22Z"
     },
     "1000027191": {
       "allocineId": "1000027191",
@@ -10083,7 +10086,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:44Z"
+      "checkedAt": "2026-12-31T13:11:25Z"
     },
     "1000048198": {
       "allocineId": "1000048198",
@@ -10171,7 +10174,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:04Z"
     },
     "1000022460": {
       "allocineId": "1000022460",
@@ -10192,7 +10195,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:03Z"
     },
     "319971": {
       "allocineId": "319971",
@@ -10213,7 +10216,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:03Z"
     },
     "4478": {
       "allocineId": "4478",
@@ -10255,7 +10258,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:04Z"
     },
     "1000050663": {
       "allocineId": "1000050663",
@@ -10271,12 +10274,12 @@
         "Stéphane Bak"
       ],
       "synopsis": "Simon, ingénieur cognitif chez Forbin, géant du numérique, découvre que la technologie qu’il vient de concevoir permettra à l’entreprise de contrôler les cerveaux des êtres humains",
-      "pressScore": 3.1,
-      "pressReviews": 10,
+      "pressScore": 3.2,
+      "pressReviews": 11,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:27Z"
+      "checkedAt": "2026-12-31T13:11:05Z"
     },
     "1000028361": {
       "allocineId": "1000028361",
@@ -10300,7 +10303,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:04Z"
     },
     "309190": {
       "allocineId": "309190",
@@ -10321,7 +10324,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:26Z"
+      "checkedAt": "2026-12-31T13:11:04Z"
     },
     "1000053016": {
       "allocineId": "1000053016",
@@ -10346,7 +10349,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:27Z"
+      "checkedAt": "2026-12-31T13:11:06Z"
     },
     "125516": {
       "allocineId": "125516",
@@ -10367,7 +10370,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:28Z"
+      "checkedAt": "2026-12-31T13:11:05Z"
     },
     "9525": {
       "allocineId": "9525",
@@ -10430,7 +10433,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:28Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "1000056620": {
       "allocineId": "1000056620",
@@ -10443,19 +10446,19 @@
       "genres": [],
       "director": "Christophe Hanquet,",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Plongez au cœur de la 94e édition des 24 Heures du Mans, troisième manche du Championnat du monde d’Endurance FIA WEC. Parties loin sur la grille, les Toyota adoptent une stratégie audacieuse qui leur permet de remonter dans la hiérarchie. Au fil des heures, Toyota, BMW et Cadillac se disputent les avant-postes dans une lutte intense où chaque relais et chaque choix stratégique peuvent rebattre les cartes.",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:27Z"
+      "checkedAt": "2026-12-31T13:11:07Z"
     },
     "310191": {
       "allocineId": "310191",
@@ -10520,7 +10523,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-10T20:55:49Z"
+      "checkedAt": "2026-12-31T13:10:37Z"
     },
     "1000050550": {
       "allocineId": "1000050550",
@@ -10541,7 +10544,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:36Z"
+      "checkedAt": "2026-12-31T13:11:15Z"
     },
     "1000004507": {
       "allocineId": "1000004507",
@@ -10562,9 +10565,9 @@
       "knownActors": [
         "Jason Sudeikis"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:16Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000017272": {
       "allocineId": "1000017272",
@@ -10580,12 +10583,12 @@
         "Marion Cotillard"
       ],
       "synopsis": "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction to",
-      "pressScore": 3.3,
-      "pressReviews": 26,
+      "pressScore": 3.2,
+      "pressReviews": 30,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:17Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000023667": {
       "allocineId": "1000023667",
@@ -10604,9 +10607,9 @@
       "pressScore": 3.6,
       "pressReviews": 22,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:19Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "59125": {
       "allocineId": "59125",
@@ -10627,7 +10630,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:18Z"
+      "checkedAt": "2026-12-31T13:10:56Z"
     },
     "324671": {
       "allocineId": "324671",
@@ -10643,12 +10646,12 @@
         "Paul Boche"
       ],
       "synopsis": "Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.",
-      "pressScore": 3.2,
-      "pressReviews": 10,
+      "pressScore": 3.3,
+      "pressReviews": 13,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:17Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000039097": {
       "allocineId": "1000039097",
@@ -10669,7 +10672,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:18Z"
+      "checkedAt": "2026-12-31T13:10:56Z"
     },
     "1000039482": {
       "allocineId": "1000039482",
@@ -10686,11 +10689,11 @@
       ],
       "synopsis": "Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de",
       "pressScore": 3.1,
-      "pressReviews": 9,
+      "pressReviews": 10,
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:19Z"
+      "checkedAt": "2026-12-31T13:10:56Z"
     },
     "1000016431": {
       "allocineId": "1000016431",
@@ -10711,7 +10714,7 @@
       "knownActors": [],
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:20Z"
+      "checkedAt": "2026-12-31T13:10:57Z"
     },
     "294374": {
       "allocineId": "294374",
@@ -10730,9 +10733,9 @@
       "pressScore": 3.6,
       "pressReviews": 23,
       "knownActors": [],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:18Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000054151": {
       "allocineId": "1000054151",
@@ -10774,9 +10777,9 @@
         "Aaron Taylor-Johnson",
         "Lily-Rose Depp"
       ],
-      "status": "accepted",
+      "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:20Z"
+      "checkedAt": "2026-12-31T13:10:57Z"
     },
     "21759": {
       "allocineId": "21759",
@@ -10797,7 +10800,7 @@
       "knownActors": [],
       "status": "already-present",
       "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
-      "checkedAt": "2026-12-24T12:31:20Z"
+      "checkedAt": "2026-12-31T13:10:57Z"
     },
     "1000029965": {
       "allocineId": "1000029965",
@@ -10818,7 +10821,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:20Z"
+      "checkedAt": "2026-12-31T13:10:58Z"
     },
     "22274": {
       "allocineId": "22274",
@@ -10841,7 +10844,7 @@
       ],
       "status": "already-present",
       "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
-      "checkedAt": "2026-12-24T12:31:22Z"
+      "checkedAt": "2026-12-31T13:10:59Z"
     },
     "29476": {
       "allocineId": "29476",
@@ -10883,7 +10886,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:22Z"
+      "checkedAt": "2026-12-31T13:10:58Z"
     },
     "20913": {
       "allocineId": "20913",
@@ -10925,7 +10928,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:22Z"
+      "checkedAt": "2026-12-31T13:10:59Z"
     },
     "1000038950": {
       "allocineId": "1000038950",
@@ -10946,7 +10949,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:23Z"
+      "checkedAt": "2026-12-31T13:11:00Z"
     },
     "35360": {
       "allocineId": "35360",
@@ -11074,7 +11077,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:14Z"
+      "checkedAt": "2026-12-31T13:10:46Z"
     },
     "1000031926": {
       "allocineId": "1000031926",
@@ -11090,12 +11093,12 @@
         "Christian Clavier"
       ],
       "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque mini",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 2.9,
+      "pressReviews": 7,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:09Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:49Z"
     },
     "1000054446": {
       "allocineId": "1000054446",
@@ -11116,7 +11119,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:46Z"
+      "checkedAt": "2026-12-31T13:11:26Z"
     },
     "1000022811": {
       "allocineId": "1000022811",
@@ -11132,14 +11135,14 @@
         "John Turturro"
       ],
       "synopsis": "Harry est le dernier pickpocket de New York. Alors que l'argent liquide se fait rare, il continue d'exercer son art en toute discrétion. Un jour, Harry dérobe une mystérieuse clef",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.7,
+      "pressReviews": 23,
       "knownActors": [
         "John Turturro"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:08Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-31T13:10:50Z"
     },
     "1000036227": {
       "allocineId": "1000036227",
@@ -11155,12 +11158,12 @@
         "Yvan Attal"
       ],
       "synopsis": "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.3,
+      "pressReviews": 8,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:09Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:49Z"
     },
     "1000026193": {
       "allocineId": "1000026193",
@@ -11176,12 +11179,12 @@
         "Louis Garrel"
       ],
       "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’a",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.5,
+      "pressReviews": 31,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:09Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:49Z"
     },
     "1000048761": {
       "allocineId": "1000048761",
@@ -11197,12 +11200,12 @@
         "Melissa Guers"
       ],
       "synopsis": "Après plusieurs années de rupture, Myriam, jeune femme de culture musulmane qui grandit à Marseille, renoue durant les vacances d’été avec Eva, issue d’une famille juive. Ensemble,",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.8,
+      "pressReviews": 24,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:10Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:50Z"
     },
     "1000042575": {
       "allocineId": "1000042575",
@@ -11215,19 +11218,19 @@
       "genres": [],
       "director": "Sompot Chidgasornpongse",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Un fils, une mère, leur famille et 9 temples. Le temps d’une journée, un pèlerinage qui raconte le cycle des saisons de la vie.",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.6,
+      "pressReviews": 14,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:10Z"
+      "status": "accepted",
+      "reason": "Acteur reconnu et note presse d'au moins 2,5/5.",
+      "checkedAt": "2026-12-31T13:10:51Z"
     },
     "1000036365": {
       "allocineId": "1000036365",
@@ -11243,12 +11246,12 @@
         "Ryota Bando"
       ],
       "synopsis": "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relati",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 3.6,
+      "pressReviews": 21,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:11Z"
+      "status": "accepted",
+      "reason": "Nouveaux interprètes et note presse d'au moins 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:51Z"
     },
     "1000022458": {
       "allocineId": "1000022458",
@@ -11264,12 +11267,12 @@
         "Marya Imbro"
       ],
       "synopsis": "Une mannequin biélorusse rêvant d’une carrière en Chine est attirée par un homme mystérieux et solitaire qui travaille de nuit dans une morgue. Cette rencontre bouleverse son rappo",
-      "pressScore": null,
-      "pressReviews": 0,
+      "pressScore": 2.8,
+      "pressReviews": 6,
       "knownActors": [],
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:11Z"
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "checkedAt": "2026-12-31T13:10:52Z"
     },
     "1000014942": {
       "allocineId": "1000014942",
@@ -11290,7 +11293,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:11Z"
+      "checkedAt": "2026-12-31T13:10:52Z"
     },
     "1000054377": {
       "allocineId": "1000054377",
@@ -11311,7 +11314,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:12Z"
+      "checkedAt": "2026-12-31T13:10:53Z"
     },
     "1000054938": {
       "allocineId": "1000054938",
@@ -11332,7 +11335,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:12Z"
+      "checkedAt": "2026-12-31T13:10:53Z"
     },
     "50526": {
       "allocineId": "50526",
@@ -11368,19 +11371,19 @@
       "genres": [],
       "director": "Céline Beauquel",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Au cœur des Cinque Terre, territoire emblématique du tourisme mondial, le développement du tourisme de masse met en péril l’équilibre environnemental et la vie locale. À travers le",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:13Z"
+      "checkedAt": "2026-12-31T13:10:55Z"
     },
     "1000056893": {
       "allocineId": "1000056893",
@@ -11401,7 +11404,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:13Z"
+      "checkedAt": "2026-12-31T13:10:54Z"
     },
     "295478": {
       "allocineId": "295478",
@@ -11424,7 +11427,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:15Z"
+      "checkedAt": "2026-12-31T13:10:45Z"
     },
     "146592": {
       "allocineId": "146592",
@@ -11447,7 +11450,7 @@
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:15Z"
+      "checkedAt": "2026-12-31T13:10:47Z"
     },
     "1000052921": {
       "allocineId": "1000052921",
@@ -11468,7 +11471,7 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:22Z"
+      "checkedAt": "2026-12-31T13:10:59Z"
     },
     "1000057089": {
       "allocineId": "1000057089",
@@ -11481,19 +11484,19 @@
       "genres": [],
       "director": "Alejandra Rojo,",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Programme 1/3 de la collection Décadrage :",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:24Z"
+      "checkedAt": "2026-12-31T13:11:01Z"
     },
     "1000057091": {
       "allocineId": "1000057091",
@@ -11506,19 +11509,19 @@
       "genres": [],
       "director": "Philippe Ramos,",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Programme 2/3 de la collection Décadrage :",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:25Z"
+      "checkedAt": "2026-12-31T13:11:02Z"
     },
     "1000057090": {
       "allocineId": "1000057090",
@@ -11531,19 +11534,19 @@
       "genres": [],
       "director": "Yves Caumon,",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "synopsis": "Programme 3/3 de la collection Décadrage :",
       "pressScore": null,
       "pressReviews": 0,
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:25Z"
+      "checkedAt": "2026-12-31T13:11:03Z"
     },
     "328267": {
       "allocineId": "328267",
@@ -11564,14 +11567,515 @@
       "knownActors": [],
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "checkedAt": "2026-12-24T12:31:28Z"
+      "checkedAt": "2026-12-31T13:11:06Z"
+    },
+    "1000029498": {
+      "allocineId": "1000029498",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html",
+      "title": "Tabloïd",
+      "originalTitle": "Ink",
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Danny Boyle",
+      "actors": [
+        "Guy Pearce"
+      ],
+      "synopsis": "Londres, 1969. Le magnat Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le jeune rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu du pays.​ Avec",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Guy Pearce"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:36Z"
+    },
+    "1000018715": {
+      "allocineId": "1000018715",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018715.html",
+      "title": "Werwulf : La Bête Maudite",
+      "originalTitle": "Werwulf",
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Robert Eggers",
+      "actors": [
+        "Aaron Taylor-Johnson"
+      ],
+      "synopsis": "Le film raconte l’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305,",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Aaron Taylor-Johnson"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:36Z"
+    },
+    "1000035477": {
+      "allocineId": "1000035477",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035477.html",
+      "title": "Le Fils idéal",
+      "originalTitle": "Hako no Naka no Hitsuji",
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Hirokazu Kore-eda",
+      "actors": [
+        "Haruka Ayase"
+      ],
+      "synopsis": "Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:37Z"
+    },
+    "1000037190": {
+      "allocineId": "1000037190",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037190.html",
+      "title": "Les Jours d’après",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Stéphanie Pillonca",
+      "actors": [
+        "Valérie Donzelli"
+      ],
+      "synopsis": "Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d’enfance, la beauté de la n",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:38Z"
+    },
+    "1000017996": {
+      "allocineId": "1000017996",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017996.html",
+      "title": "Le Joueur",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Élie Wajeman",
+      "actors": [
+        "Pio Marmaï"
+      ],
+      "synopsis": "Ivan Katz, metteur en scène de théâtre et joueur pathologique, brûle sa vie dans les jeux d'argent. Lors d’une nuit fatidique, il joue et perd la totalité de la subvention de sa no",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:38Z"
+    },
+    "1000044050": {
+      "allocineId": "1000044050",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044050.html",
+      "title": "Coeur secret",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Tom Fontenille",
+      "actors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "synopsis": "En l’espace de 4 ans, Lilou est sortie du secret. Elle est devenue une femme de 64 ans qui aime bricoler, jardiner, faire du vélo et s’occuper de ses petits-enfants. En accompagnan",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:39Z"
+    },
+    "1000021762": {
+      "allocineId": "1000021762",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021762.html",
+      "title": "Rédemptions",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Luc Picard",
+      "actors": [
+        "Luc Picard"
+      ],
+      "synopsis": "Lorsque Marcel est contraint d'accepter une dernière mission, il déclenche une chaine d’évènements qui bouleverse plusieurs vies. De Montréal à Paris, chacun devra trouver le coura",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:39Z"
+    },
+    "1000022734": {
+      "allocineId": "1000022734",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html",
+      "title": "Mouse",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Alex Thompson,",
+      "actors": [
+        "Sophie Okonedo"
+      ],
+      "synopsis": "Inséparables depuis l’enfance, Callie et Minnie profitent de l’été avant d’entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur destin et pousse Min",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:40Z"
+    },
+    "1000055892": {
+      "allocineId": "1000055892",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055892.html",
+      "title": "Le Coeur de la Montagne",
+      "originalTitle": null,
+      "releaseDate": "2027-01-12",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Patrice Abeille,",
+      "actors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "synopsis": "Au sein des forets Pyrénéennes survivent encore des êtres légendaires.  La rencontre furtive de l'un d'eux, va bousculer le destin du jeune Uko. Son chemin de vie, sera désormais t",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:40Z"
+    },
+    "1000045262": {
+      "allocineId": "1000045262",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045262.html",
+      "title": "La Conscience politique",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Léolo Victor-Pujebet",
+      "actors": [
+        "Geoffroy de Lagasnerie"
+      ],
+      "synopsis": "La Conscience Politique identifie et répond à la violence de nos institutions à travers l'œuvre du philosophe Geoffroy de Lagasnerie. Ce film est une invitation à la lutte, pensée",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:41Z"
+    },
+    "1000037196": {
+      "allocineId": "1000037196",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037196.html",
+      "title": "If I Go",
+      "originalTitle": "If I Go Will They Miss Me",
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Walter Thompson-Hernández",
+      "actors": [
+        "J. Alphonse Nicholson"
+      ],
+      "synopsis": "Du haut de ses douze ans, Lil Ant trans­forme son quar­tier popu­laire, situé sous un cou­loir aérien de l’aéroport de Los Angeles, en une mytho­lo­gie vivante où les siens devienn",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:41Z"
+    },
+    "1000033365": {
+      "allocineId": "1000033365",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033365.html",
+      "title": "Un cœur fidèle",
+      "originalTitle": "La Buena Hija",
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Júlia De Paz Solvas",
+      "actors": [
+        "Kiara Arancibia"
+      ],
+      "synopsis": "Depuis qu’une ordonnance d’éloignement a été prononcée contre son père, Carmela, 12 ans, ne peut le voir que dans un centre de médiation sociale, sous surveillance. Lui qu’elle ado",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:41Z"
+    },
+    "1000018576": {
+      "allocineId": "1000018576",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018576.html",
+      "title": "How to be normal",
+      "originalTitle": "How To Be Normal And The Oddness Of The Other World",
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Florian Pochlatko",
+      "actors": [
+        "Luisa-Céline Gaffron"
+      ],
+      "synopsis": "À peine sortie d’un séjour en psychiatrie, Pia retourne vivre chez ses parents pour reconstruire sa vie. Entre ses différents emplois, ses peines de cœur, ses médicaments et la sti",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:42Z"
+    },
+    "1000028959": {
+      "allocineId": "1000028959",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.html",
+      "title": "Gagne ton ciel",
+      "originalTitle": null,
+      "releaseDate": "2027-01-06",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Mathieu Denis",
+      "actors": [
+        "Samir Guesmi"
+      ],
+      "synopsis": "À l’aube de ses 50 ans, Nacer Belkacem peut être satisfait de sa vie : père de famille aimant, époux attentionné et bienveillant, travail stable, implication dans sa communauté et",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:42Z"
+    },
+    "4260": {
+      "allocineId": "4260",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4260.html",
+      "title": "La Dérive",
+      "originalTitle": null,
+      "releaseDate": "1964-08-19",
+      "year": 1964,
+      "duration": null,
+      "genres": [],
+      "director": "Paula Delsol",
+      "actors": [
+        "Jacqueline Vandal"
+      ],
+      "synopsis": "Une femme tente de réaliser ses désirs sans aucune concession.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:43Z"
+    },
+    "1000052478": {
+      "allocineId": "1000052478",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052478.html",
+      "title": "Pervaneler",
+      "originalTitle": null,
+      "releaseDate": "2027-01-08",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Hakan Algül",
+      "actors": [
+        "Ata Demirer"
+      ],
+      "synopsis": "Réalisé par Hakan Algül, le film « Pervaneler », dont Ata Demirer a écrit le scénario et dans lequel il tient le rôle principal, met en scène Algı Eke, Furkan Andıç, Şifanur Gül, E",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:43Z"
+    },
+    "1000029949": {
+      "allocineId": "1000029949",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029949.html",
+      "title": "Tiger",
+      "originalTitle": "Taigaa",
+      "releaseDate": "2027-01-11",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Anshul Chauhan",
+      "actors": [
+        "Maho Nonami"
+      ],
+      "synopsis": "À Tokyo, Taiga, trentenaire et masseur érotique, cherche sa place dans le milieu du cinéma pornographique gay. Lorsque la santé de son père se dégrade, il retourne dans sa ville na",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:44Z"
+    },
+    "1000009691": {
+      "allocineId": "1000009691",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009691.html",
+      "title": "Golmaal 5",
+      "originalTitle": null,
+      "releaseDate": "2027-01-08",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Rohit Shetty",
+      "actors": [
+        "Akshay Kumar"
+      ],
+      "synopsis": "Une bande d’amis d’enfance se retrouve, une fois de plus, entraînée dans une situation aussi improbable que rocambolesque, comme eux seuls savent en provoquer.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:44Z"
+    },
+    "223110": {
+      "allocineId": "223110",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=223110.html",
+      "title": "The Legend Of Zelda",
+      "originalTitle": null,
+      "releaseDate": "2027-04-28",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Wes Ball",
+      "actors": [
+        "Bo Bragason"
+      ],
+      "synopsis": "Adaptation du jeu vidéo La Légende de Zelda.",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:45Z"
+    },
+    "1000033278": {
+      "allocineId": "1000033278",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033278.html",
+      "title": "Ghost Soldier",
+      "originalTitle": null,
+      "releaseDate": null,
+      "year": null,
+      "duration": null,
+      "genres": [],
+      "director": "William Eubank",
+      "actors": [
+        "Jim Caviezel"
+      ],
+      "synopsis": "La Passion du Christ 2 : Mel Gibson a trouvé son nouveau Jésus-Christ !",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Jim Caviezel"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:46Z"
+    },
+    "1000024479": {
+      "allocineId": "1000024479",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024479.html",
+      "title": "La disparition de Jack Wolf",
+      "originalTitle": "Just Play Dead",
+      "releaseDate": null,
+      "year": null,
+      "duration": null,
+      "genres": [],
+      "director": "Martin Campbell",
+      "actors": [
+        "Samuel L. Jackson"
+      ],
+      "synopsis": "Lorsque Jack Wolfe est acculé par le FBI, il prévoit de simuler sa propre mort et de toucher les 30 millions de dollars de son assurance-vie avec la complicité de sa femme “endeuil",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Samuel L. Jackson"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:47Z"
+    },
+    "1000015811": {
+      "allocineId": "1000015811",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015811.html",
+      "title": "Mona",
+      "originalTitle": "The Debut",
+      "releaseDate": "2027-01-13",
+      "year": 2027,
+      "duration": null,
+      "genres": [],
+      "director": "Jesse Eisenberg",
+      "actors": [
+        "Julianne Moore"
+      ],
+      "synopsis": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister p",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [
+        "Julianne Moore"
+      ],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:10:48Z"
+    },
+    "1000054746": {
+      "allocineId": "1000054746",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054746.html",
+      "title": "Cosmic Samson",
+      "originalTitle": null,
+      "releaseDate": "2026-12-03",
+      "year": 2026,
+      "duration": null,
+      "genres": [],
+      "director": "Abhijith Joseph",
+      "actors": [
+        "Sandeep Pradeep"
+      ],
+      "synopsis": "Pour un simple livreur de pizzas, la journée s'annonçait banale. Mais lorsque des forces mystérieuses l'entraînent dans un monde fantastique caché, il se retrouve lancé dans une av",
+      "pressScore": null,
+      "pressReviews": 0,
+      "knownActors": [],
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "checkedAt": "2026-12-31T13:11:26Z"
     }
   },
-  "updatedAt": "2026-12-24T12:31:57Z",
-  "checkedThisRun": 123,
+  "updatedAt": "2026-12-31T13:11:35Z",
+  "checkedThisRun": 127,
   "addedThisRun": 6,
-  "pendingThisRun": 67,
-  "rejectedThisRun": 24,
+  "pendingThisRun": 74,
+  "rejectedThisRun": 26,
   "failuresThisRun": 0,
   "criteria": {
     "knownActorPressMinimum": 2.5,

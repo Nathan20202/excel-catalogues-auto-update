@@ -1,42 +1,448 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:32:43Z",
+  "updatedAt": "2026-12-31T13:12:13Z",
   "policy": "Films : AlloCiné >= 2,5/5 avec acteur reconnu ; >= 3,5/5 pour de nouveaux interprètes. Séries : seuil IMDb équivalent avec un volume minimal de votes.",
-  "count": 91,
+  "count": 382,
   "records": [
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "You Can See Everything",
-      "releaseDate": "2026-12-30",
+      "title": "Tabloïd",
+      "releaseDate": "2027-01-06",
       "actors": [
-        "Nathan Fielder"
+        "Guy Pearce"
+      ],
+      "knownActors": [
+        "Guy Pearce"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html",
+      "allocineId": "1000029498"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Werwulf : La Bête Maudite",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Aaron Taylor-Johnson"
+      ],
+      "knownActors": [
+        "Aaron Taylor-Johnson"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018715.html",
+      "allocineId": "1000018715"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Fils idéal",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Haruka Ayase"
       ],
       "knownActors": [],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html",
-      "allocineId": "1000051707"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035477.html",
+      "allocineId": "1000035477"
     },
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "The Last Pickpocket in New York",
-      "releaseDate": "2026-12-30",
+      "title": "En haut de la pile",
+      "releaseDate": "2027-01-06",
       "actors": [
-        "John Turturro"
+        "Anthony Bajon"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028341.html",
+      "allocineId": "1000028341"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Les Jours d’après",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Valérie Donzelli"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037190.html",
+      "allocineId": "1000037190"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Joueur",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Pio Marmaï"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017996.html",
+      "allocineId": "1000017996"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Coeur secret",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "John Turturro"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022811.html",
-      "allocineId": "1000022811"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044050.html",
+      "allocineId": "1000044050"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Rédemptions",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Luc Picard"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021762.html",
+      "allocineId": "1000021762"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Mouse",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Sophie Okonedo"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html",
+      "allocineId": "1000022734"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Coeur de la Montagne",
+      "releaseDate": "2027-01-12",
+      "actors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055892.html",
+      "allocineId": "1000055892"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La Conscience politique",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Geoffroy de Lagasnerie"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045262.html",
+      "allocineId": "1000045262"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "If I Go",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "J. Alphonse Nicholson"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037196.html",
+      "allocineId": "1000037196"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Un cœur fidèle",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Kiara Arancibia"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033365.html",
+      "allocineId": "1000033365"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "How to be normal",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Luisa-Céline Gaffron"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018576.html",
+      "allocineId": "1000018576"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Gagne ton ciel",
+      "releaseDate": "2027-01-06",
+      "actors": [
+        "Samir Guesmi"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.html",
+      "allocineId": "1000028959"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La Dérive",
+      "releaseDate": "1964-08-19",
+      "actors": [
+        "Jacqueline Vandal"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=4260.html",
+      "allocineId": "4260"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Pervaneler",
+      "releaseDate": "2027-01-08",
+      "actors": [
+        "Ata Demirer"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052478.html",
+      "allocineId": "1000052478"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Tiger",
+      "releaseDate": "2027-01-11",
+      "actors": [
+        "Maho Nonami"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029949.html",
+      "allocineId": "1000029949"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Golmaal 5",
+      "releaseDate": "2027-01-08",
+      "actors": [
+        "Akshay Kumar"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009691.html",
+      "allocineId": "1000009691"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "The Legend Of Zelda",
+      "releaseDate": "2027-04-28",
+      "actors": [
+        "Bo Bragason"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=223110.html",
+      "allocineId": "223110"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Avengers: Secret Wars",
+      "releaseDate": "2027-12-15",
+      "actors": [
+        "Robert Downey Jr."
+      ],
+      "knownActors": [
+        "Robert Downey Jr."
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=295478.html",
+      "allocineId": "295478"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Le Seigneur des anneaux : la traque de Gollum",
+      "releaseDate": "2027-12-15",
+      "actors": [
+        "Andy Serkis"
+      ],
+      "knownActors": [
+        "Andy Serkis"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313770.html",
+      "allocineId": "313770"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Ghost Soldier",
+      "releaseDate": null,
+      "actors": [
+        "Jim Caviezel"
+      ],
+      "knownActors": [
+        "Jim Caviezel"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033278.html",
+      "allocineId": "1000033278"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "La disparition de Jack Wolf",
+      "releaseDate": null,
+      "actors": [
+        "Samuel L. Jackson"
+      ],
+      "knownActors": [
+        "Samuel L. Jackson"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024479.html",
+      "allocineId": "1000024479"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Fantômas – Le nouveau monde",
+      "releaseDate": "2027-02-10",
+      "actors": [
+        "Guillaume Canet"
+      ],
+      "knownActors": [
+        "Guillaume Canet"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146592.html",
+      "allocineId": "146592"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Mona",
+      "releaseDate": "2027-01-13",
+      "actors": [
+        "Julianne Moore"
+      ],
+      "knownActors": [
+        "Julianne Moore"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015811.html",
+      "allocineId": "1000015811"
     },
     {
       "source": "AlloCiné",
@@ -47,10 +453,10 @@
         "Christian Clavier"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 2.9,
+      "pressReviews": 7,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html",
       "allocineId": "1000031926"
     },
@@ -63,80 +469,12 @@
         "Yvan Attal"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 3.3,
+      "pressReviews": 8,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036227.html",
       "allocineId": "1000036227"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Les Cœurs affamés",
-      "releaseDate": "2026-12-30",
-      "actors": [
-        "Louis Garrel"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026193.html",
-      "allocineId": "1000026193"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Les Filles d'Abraham",
-      "releaseDate": "2026-12-30",
-      "actors": [
-        "Melissa Guers"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048761.html",
-      "allocineId": "1000048761"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "9 Temples vers le ciel",
-      "releaseDate": "2026-12-30",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042575.html",
-      "allocineId": "1000042575"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Un Monde entre nous",
-      "releaseDate": "2026-12-30",
-      "actors": [
-        "Ryota Bando"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036365.html",
-      "allocineId": "1000036365"
     },
     {
       "source": "AlloCiné",
@@ -147,10 +485,10 @@
         "Marya Imbro"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
+      "pressScore": 2.8,
+      "pressReviews": 6,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022458.html",
       "allocineId": "1000022458"
     },
@@ -205,44 +543,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Les Week-ends de Néron",
-      "releaseDate": "1957-10-11",
-      "actors": [
-        "Alberto Sordi"
-      ],
-      "knownActors": [
-        "Alberto Sordi"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=50526.html",
-      "allocineId": "50526"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Perseveranza",
-      "releaseDate": "2027-01-01",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057183.html",
-      "allocineId": "1000057183"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Asareeri",
       "releaseDate": "2027-01-01",
       "actors": [
@@ -259,72 +559,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Le Seigneur des anneaux : la traque de Gollum",
-      "releaseDate": "2027-12-15",
+      "title": "Perseveranza",
+      "releaseDate": "2027-01-01",
       "actors": [
-        "Andy Serkis"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "Andy Serkis"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313770.html",
-      "allocineId": "313770"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Avengers: Secret Wars",
-      "releaseDate": "2027-12-15",
-      "actors": [
-        "Robert Downey Jr."
-      ],
-      "knownActors": [
-        "Robert Downey Jr."
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=295478.html",
-      "allocineId": "295478"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Fantômas – Le nouveau monde",
-      "releaseDate": "2027-02-10",
-      "actors": [
-        "Guillaume Canet"
-      ],
-      "knownActors": [
-        "Guillaume Canet"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=146592.html",
-      "allocineId": "146592"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Année Zéro",
-      "releaseDate": "2027-01-13",
-      "actors": [
-        "Deva Cassel"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015051.html",
-      "allocineId": "1000015051"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057183.html",
+      "allocineId": "1000057183"
     },
     {
       "source": "AlloCiné",
@@ -335,8 +585,8 @@
         "Marion Cotillard"
       ],
       "knownActors": [],
-      "pressScore": 3.3,
-      "pressReviews": 26,
+      "pressScore": 3.2,
+      "pressReviews": 30,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017272.html",
@@ -351,8 +601,8 @@
         "Paul Boche"
       ],
       "knownActors": [],
-      "pressScore": 3.2,
-      "pressReviews": 10,
+      "pressScore": 3.3,
+      "pressReviews": 13,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324671.html",
@@ -384,7 +634,7 @@
       ],
       "knownActors": [],
       "pressScore": 3.1,
-      "pressReviews": 9,
+      "pressReviews": 10,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039482.html",
@@ -425,22 +675,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Athimanoharam",
-      "releaseDate": "2026-12-24",
-      "actors": [
-        "Mohanlal"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054547.html",
-      "allocineId": "1000054547"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "Thagappan",
       "releaseDate": "2026-12-24",
       "actors": [
@@ -453,6 +687,22 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054604.html",
       "allocineId": "1000054604"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Athimanoharam",
+      "releaseDate": "2026-12-24",
+      "actors": [
+        "Mohanlal"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054547.html",
+      "allocineId": "1000054547"
     },
     {
       "source": "AlloCiné",
@@ -492,12 +742,12 @@
       "title": "Soins et beauté + Du Soleil pour les gueux",
       "releaseDate": "2026-12-23",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -512,12 +762,12 @@
       "title": "L’Arche de Noé + Promène-toi donc tout  nu !",
       "releaseDate": "2026-12-23",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -532,12 +782,12 @@
       "title": "La Beauté du monde + La Brèche de Roland",
       "releaseDate": "2026-12-23",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -589,32 +839,12 @@
         "Stéphane Bak"
       ],
       "knownActors": [],
-      "pressScore": 3.1,
-      "pressReviews": 10,
+      "pressScore": 3.2,
+      "pressReviews": 11,
       "status": "rejected",
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.html",
       "allocineId": "1000050663"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Les 24h du Mans 2026",
-      "releaseDate": "2026-12-18",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056620.html",
-      "allocineId": "1000056620"
     },
     {
       "source": "AlloCiné",
@@ -635,6 +865,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Kimi no Iro",
+      "releaseDate": "2026-12-16",
+      "actors": [
+        "Akari Takaishi"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328267.html",
+      "allocineId": "328267"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Love Bite",
       "releaseDate": "2026-12-18",
       "actors": [
@@ -651,18 +897,22 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Kimi no Iro",
-      "releaseDate": "2026-12-16",
+      "title": "Les 24h du Mans 2026",
+      "releaseDate": "2026-12-18",
       "actors": [
-        "Akari Takaishi"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
-      "knownActors": [],
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328267.html",
-      "allocineId": "328267"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056620.html",
+      "allocineId": "1000056620"
     },
     {
       "source": "AlloCiné",
@@ -749,22 +999,6 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "I'm Still Kind of a Daydreamer",
-      "releaseDate": "2026-12-09",
-      "actors": [
-        "Ariel Deng"
-      ],
-      "knownActors": [],
-      "pressScore": 2.8,
-      "pressReviews": 6,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025551.html",
-      "allocineId": "1000025551"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
       "title": "All in Blue",
       "releaseDate": "2026-12-10",
       "actors": [
@@ -795,6 +1029,22 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000003266.html",
       "allocineId": "1000003266"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "I'm Still Kind of a Daydreamer",
+      "releaseDate": "2026-12-09",
+      "actors": [
+        "Ariel Deng"
+      ],
+      "knownActors": [],
+      "pressScore": 2.8,
+      "pressReviews": 6,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025551.html",
+      "allocineId": "1000025551"
     },
     {
       "source": "AlloCiné",
@@ -948,12 +1198,12 @@
       "title": "Ardèche",
       "releaseDate": "2026-12-02",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -961,22 +1211,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051317.html",
       "allocineId": "1000051317"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Le Lièvre",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Dali Benssalah"
-      ],
-      "knownActors": [],
-      "pressScore": 2.8,
-      "pressReviews": 18,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014166.html",
-      "allocineId": "1000014166"
     },
     {
       "source": "AlloCiné",
@@ -999,15 +1233,31 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Le Lièvre",
+      "releaseDate": "2026-12-02",
+      "actors": [
+        "Dali Benssalah"
+      ],
+      "knownActors": [],
+      "pressScore": 2.8,
+      "pressReviews": 18,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014166.html",
+      "allocineId": "1000014166"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Ruy Blas (Comédie-Française)",
       "releaseDate": "2026-12-03",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
+        "Guy Pearce",
+        "Jack O'Connell"
       ],
       "pressScore": null,
       "pressReviews": 0,
@@ -1015,58 +1265,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047295.html",
       "allocineId": "1000047295"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Eetha",
-      "releaseDate": "2026-12-04",
-      "actors": [
-        "Shraddha Kapoor"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047975.html",
-      "allocineId": "1000047975"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Queer me",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023399.html",
-      "allocineId": "1000023399"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Qui sera tué demain ?",
-      "releaseDate": "2026-12-02",
-      "actors": [
-        "Johnny Dorelli"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309927.html",
-      "allocineId": "309927"
     },
     {
       "source": "AlloCiné",
@@ -1087,6 +1285,38 @@
     {
       "source": "AlloCiné",
       "kind": "film",
+      "title": "Eetha",
+      "releaseDate": "2026-12-04",
+      "actors": [
+        "Shraddha Kapoor"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047975.html",
+      "allocineId": "1000047975"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Qui sera tué demain ?",
+      "releaseDate": "2026-12-02",
+      "actors": [
+        "Johnny Dorelli"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309927.html",
+      "allocineId": "309927"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
       "title": "Train",
       "releaseDate": "2026-12-04",
       "actors": [
@@ -1099,6 +1329,26 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037745.html",
       "allocineId": "1000037745"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Queer me",
+      "releaseDate": "2026-12-02",
+      "actors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023399.html",
+      "allocineId": "1000023399"
     },
     {
       "source": "AlloCiné",
@@ -1135,34 +1385,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Mayan - Chapter 1",
+      "title": "Cosmic Samson",
       "releaseDate": "2026-12-03",
       "actors": [
-        "Aiswarya Raj"
+        "Sandeep Pradeep"
       ],
       "knownActors": [],
       "pressScore": null,
       "pressReviews": 0,
       "status": "pending",
       "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053408.html",
-      "allocineId": "1000053408"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Déjouer le loto",
-      "releaseDate": "2026-12-03",
-      "actors": [
-        "Stefan Klincewicz"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023724.html",
-      "allocineId": "1000023724"
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054746.html",
+      "allocineId": "1000054746"
     },
     {
       "source": "AlloCiné",
@@ -1179,194 +1413,6 @@
       "reason": "Note presse indisponible.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054446.html",
       "allocineId": "1000054446"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Billie, à la croisée des mondes",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Chloé Jouannet"
-      ],
-      "knownActors": [],
-      "pressScore": 3.1,
-      "pressReviews": 23,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312529.html",
-      "allocineId": "312529"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Demain je tombe amoureux",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Fabrice Luchini"
-      ],
-      "knownActors": [],
-      "pressScore": 2.9,
-      "pressReviews": 16,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004190.html",
-      "allocineId": "1000004190"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Gruffalo, de père en fils",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Zabou Breitman"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052290.html",
-      "allocineId": "1000052290"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Forty Love",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Paul Kircher"
-      ],
-      "knownActors": [],
-      "pressScore": 2.2,
-      "pressReviews": 10,
-      "status": "rejected",
-      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028064.html",
-      "allocineId": "1000028064"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Lilo & Scratch",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048198.html",
-      "allocineId": "1000048198"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "“Des K-soss” comme vous dites",
-      "releaseDate": "2026-11-26",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044473.html",
-      "allocineId": "1000044473"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Le dernier repas",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Gilbert Laumord"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009924.html",
-      "allocineId": "1000009924"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Sathyavin Savithri",
-      "releaseDate": "2026-11-27",
-      "actors": [
-        "Mysskin"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047833.html",
-      "allocineId": "1000047833"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Gunmaaster G9",
-      "releaseDate": "2026-11-27",
-      "actors": [
-        "Genelia Deshmukh"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027246.html",
-      "allocineId": "1000027246"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Yeh Prem Mol Liya",
-      "releaseDate": "2026-11-27",
-      "actors": [
-        "Ayushmann Khurrana"
-      ],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044518.html",
-      "allocineId": "1000044518"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Fractures - mémoire et souvenir",
-      "releaseDate": "2026-11-25",
-      "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054743.html",
-      "allocineId": "1000054743"
     },
     {
       "source": "AlloCiné",
@@ -1419,20 +1465,6 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004528.html",
       "allocineId": "1000004528"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "BTS World Tour 'ARIRANG' In São Paulo : Live viewing",
-      "releaseDate": "2026-10-31",
-      "actors": [],
-      "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048556.html",
-      "allocineId": "1000048556"
     },
     {
       "source": "AlloCiné",
@@ -1491,38 +1523,18 @@
     {
       "source": "AlloCiné",
       "kind": "film",
-      "title": "Panoptês",
-      "releaseDate": "2026-10-31",
+      "title": "Billie, à la croisée des mondes",
+      "releaseDate": "2026-11-25",
       "actors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "knownActors": [
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp"
-      ],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053325.html",
-      "allocineId": "1000053325"
-    },
-    {
-      "source": "AlloCiné",
-      "kind": "film",
-      "title": "Karaoke Murder",
-      "releaseDate": "2026-10-29",
-      "actors": [
-        "Đoàn Thiên Ân"
+        "Chloé Jouannet"
       ],
       "knownActors": [],
-      "pressScore": null,
-      "pressReviews": 0,
-      "status": "pending",
-      "reason": "Note presse indisponible.",
-      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052375.html",
-      "allocineId": "1000052375"
+      "pressScore": 3.1,
+      "pressReviews": 23,
+      "status": "rejected",
+      "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312529.html",
+      "allocineId": "312529"
     },
     {
       "source": "AlloCiné",
@@ -1539,6 +1551,1644 @@
       "reason": "Aucun acteur reconnu et note presse inférieure à 3,5/5.",
       "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041856.html",
       "allocineId": "1000041856"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Ramayana : L'avènement d'une légende",
+      "releaseDate": "2026-11-06",
+      "actors": [
+        "Ranbir Kapoor"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026918.html",
+      "allocineId": "1000026918"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Stray Kids World Tour <RUN IT> Live viewing",
+      "releaseDate": "2026-11-07",
+      "actors": [
+        "Bang Chan"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053534.html",
+      "allocineId": "1000053534"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Rammstein - Live in Mexico City",
+      "releaseDate": "2026-11-06",
+      "actors": [
+        "Till Lindemann"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051942.html",
+      "allocineId": "1000051942"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Lorie Party 2026 au cinéma",
+      "releaseDate": "2026-11-05",
+      "actors": [
+        "plus de 8 millions d’albums vendus",
+        "des tubes devenus incontournables et des chorégraphies gravées dans toutes les mémoires",
+        "Lorie s’est imposée comme une artiste emblématique de la pop française. Le temps d’une soirée unique au cinéma",
+        "(re)vivez sur grand écran la Lorie Party et célébrez l’artiste qui a fait chanter",
+        "danser et grandir toute une génération."
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047396.html",
+      "allocineId": "1000047396"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Roméo et Juliette (Opéra de Paris)",
+      "releaseDate": "2026-11-08",
+      "actors": [
+        "Paul Marque"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046255.html",
+      "allocineId": "1000046255"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Enhypen vr concert : destiny",
+      "releaseDate": "2026-11-06",
+      "actors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "knownActors": [
+        "Guy Pearce",
+        "Jack O'Connell"
+      ],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051422.html",
+      "allocineId": "1000051422"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Carmen (The Royal Opera)",
+      "releaseDate": "2026-11-10",
+      "actors": [
+        "Adriana González"
+      ],
+      "knownActors": [],
+      "pressScore": null,
+      "pressReviews": 0,
+      "status": "pending",
+      "reason": "Note presse indisponible.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045316.html",
+      "allocineId": "1000045316"
+    },
+    {
+      "source": "AlloCiné",
+      "kind": "film",
+      "title": "Scrooge",
+      "releaseDate": "2026-11-11",
+      "actors": [
+        "Johnny Depp"
+      ],
+      "knownActors": [
+        "Johnny Depp"
+      ],
+      "pressScore": 2.4,
+      "pressReviews": 20,
+      "status": "rejected",
+      "reason": "Note presse inférieure à 2,5/5 malgré un acteur reconnu.",
+      "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034007.html",
+      "allocineId": "1000034007"
+    },
+    {
+      "title": "The Batman: Part II",
+      "imdbId": "tt19850008",
+      "releaseDate": "2208-02-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q111187129",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Batman: Part II",
+      "imdbId": "tt19850008",
+      "releaseDate": "2208-02-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q111187129",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "100 Years",
+      "imdbId": "tt5174640",
+      "releaseDate": "2115-11-18",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q22917333",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "100 Years",
+      "imdbId": "tt5174640",
+      "releaseDate": "2115-11-18",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q22917333",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q29580932",
+      "imdbId": "tt5637536",
+      "releaseDate": "2031-12-19",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29580932",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q29580932",
+      "imdbId": "tt5637536",
+      "releaseDate": "2031-12-19",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29580932",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q29580931",
+      "imdbId": "tt3095356",
+      "releaseDate": "2029-12-21",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29580931",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q29580931",
+      "imdbId": "tt3095356",
+      "releaseDate": "2029-12-21",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29580931",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Coco 2",
+      "imdbId": "tt36261036",
+      "releaseDate": "2029-11-21",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q133454317",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Coco 2",
+      "imdbId": "tt36261036",
+      "releaseDate": "2029-11-21",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q133454317",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Coco 2",
+      "imdbId": "tt36261036",
+      "releaseDate": "2029-11-21",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q133454317",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Coco 2",
+      "imdbId": "tt36261036",
+      "releaseDate": "2029-11-21",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q133454317",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Game of Thrones: Aegon's Conquest",
+      "imdbId": "tt31205904",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141647995",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Age of the Raven",
+      "imdbId": "tt33450879",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q130360830",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Rendezvous with Rama",
+      "imdbId": "tt0134933",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q104895986",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Rendezvous with Rama",
+      "imdbId": "tt0134933",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q104895986",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q139578193",
+      "imdbId": "tt39277458",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139578193",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Game of Thrones: Aegon's Conquest",
+      "imdbId": "tt31205904",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141647995",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Age of the Raven",
+      "imdbId": "tt33450879",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q130360830",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Rendezvous with Rama",
+      "imdbId": "tt0134933",
+      "releaseDate": "2029-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q104895986",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Black Panther III",
+      "imdbId": "tt37884905",
+      "releaseDate": "2028-12-15",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141085211",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Black Panther III",
+      "imdbId": "tt37884905",
+      "releaseDate": "2028-12-15",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141085211",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Lunar Chronicles",
+      "imdbId": "tt17423726",
+      "releaseDate": "2028-11-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139149167",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Lunar Chronicles",
+      "imdbId": "tt17423726",
+      "releaseDate": "2028-11-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139149167",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Lunar Chronicles",
+      "imdbId": "tt17423726",
+      "releaseDate": "2028-11-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139149167",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Lunar Chronicles",
+      "imdbId": "tt17423726",
+      "releaseDate": "2028-11-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139149167",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Untitled G.I. Joe Movie",
+      "imdbId": "tt43679963",
+      "releaseDate": "2028-10-20",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142428059",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Dynamic Duo",
+      "imdbId": "tt33549695",
+      "releaseDate": "2028-09-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136555546",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Ghost Rider",
+      "imdbId": "tt43711959",
+      "releaseDate": "2028-07-28",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141137470",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Ghost Rider",
+      "imdbId": "tt43711959",
+      "releaseDate": "2028-07-28",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141137470",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Donkey",
+      "imdbId": "tt43619974",
+      "releaseDate": "2028-06-30",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q140367882",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Indestructibles 3",
+      "imdbId": "tt33088418",
+      "releaseDate": "2028-06-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q128798950",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Indestructibles 3",
+      "imdbId": "tt33088418",
+      "releaseDate": "2028-06-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q128798950",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Indestructibles 3",
+      "imdbId": "tt33088418",
+      "releaseDate": "2028-06-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q128798950",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Indestructibles 3",
+      "imdbId": "tt33088418",
+      "releaseDate": "2028-06-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q128798950",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Resurrection of the Christ: Part Two",
+      "imdbId": "tt32021219",
+      "releaseDate": "2028-05-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136842477",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Resurrection of the Christ: Part Two",
+      "imdbId": "tt32021219",
+      "releaseDate": "2028-05-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136842477",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Miami Vice '85",
+      "imdbId": "tt36731244",
+      "releaseDate": "2028-05-19",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138679319",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Miami Vice '85",
+      "imdbId": "tt36731244",
+      "releaseDate": "2028-05-19",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138679319",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Miami Vice '85",
+      "imdbId": "tt36731244",
+      "releaseDate": "2028-05-18",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138679319",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Miami Vice '85",
+      "imdbId": "tt36731244",
+      "releaseDate": "2028-05-18",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138679319",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Final Destination VII",
+      "imdbId": "tt37855651",
+      "releaseDate": "2028-05-12",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141266977",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Final Destination VII",
+      "imdbId": "tt37855651",
+      "releaseDate": "2028-05-12",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141266977",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Marvel X-Men film",
+      "imdbId": "tt29347085",
+      "releaseDate": "2028-05-05",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141084903",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Marvel X-Men film",
+      "imdbId": "tt29347085",
+      "releaseDate": "2028-05-05",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141084903",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Evil Dead Wrath",
+      "imdbId": "tt32219574",
+      "releaseDate": "2028-04-07",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138412188",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Evil Dead Wrath",
+      "imdbId": "tt32219574",
+      "releaseDate": "2028-04-07",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138412188",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Ringo Starr film",
+      "imdbId": "tt31419915",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908276",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled George Harrison film",
+      "imdbId": "tt31419914",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908275",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled John Lennon film",
+      "imdbId": "tt31419912",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q135067635",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Paul McCartney film",
+      "imdbId": "tt31419913",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908274",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Paul McCartney film",
+      "imdbId": "tt31419913",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908274",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled George Harrison film",
+      "imdbId": "tt31419914",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908275",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Ringo Starr film",
+      "imdbId": "tt31419915",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908276",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Ringo Starr film",
+      "imdbId": "tt31419915",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908276",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled George Harrison film",
+      "imdbId": "tt31419914",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908275",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled John Lennon film",
+      "imdbId": "tt31419912",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q135067635",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Paul McCartney film",
+      "imdbId": "tt31419913",
+      "releaseDate": "2028-04-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908274",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Raiponce",
+      "imdbId": "tt28994588",
+      "releaseDate": "2028-03-31",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q137734307",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Raiponce",
+      "imdbId": "tt28994588",
+      "releaseDate": "2028-03-31",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q137734307",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Fast Forever",
+      "imdbId": "tt27550022",
+      "releaseDate": "2028-03-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q118720041",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Fast Forever",
+      "imdbId": "tt27550022",
+      "releaseDate": "2028-03-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q118720041",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q134546417",
+      "imdbId": "tt32896542",
+      "releaseDate": "2028-03-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q134546417",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q134546417",
+      "imdbId": "tt32896542",
+      "releaseDate": "2028-03-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q134546417",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Batman: Part II",
+      "imdbId": "tt19850008",
+      "releaseDate": "2028-02-18",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q111187129",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Batman: Part II",
+      "imdbId": "tt19850008",
+      "releaseDate": "2028-02-18",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q111187129",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Heart in Winter",
+      "imdbId": "tt40650022",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142311968",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Ringo Starr film",
+      "imdbId": "tt31419915",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908276",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Looney Tunes film",
+      "imdbId": "tt34422569",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q133817858",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Hello Kitty (film)",
+      "imdbId": "tt38796554",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136713767",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Ringo Starr film",
+      "imdbId": "tt31419915",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908276",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Main Bhi Arjun",
+      "imdbId": "tt35584965",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139890571",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Heart in Winter",
+      "imdbId": "tt40650022",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142311968",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Ringo Starr film",
+      "imdbId": "tt31419915",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136908276",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Looney Tunes film",
+      "imdbId": "tt34422569",
+      "releaseDate": "2028-01-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q133817858",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Morte",
+      "imdbId": "tt33003764",
+      "releaseDate": "2027-12-31",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136031649",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Morte",
+      "imdbId": "tt33003764",
+      "releaseDate": "2027-12-31",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136031649",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Paris Paramount",
+      "imdbId": "tt19386976",
+      "releaseDate": "2027-12-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q140419780",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q136464552",
+      "imdbId": "tt8483914",
+      "releaseDate": "2027-12-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136464552",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q143285336",
+      "imdbId": "tt51733642",
+      "releaseDate": "2027-12-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q143285336",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q143286739",
+      "imdbId": "tt44898273",
+      "releaseDate": "2027-12-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q143286739",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Paris Paramount",
+      "imdbId": "tt19386976",
+      "releaseDate": "2027-12-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q140419780",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q136464552",
+      "imdbId": "tt8483914",
+      "releaseDate": "2027-12-25",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136464552",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Paris Paramount",
+      "imdbId": "tt19386976",
+      "releaseDate": "2027-12-23",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q140419780",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Paris Paramount",
+      "imdbId": "tt19386976",
+      "releaseDate": "2027-12-23",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q140419780",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Secrets de la femme de ménage",
+      "imdbId": "tt39310806",
+      "releaseDate": "2027-12-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141913322",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Le Seigneur des anneaux : La Traque de Gollum",
+      "imdbId": "tt32328070",
+      "releaseDate": "2027-12-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q125858982",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "imdbId": "tt21361444",
+      "releaseDate": "2027-12-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q113244842",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Secrets de la femme de ménage",
+      "imdbId": "tt39310806",
+      "releaseDate": "2027-12-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141913322",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Le Seigneur des anneaux : La Traque de Gollum",
+      "imdbId": "tt32328070",
+      "releaseDate": "2027-12-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q125858982",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "imdbId": "tt21361444",
+      "releaseDate": "2027-12-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q113244842",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "imdbId": "tt21361444",
+      "releaseDate": "2027-12-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q113244842",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "imdbId": "tt21361444",
+      "releaseDate": "2027-12-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q113244842",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "24 Jump Street",
+      "imdbId": "tt32744352",
+      "releaseDate": "2027-12-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141612677",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "24 Jump Street",
+      "imdbId": "tt32744352",
+      "releaseDate": "2027-12-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141612677",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Johnny",
+      "imdbId": "tt37205945",
+      "releaseDate": "2027-12-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q129675883",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Johnny",
+      "imdbId": "tt37205945",
+      "releaseDate": "2027-12-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q129675883",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "K-Pop: The Debut",
+      "imdbId": "tt8992304",
+      "releaseDate": "2027-12-02",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136377234",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "K-Pop: The Debut",
+      "imdbId": "tt8992304",
+      "releaseDate": "2027-12-02",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136377234",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Frozen 3",
+      "imdbId": "tt26680923",
+      "releaseDate": "2027-11-24",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q116740642",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Frozen 3",
+      "imdbId": "tt26680923",
+      "releaseDate": "2027-11-24",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q116740642",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Families Stone",
+      "imdbId": "tt50584702",
+      "releaseDate": "2027-11-19",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142032965",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Families Stone",
+      "imdbId": "tt50584702",
+      "releaseDate": "2027-11-19",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142032965",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Seasons",
+      "imdbId": "tt12850068",
+      "releaseDate": "2027-11-12",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141438720",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Margie Claus",
+      "imdbId": "tt7008874",
+      "releaseDate": "2027-11-12",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q129504248",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Seasons",
+      "imdbId": "tt12850068",
+      "releaseDate": "2027-11-12",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141438720",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Margie Claus",
+      "imdbId": "tt7008874",
+      "releaseDate": "2027-11-12",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q129504248",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Helldivers",
+      "imdbId": "tt39089420",
+      "releaseDate": "2027-11-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138196664",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Helldivers",
+      "imdbId": "tt39089420",
+      "releaseDate": "2027-11-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138196664",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Naughty",
+      "imdbId": "tt30343245",
+      "releaseDate": "2027-11-05",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141958190",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Naughty",
+      "imdbId": "tt30343245",
+      "releaseDate": "2027-11-05",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141958190",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q136735348",
+      "imdbId": "tt2918116",
+      "releaseDate": "2027-11-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136735348",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q136735348",
+      "imdbId": "tt2918116",
+      "releaseDate": "2027-11-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136735348",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Ramayana: Part 2",
+      "imdbId": "tt34464688",
+      "releaseDate": "2027-10-29",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q135393669",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Ramayana: Part 2",
+      "imdbId": "tt34464688",
+      "releaseDate": "2027-10-29",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q135393669",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "L'Arche et l'Aardvark",
+      "imdbId": "tt1117392",
+      "releaseDate": "2027-10-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29616901",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Paranormal Activity",
+      "imdbId": "tt39104938",
+      "releaseDate": "2027-10-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138681952",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "L'Arche et l'Aardvark",
+      "imdbId": "tt1117392",
+      "releaseDate": "2027-10-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29616901",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "L'Arche et l'Aardvark",
+      "imdbId": "tt1117392",
+      "releaseDate": "2027-10-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29616901",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Paranormal Activity",
+      "imdbId": "tt39104938",
+      "releaseDate": "2027-10-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138681952",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "L'Arche et l'Aardvark",
+      "imdbId": "tt1117392",
+      "releaseDate": "2027-10-22",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q29616901",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "La Momie 4",
+      "imdbId": "tt22408968",
+      "releaseDate": "2027-10-15",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139710483",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "La Momie 4",
+      "imdbId": "tt22408968",
+      "releaseDate": "2027-10-15",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q139710483",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Roshagni",
+      "imdbId": "tt44923829",
+      "releaseDate": "2027-10-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141451016",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Roshagni",
+      "imdbId": "tt44923829",
+      "releaseDate": "2027-10-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141451016",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Haunting of Hotel Transylvania",
+      "imdbId": "tt43674934",
+      "releaseDate": "2027-10-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141762309",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "L'Agent Jean! : La fin des mondes",
+      "imdbId": "tt43136190",
+      "releaseDate": "2027-10-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138818281",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Haunting of Hotel Transylvania",
+      "imdbId": "tt43674934",
+      "releaseDate": "2027-10-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141762309",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "L'Agent Jean! : La fin des mondes",
+      "imdbId": "tt43136190",
+      "releaseDate": "2027-10-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138818281",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Haunting of Hotel Transylvania",
+      "imdbId": "tt43674934",
+      "releaseDate": "2027-10-08",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141762309",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q141544516",
+      "imdbId": "tt43856846",
+      "releaseDate": "2027-10-07",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141544516",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q141544516",
+      "imdbId": "tt43856846",
+      "releaseDate": "2027-10-07",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141544516",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q142434444",
+      "imdbId": "tt49657624",
+      "releaseDate": "2027-10-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142434444",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Le Grand ailleurs",
+      "imdbId": "tt33075482",
+      "releaseDate": "2027-10-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q134114134",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q142434444",
+      "imdbId": "tt49657624",
+      "releaseDate": "2027-10-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q142434444",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Le Grand ailleurs",
+      "imdbId": "tt33075482",
+      "releaseDate": "2027-10-01",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q134114134",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Teenage Mutant Ninja Turtles: Mutant Mayhem sequel",
+      "imdbId": "tt31512072",
+      "releaseDate": "2027-09-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q124813515",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "untitled Teenage Mutant Ninja Turtles: Mutant Mayhem sequel",
+      "imdbId": "tt31512072",
+      "releaseDate": "2027-09-17",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q124813515",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q141812227",
+      "imdbId": "tt32248411",
+      "releaseDate": "2027-09-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141812227",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Q141812227",
+      "imdbId": "tt32248411",
+      "releaseDate": "2027-09-16",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q141812227",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Conjuring: First Communion",
+      "imdbId": "tt39372868",
+      "releaseDate": "2027-09-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138682385",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "The Conjuring: First Communion",
+      "imdbId": "tt39372868",
+      "releaseDate": "2027-09-10",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q138682385",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-03",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-02",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-02",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-02",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
+    },
+    {
+      "title": "Les Simpson contre le futur, le film",
+      "imdbId": "tt38561132",
+      "releaseDate": "2027-09-02",
+      "kind": "film",
+      "wikidata": "http://www.wikidata.org/entity/Q136401922",
+      "imdbRating": null,
+      "imdbVotes": null,
+      "reason": "Candidat récent issu de Wikidata, à enrichir avant intégration."
     }
   ]
 }
